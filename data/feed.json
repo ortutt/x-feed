@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:19:40.776277+00:00",
+ "updated": "2026-12-05T17:27:32.801097+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -21,22 +21,25 @@
   "gadi_eisenkot": {
    "ok": true,
    "source": "fxtwitter.com",
-   "checked": "2026-12-05T08:19:40.776277+00:00",
-   "last_ok": "2026-12-05T08:19:40.776277+00:00",
-   "count": 21
+   "checked": "2026-12-05T17:27:32.801097+00:00",
+   "last_ok": "2026-12-05T17:27:32.801097+00:00",
+   "count": 85
   },
   "YairGolan1": {
-   "ok": true,
-   "source": "nitter.mie.foundation",
-   "checked": "2026-12-05T08:19:40.776277+00:00",
+   "ok": false,
+   "checked": "2026-12-05T17:27:32.801097+00:00",
    "last_ok": "2026-12-05T08:19:40.776277+00:00",
-   "count": 20
+   "errors": [
+    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
+    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
+    "nitter.net: HTTPError: HTTP Error 410: Gone"
+   ]
   },
   "yairlapid": {
    "ok": true,
    "source": "fxtwitter.com",
-   "checked": "2026-12-05T08:19:40.776277+00:00",
-   "last_ok": "2026-12-05T08:19:40.776277+00:00",
+   "checked": "2026-12-05T17:27:32.801097+00:00",
+   "last_ok": "2026-12-05T17:27:32.801097+00:00",
    "count": 55
   }
  },
