@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Feed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f5f2,#111214);--card:light-dark(#fff,#1b1c1f);--ink:light-dark(#16171a,#ececee);--mute:light-dark(#6b6d73,#9a9ca3);--line:light-dark(#e4e2dc,#2a2b30);--warn:light-dark(#fff4e0,#33270f)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Assistant,system-ui,-apple-system,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+header{position:sticky;top:0;z-index:2;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px max(4vw,14px) 10px}
+.top{display:flex;align-items:baseline;gap:10px;max-width:640px;margin:0 auto}
+h1{font-size:22px;margin:0;font-weight:700;flex:1}
+#upd{color:var(--mute);font-size:13px;white-space:nowrap}
+button{font:inherit;color:inherit;cursor:pointer}
+#reload{border:1px solid var(--line);background:var(--card);border-radius:99px;width:36px;height:36px;font-size:17px;line-height:1}
+.chips{display:flex;gap:8px;overflow-x:auto;max-width:640px;margin:10px auto 0;padding-bottom:2px;scrollbar-width:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:7px 14px;min-height:38px;font-size:15px;display:flex;align-items:center;gap:7px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--c)}
+main{max-width:640px;margin:0 auto;padding:12px max(4vw,14px) 60px}
+.warn{background:var(--warn);border-radius:12px;padding:10px 14px;font-size:14px;margin-bottom:12px}
+.post{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.meta{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute)}
+.who{font-weight:700;color:var(--ink)}
+.txt{white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0 0;unicode-bidi:plaintext;text-align:start}
+.imgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:6px;margin-top:10px}
+.imgs img{width:100%;border-radius:10px;display:block;max-height:420px;object-fit:cover;background:var(--line)}
+.post a.open{display:inline-block;margin-top:8px;font-size:14px;color:var(--mute)}
+.day{font-size:13px;font-weight:600;color:var(--mute);margin:18px 2px 8px}
+#more{display:block;margin:8px auto;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:10px 22px}
+.empty{color:var(--mute);text-align:center;padding:40px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><h1>Feed</h1><span id="upd">Loading…</span><button id="reload" aria-label="Refresh">↻</button></div>
+  <div class="chips" id="chips"></div>
+</header>
+<main>
+  <div id="warn"></div>
+  <div id="list"><p class="empty">Loading posts…</p></div>
+  <button id="more" hidden>Show more</button>
+</main>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:'#';
+let data=null,filter='all',shown=40;
+try{filter=localStorage.getItem('xf-filter')||'all'}catch(e){}
+
+const linkify=t=>esc(t).replace(/https?:\/\/[^\s<]+/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+const ago=d=>{const s=(Date.now()-d)/1000;if(s<60)return'now';if(s<3600)return Math.floor(s/60)+'m';if(s<86400)return Math.floor(s/3600)+'h';return d.toLocaleDateString(undefined,{day:'numeric',month:'short'})};
+const dayKey=d=>d.toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long'});
+
+function render(){
+  const acc=Object.fromEntries(data.accounts.map(a=>[a.handle,a]));
+  document.getElementById('chips').innerHTML=[{handle:'all',name:'All',color:'transparent'},...data.accounts].map(a=>
+    `<button class="chip" data-h="${esc(a.handle)}" aria-pressed="${filter===a.handle}" style="--c:${esc(a.color)}">${a.handle==='all'?'':'<span class="dot"></span>'}${esc(a.name)}</button>`).join('');
+  const bad=data.accounts.filter(a=>data.status?.[a.handle]&&!data.status[a.handle].ok);
+  document.getElementById('warn').innerHTML=bad.length?`<div class="warn">Couldn't reach a source for ${bad.map(a=>esc(a.name)).join(', ')} on the last check. Older posts are still shown; it retries every 30 minutes.</div>`:'';
+  const posts=data.posts.filter(p=>filter==='all'||p.handle===filter);
+  if(!posts.length){document.getElementById('list').innerHTML='<p class="empty">No posts yet. The first update can take a few minutes.</p>';document.getElementById('more').hidden=true;return}
+  let last='',out='';
+  for(const p of posts.slice(0,shown)){
+    const a=acc[p.handle]||{name:p.handle,color:'#888'};const d=p.date?new Date(p.date):null;
+    const k=d?dayKey(d):'';if(k!==last){out+=`<div class="day">${esc(k)}</div>`;last=k}
+    out+=`<article class="post" style="--c:${esc(a.color)}"><div class="meta"><span class="who">${esc(a.name)}</span><time title="${d?esc(d.toLocaleString()):''}">${d?esc(ago(d)):''}</time></div>
+      <p class="txt" dir="auto">${linkify(p.text)}</p>
+      ${p.images?.length?`<div class="imgs">${p.images.map(i=>`<img src="${esc(safeUrl(i))}" loading="lazy" referrerpolicy="no-referrer" alt="">`).join('')}</div>`:''}
+      <a class="open" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">Open on X ↗</a></article>`;
+  }
+  document.getElementById('list').innerHTML=out;
+  document.getElementById('more').hidden=posts.length<=shown;
+}
+
+async function load(){
+  const u=document.getElementById('upd');
+  try{
+    const r=await fetch('data/feed.json?t='+Date.now(),{cache:'no-store'});
+    if(!r.ok)throw new Error(r.status);
+    data=await r.json();
+    u.textContent=data.updated?'Updated '+ago(new Date(data.updated)):'';
+    render();
+  }catch(e){u.textContent='Offline';if(!data)document.getElementById('list').innerHTML='<p class="empty">No data yet. The first update runs within 30 minutes.</p>'}
+}
+
+document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;filter=b.dataset.h;shown=40;try{localStorage.setItem('xf-filter',filter)}catch(x){}render();scrollTo({top:0})});
+document.getElementById('more').addEventListener('click',()=>{shown+=40;render()});
+document.getElementById('reload').addEventListener('click',load);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+setInterval(load,10*60*1000);
+load();
+}
+</script>
+</body>
+</html>

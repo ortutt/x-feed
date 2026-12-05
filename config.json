@@ -1,0 +1,14 @@
+{
+  "accounts": [
+    {"handle": "gadi_eisenkot", "name": "Gadi Eisenkot", "color": "#2f6fb0"},
+    {"handle": "YairGolan1", "name": "Yair Golan", "color": "#c2410c"},
+    {"handle": "yairlapid", "name": "Yair Lapid", "color": "#0f766e"}
+  ],
+  "sources": [
+    "https://fxtwitter.com/{handle}/feed.xml",
+    "https://nitter.mie.foundation/{handle}/rss",
+    "https://nitter.net/{handle}/rss"
+  ],
+  "include_retweets": false,
+  "keep_per_account": 100
+}
