@@ -17,7 +17,8 @@ header{position:sticky;top:0;z-index:2;background:color-mix(in srgb,var(--bg) 88
 h1{font-size:22px;margin:0;font-weight:700;flex:1}
 #upd{color:var(--mute);font-size:13px;white-space:nowrap}
 button{font:inherit;color:inherit;cursor:pointer}
-#reload{border:1px solid var(--line);background:var(--card);border-radius:99px;width:36px;height:36px;font-size:17px;line-height:1}
+#reload{border:1px solid var(--line);background:var(--card);border-radius:99px;width:40px;height:40px;font-size:18px;line-height:1}
+#reload.spin{animation:spin .8s linear infinite;opacity:.6}@keyframes spin{to{transform:rotate(360deg)}}
 .chips{display:flex;gap:8px;overflow-x:auto;max-width:640px;margin:10px auto 0;padding-bottom:2px;scrollbar-width:none}
 .chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:7px 14px;min-height:38px;font-size:15px;display:flex;align-items:center;gap:7px}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -78,15 +79,63 @@ function render(){
   document.getElementById('more').hidden=posts.length<=shown;
 }
 
+// Live fetch straight from FxTwitter (it allows browser requests), same filters as scripts/fetch.py.
+const MRSS='http://search.yahoo.com/mrss/';
+function parseFeed(xml,handle){
+  const doc=new DOMParser().parseFromString(xml,'application/xml');
+  if(doc.querySelector('parsererror'))throw new Error('bad xml');
+  const out=[];
+  for(const it of doc.querySelectorAll('item')){
+    const g=t=>it.getElementsByTagName(t)[0]?.textContent?.trim()||'';
+    const title=g('title'),link=g('link')||g('guid'),desc=g('description');
+    const sid=(link.match(/\/status(?:es)?\/(\d+)/)||g('guid').match(/\/status(?:es)?\/(\d+)/)||[])[1];
+    if(!sid)continue;
+    const box=new DOMParser().parseFromString(desc||title,'text/html');
+    const imgs=[...box.querySelectorAll('img')].map(i=>i.getAttribute('src'));
+    for(const m of [...it.getElementsByTagNameNS(MRSS,'content'),...it.getElementsByTagName('enclosure')]){
+      const u=m.getAttribute('url');if(u&&(m.getAttribute('medium')==='image'||(m.getAttribute('type')||'').startsWith('image')))imgs.push(u)}
+    box.querySelectorAll('br').forEach(b=>b.replaceWith('\n'));
+    box.querySelectorAll('p').forEach(p=>p.append('\n\n'));
+    const text=(box.body.textContent||'').replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim();
+    const author=(link.match(/https?:\/\/[^/]+\/([^/]+)\/status/)||[])[1];
+    const rt=title.startsWith('RT by')||title.startsWith('RT @')||text.startsWith('RT @')||(author&&author.toLowerCase()!==handle.toLowerCase());
+    if(title.startsWith('R to @')||text.startsWith('@')||rt)continue;
+    const d=new Date(g('pubDate'));
+    out.push({id:sid,handle,text,images:[...new Set(imgs.filter(Boolean))].slice(0,4),date:isNaN(d)?null:d.toISOString(),url:`https://x.com/${handle}/status/${sid}`});
+  }
+  return out;
+}
+async function live(accounts){
+  const res=await Promise.allSettled(accounts.map(async a=>{
+    const r=await fetch(`https://fxtwitter.com/${encodeURIComponent(a.handle)}/feed.xml?t=${Date.now()}`,{cache:'no-store'});
+    if(!r.ok)throw new Error(r.status);
+    return parseFeed(await r.text(),a.handle);
+  }));
+  return res.map((r,i)=>({handle:accounts[i].handle,ok:r.status==='fulfilled'&&r.value.length>0,posts:r.status==='fulfilled'?r.value:[]}));
+}
+
+let busy=false;
 async function load(){
-  const u=document.getElementById('upd');
+  if(busy)return;busy=true;
+  const u=document.getElementById('upd'),btn=document.getElementById('reload');
+  btn.disabled=true;btn.classList.add('spin');u.textContent='Checking…';
   try{
     const r=await fetch('data/feed.json?t='+Date.now(),{cache:'no-store'});
     if(!r.ok)throw new Error(r.status);
-    data=await r.json();
-    u.textContent=data.updated?'Updated '+ago(new Date(data.updated)):'';
+    const stored=await r.json();const prevStatus=stored.status||{};
+    if(!data)data=stored;else{data.accounts=stored.accounts;const ids=new Set(data.posts.map(p=>p.id));data.posts.push(...stored.posts.filter(p=>!ids.has(p.id)))}
+    if(!data.posts.length)render();
+    const got=await live(data.accounts);
+    const byId=new Map(data.posts.map(p=>[p.id,p]));
+    for(const g of got)for(const p of g.posts)byId.set(p.id,{...byId.get(p.id),...p});
+    data.posts=[...byId.values()].sort((a,b)=>new Date(b.date||0)-new Date(a.date||0));
+    data.status={};
+    for(const g of got)data.status[g.handle]={ok:g.ok||!!prevStatus[g.handle]?.ok};
+    const okN=got.filter(g=>g.ok).length;
+    u.textContent=okN?'Checked '+new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'}):(stored.updated?'Saved copy · '+ago(new Date(stored.updated)):'Offline');
     render();
-  }catch(e){u.textContent='Offline';if(!data)document.getElementById('list').innerHTML='<p class="empty">No data yet. The first update runs within 30 minutes.</p>'}
+  }catch(e){u.textContent='Offline';if(!data)document.getElementById('list').innerHTML='<p class="empty">Couldn\'t load posts. Check your connection and tap ↻.</p>'}
+  finally{busy=false;btn.disabled=false;btn.classList.remove('spin')}
 }
 
 document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;filter=b.dataset.h;shown=40;try{localStorage.setItem('xf-filter',filter)}catch(x){}render();scrollTo({top:0})});
