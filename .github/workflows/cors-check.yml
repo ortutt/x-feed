@@ -1,0 +1,10 @@
+name: CORS check
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in https://fxtwitter.com/yairlapid/feed.xml https://api.fxtwitter.com/yairlapid https://nitter.mie.foundation/yairlapid/rss; do
+            echo "== $u"; curl -s -D - -o /dev/null -H "Origin: https://ortutt.github.io" "$u" | grep -iE "^(HTTP|access-control|content-type|cache-control)"
+          done
