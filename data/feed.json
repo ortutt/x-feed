@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:26:43.766023+00:00",
+ "updated": "2026-12-06T04:15:17.262186+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -19,25 +19,34 @@
  ],
  "status": {
   "gadi_eisenkot": {
-   "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-05T23:26:43.766023+00:00",
+   "ok": false,
+   "checked": "2026-12-06T04:15:17.262186+00:00",
    "last_ok": "2026-12-05T23:26:43.766023+00:00",
-   "count": 74
+   "errors": [
+    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
+    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
+    "nitter.net: HTTPError: HTTP Error 410: Gone"
+   ]
   },
   "YairGolan1": {
-   "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-05T23:26:43.766023+00:00",
+   "ok": false,
+   "checked": "2026-12-06T04:15:17.262186+00:00",
    "last_ok": "2026-12-05T23:26:43.766023+00:00",
-   "count": 86
+   "errors": [
+    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
+    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
+    "nitter.net: HTTPError: HTTP Error 410: Gone"
+   ]
   },
   "yairlapid": {
-   "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-05T23:26:43.766023+00:00",
+   "ok": false,
+   "checked": "2026-12-06T04:15:17.262186+00:00",
    "last_ok": "2026-12-05T23:26:43.766023+00:00",
-   "count": 16
+   "errors": [
+    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
+    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
+    "nitter.net: HTTPError: HTTP Error 410: Gone"
+   ]
   }
  },
  "posts": [
