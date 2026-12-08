@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:28:39.111943+00:00",
+ "updated": "2026-12-08T14:49:51.662729+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -19,34 +19,39 @@
  ],
  "status": {
   "gadi_eisenkot": {
-   "ok": false,
-   "checked": "2026-12-08T03:28:39.111943+00:00",
-   "last_ok": "2026-12-07T03:17:31.464269+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
-    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "fxtwitter.com",
+   "checked": "2026-12-08T14:49:51.662729+00:00",
+   "last_ok": "2026-12-08T14:49:51.662729+00:00",
+   "count": 85
   },
   "YairGolan1": {
-   "ok": false,
-   "checked": "2026-12-08T03:28:39.111943+00:00",
-   "last_ok": "2026-12-07T03:17:31.464269+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
-    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "fxtwitter.com",
+   "checked": "2026-12-08T14:49:51.662729+00:00",
+   "last_ok": "2026-12-08T14:49:51.662729+00:00",
+   "count": 76
   },
   "yairlapid": {
    "ok": true,
    "source": "fxtwitter.com",
-   "checked": "2026-12-08T03:28:39.111943+00:00",
-   "last_ok": "2026-12-08T03:28:39.111943+00:00",
-   "count": 16
+   "checked": "2026-12-08T14:49:51.662729+00:00",
+   "last_ok": "2026-12-08T14:49:51.662729+00:00",
+   "count": 34
   }
  },
  "posts": [
+  {
+   "id": "2129904942731125166",
+   "handle": "YairGolan1",
+   "text": "אנחנו מתחילים לעבוד.\n\nהגעתי לזירת הירי בסמוך לנצרת, איפה שבמוצ״ש האחרון חמישה בני אדם נפצעו בידי ארגוני הפשיעה.\n\nזה מה שבן גביר השאיר אחריו. עבריינים שהרגישו חופשיים לירות, להרוג ולסחוט, ואזרחים שנאלצו להתרגל לחיות בפחד.\n\nאנחנו נכנסים לממשלה כדי להחזיר את המשילות, הביטחון האישי ואת שלטון החוק. המשטרה תחזור לשרת אתכם, אזרחי ישראל. את כולכם.\n\nהיא תגיע כשאתם קוראים לה. היא תפעל נגד מי שסוחט אתכם, נגד מי שיורה ברחוב שלכם ונגד מי שנותן את ההוראה.\n\nהחיים שלכם יקרים לנו. הילדים שלכם צריכים לצאת לשחק ולחזור הביתה בשלום. העבודה שלי תהיה לדאוג לזה.",
+   "images": [
+    "https://pbs.twimg.com/media/HY7xP-SXEAA_OVq.jpg?name=orig"
+   ],
+   "date": "2026-12-07T11:44:44+00:00",
+   "url": "https://x.com/YairGolan1/status/2129904942731125166",
+   "retweet": false
+  },
   {
    "id": "2129671188725268878",
    "handle": "gadi_eisenkot",
