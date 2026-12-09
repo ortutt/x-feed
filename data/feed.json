@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:15:29.945493+00:00",
+ "updated": "2026-12-09T13:32:18.606359+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -19,31 +19,56 @@
  ],
  "status": {
   "gadi_eisenkot": {
-   "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-09T01:15:29.945493+00:00",
-   "last_ok": "2026-12-09T01:15:29.945493+00:00",
-   "count": 57
-  },
-  "YairGolan1": {
    "ok": false,
-   "checked": "2026-12-09T01:15:29.945493+00:00",
-   "last_ok": "2026-12-08T14:49:51.662729+00:00",
+   "checked": "2026-12-09T13:32:18.606359+00:00",
+   "last_ok": "2026-12-09T01:15:29.945493+00:00",
    "errors": [
     "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
     "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
     "nitter.net: HTTPError: HTTP Error 410: Gone"
    ]
   },
-  "yairlapid": {
+  "YairGolan1": {
    "ok": true,
    "source": "fxtwitter.com",
-   "checked": "2026-12-09T01:15:29.945493+00:00",
+   "checked": "2026-12-09T13:32:18.606359+00:00",
+   "last_ok": "2026-12-09T13:32:18.606359+00:00",
+   "count": 39
+  },
+  "yairlapid": {
+   "ok": false,
+   "checked": "2026-12-09T13:32:18.606359+00:00",
    "last_ok": "2026-12-09T01:15:29.945493+00:00",
-   "count": 34
+   "errors": [
+    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
+    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
+    "nitter.net: HTTPError: HTTP Error 410: Gone"
+   ]
   }
  },
  "posts": [
+  {
+   "id": "2130615482151756053",
+   "handle": "YairGolan1",
+   "text": "באנו חושך לגרש",
+   "images": [
+    "https://pbs.twimg.com/media/HZF3fCaWsAAmpYP.jpg?name=orig"
+   ],
+   "date": "2026-12-09T10:48:10+00:00",
+   "url": "https://x.com/YairGolan1/status/2130615482151756053",
+   "retweet": false
+  },
+  {
+   "id": "2130589275922088321",
+   "handle": "YairGolan1",
+   "text": "מבטלים את ההפיכה 🤝\n\nאחרי שחברי, ח״כ גלעד קריב, הוביל בוועדה את הדיונים לביטול החוק שנועד לשנות את הרכב הוועדה לבחירת שופטים ולפגוע בעצמאות מערכת המשפט, כעת השלמנו את המהלך והעברנו את ביטול החוק בקריאה שלישית.\n\nצעד נוסף בפירוק ההפיכה המשטרית. הבטחנו לתקן - ואנחנו מקיימים.\n\nקרדיט: יונתן זינדל, פלאש 90",
+   "images": [
+    "https://pbs.twimg.com/media/HZFfpt-XMAARRmJ.jpg?name=orig"
+   ],
+   "date": "2026-12-09T09:04:02+00:00",
+   "url": "https://x.com/YairGolan1/status/2130589275922088321",
+   "retweet": false
+  },
   {
    "id": "2130369191337152594",
    "handle": "gadi_eisenkot",
@@ -51,6 +76,17 @@
    "images": [],
    "date": "2026-12-08T18:29:30+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2130369191337152594",
+   "retweet": false
+  },
+  {
+   "id": "2130365602732880050",
+   "handle": "YairGolan1",
+   "text": "98.6% מצירי המפלגה הצביעו כעת על הצטרפות המפלגה לממשלה ברשות איזנקוט.\n\nלפני הבחירות הבטחנו ארבעה דברים: אמרנו שקול לדמוקרטים הוא קול בטוח לביטול חוקי ההפיכה ולהקמת ועדת חקירה ממלכתית. אמרנו שתהיה שותפות יהודית־ערבית. ואמרנו שנעיף את נתניהו. עמדנו בכל אחת מההבטחות.\n\nההסכמות שהשגנו מבטאות את ההתחייבות שלנו לציבור. החתימה עוד לפנינו, ואנחנו עושים כל מה שבידינו כדי להשלים את המלאכה ולהקים ממשלה.",
+   "images": [
+    "https://pbs.twimg.com/media/HZCUOKpXUAEJagP.jpg?name=orig"
+   ],
+   "date": "2026-12-08T18:15:14+00:00",
+   "url": "https://x.com/YairGolan1/status/2130365602732880050",
    "retweet": false
   },
   {
