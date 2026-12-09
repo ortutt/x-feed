@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:49:51.662729+00:00",
+ "updated": "2026-12-09T01:15:29.945493+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -21,26 +21,38 @@
   "gadi_eisenkot": {
    "ok": true,
    "source": "fxtwitter.com",
-   "checked": "2026-12-08T14:49:51.662729+00:00",
-   "last_ok": "2026-12-08T14:49:51.662729+00:00",
-   "count": 85
+   "checked": "2026-12-09T01:15:29.945493+00:00",
+   "last_ok": "2026-12-09T01:15:29.945493+00:00",
+   "count": 57
   },
   "YairGolan1": {
-   "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-08T14:49:51.662729+00:00",
+   "ok": false,
+   "checked": "2026-12-09T01:15:29.945493+00:00",
    "last_ok": "2026-12-08T14:49:51.662729+00:00",
-   "count": 76
+   "errors": [
+    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
+    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
+    "nitter.net: HTTPError: HTTP Error 410: Gone"
+   ]
   },
   "yairlapid": {
    "ok": true,
    "source": "fxtwitter.com",
-   "checked": "2026-12-08T14:49:51.662729+00:00",
-   "last_ok": "2026-12-08T14:49:51.662729+00:00",
+   "checked": "2026-12-09T01:15:29.945493+00:00",
+   "last_ok": "2026-12-09T01:15:29.945493+00:00",
    "count": 34
   }
  },
  "posts": [
+  {
+   "id": "2130369191337152594",
+   "handle": "gadi_eisenkot",
+   "text": "ח״כ חילי טרופר הודיע לי על החלטתו להתפטר מהכנסת.\n\nחילי פועל באופן ראוי ומכבד את הסיכום שלנו מראש.\n\nאני מבקש להודות לו על שותפות ארוכת שנים, על הדרך המשותפת ועל עשייתו הציבורית הענפה למען החברה הישראלית. אין לי ספק כי ימשיך לתרום ולהשפיע על עתידה של המדינה בכל דרך שבה יבחר, ואני מאחל לו הצלחה רבה בהמשך.",
+   "images": [],
+   "date": "2026-12-08T18:29:30+00:00",
+   "url": "https://x.com/gadi_eisenkot/status/2130369191337152594",
+   "retweet": false
+  },
   {
    "id": "2129904942731125166",
    "handle": "YairGolan1",
