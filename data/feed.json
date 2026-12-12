@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:08:19.166357+00:00",
+ "updated": "2026-12-12T03:40:33.118931+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -19,37 +19,245 @@
  ],
  "status": {
   "gadi_eisenkot": {
-   "ok": false,
-   "checked": "2026-12-11T10:08:19.166357+00:00",
-   "last_ok": "2026-12-10T20:04:38.555046+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
-    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "fxtwitter.com",
+   "checked": "2026-12-12T03:40:33.118931+00:00",
+   "last_ok": "2026-12-12T03:40:33.118931+00:00",
+   "count": 86
   },
   "YairGolan1": {
-   "ok": false,
-   "checked": "2026-12-11T10:08:19.166357+00:00",
-   "last_ok": "2026-12-10T20:04:38.555046+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
-    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "fxtwitter.com",
+   "checked": "2026-12-12T03:40:33.118931+00:00",
+   "last_ok": "2026-12-12T03:40:33.118931+00:00",
+   "count": 86
   },
   "yairlapid": {
-   "ok": false,
-   "checked": "2026-12-11T10:08:19.166357+00:00",
-   "last_ok": "2026-12-10T20:04:38.555046+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
-    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "fxtwitter.com",
+   "checked": "2026-12-12T03:40:33.118931+00:00",
+   "last_ok": "2026-12-12T03:40:33.118931+00:00",
+   "count": 76
   }
  },
  "posts": [
+  {
+   "id": "2131501044819448131",
+   "handle": "yairlapid",
+   "text": "Thank you, @SenatorWong. Israel values its longstanding relationship with Australia, and I welcome the opportunity to work together on our shared priorities. Progress toward regional stability depends on open, respectful bilateral diplomatic engagement.\nCongratulations to @yairlapid on his appointment as Foreign Minister. Australia will work with the new Israeli Government to advance our bilateral priorities and to progress a lasting peace in the Middle East.",
+   "images": [],
+   "date": "2026-12-11T21:27:05+00:00",
+   "url": "https://x.com/yairlapid/status/2131501044819448131",
+   "retweet": false
+  },
+  {
+   "id": "2131488847594754369",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם שר החוץ המצרי, ד\"ר בדר עבד אל-עאטי. דנו בסוגיות האזוריות השונות וסיכמנו להיפגש בקרוב 🇮🇱🇪🇬",
+   "images": [],
+   "date": "2026-12-11T20:38:37+00:00",
+   "url": "https://x.com/yairlapid/status/2131488847594754369",
+   "retweet": false
+  },
+  {
+   "id": "2131456594034540755",
+   "handle": "yairlapid",
+   "text": "שוחחתי מוקדם יותר הערב עם שר החוץ של מרוקו, נאסר בוריטה. קיימנו שיחה חמה במסגרתה הוא בירך אותי על הקמת ממשלה חדשה בישראל.\n\nדיברנו על המשך חיזוק היחסים בין המדינות, בדגש על חידוש פעילותו של פורום הנגב וכן על האתגרים וההזדמנויות באזור. סיכמנו שניפגש בקרוב. 🇮🇱🇲🇦",
+   "images": [],
+   "date": "2026-12-11T18:30:27+00:00",
+   "url": "https://x.com/yairlapid/status/2131456594034540755",
+   "retweet": false
+  },
+  {
+   "id": "2131429592124579949",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם ניקולאי מלדנוב, מנכ״ל מועצת השלום לניהול עזה. דנו במאמצים לקידום יציבות וביטחון באזור. הדגשתי את מחויבותה של ישראל לביטחון אזרחיה ולשיתוף פעולה עם הקהילה הבינלאומית.\n\n@nmladenov",
+   "images": [],
+   "date": "2026-12-11T16:43:09+00:00",
+   "url": "https://x.com/yairlapid/status/2131429592124579949",
+   "retweet": false
+  },
+  {
+   "id": "2131425313171116135",
+   "handle": "yairlapid",
+   "text": "Thank you @DrSJaishankar!\n\nIndia is a close friend and partner of Israel and I’m looking forward to continuing our work together strengthening the important ties between our two nations. 🇮🇱🇮🇳\nCongratulations to @yairlapid on assuming the role of Foreign Minister of Israel. Look forward to working with you to further strengthen our Special Strategic Partnership for Peace, Innovation & Prosperity. 🇮🇳 🇮🇱",
+   "images": [],
+   "date": "2026-12-11T16:26:09+00:00",
+   "url": "https://x.com/yairlapid/status/2131425313171116135",
+   "retweet": false
+  },
+  {
+   "id": "2131423577165484529",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם דוברבקה שוויצה, נציבת האיחוד האירופי לענייני הים התיכון, דיברנו על חשיבות השותפות החזקה בין ישראל למדינות אירופה והתמודדות משותפות עם אתגרי האזור. סיכמנו להיפגש בקרוב.\n\n@dubravkasuica",
+   "images": [],
+   "date": "2026-12-11T16:19:15+00:00",
+   "url": "https://x.com/yairlapid/status/2131423577165484529",
+   "retweet": false
+  },
+  {
+   "id": "2131407122353078745",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם אניטה אורבן, סגן ראש הממשלה ושרת החוץ ההונגריה. היחסים בין המדינות שלנו הן יחסים חשובים ואנו חולקים ערכים משותפים. סיכמנו כי נמשיך לפעול יחד למען האינטרסים המשותפים וכי ניפגש בקרוב. @_OrbanAnita",
+   "images": [],
+   "date": "2026-12-11T15:13:52+00:00",
+   "url": "https://x.com/yairlapid/status/2131407122353078745",
+   "retweet": false
+  },
+  {
+   "id": "2131395732200444400",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם צבי ופני, שגריר ישראל בהולנד שהוחזר לארץ בזמן הממשלה היוצאת. בישרתי לו כי החלטתי להשיב אותו באופן מייידי להולנד.",
+   "images": [],
+   "date": "2026-12-11T14:28:36+00:00",
+   "url": "https://x.com/yairlapid/status/2131395732200444400",
+   "retweet": false
+  },
+  {
+   "id": "2131385104006074784",
+   "handle": "gadi_eisenkot",
+   "text": "אזרחי ישראל,\n\nמספר דברים קצרים ממני אליכם לקראת שבת:\n\nתמה תקופת המילים, הגיעה עת המעשים.\n\nכבר הבוקר, החלו שרי הממשלה בפגישות עבודה וחפיפה ממושכות עם גורמי המקצוע.\n\nבימים הקרובים תמנה הממשלה שורת בעלי תפקידים ואנשים מקצוע מצוינים וכשירים, במטרה לייצב ולהתחיל לשקם את מוסדות המדינה, משרדי הממשלה ואמון הציבור.\n\nכפי שאמרתי: המבחן היחיד שיעמוד בפני כל משרת ציבור, הוא נאמנותו לממלכה ולאינטרס הלאומי.\n\nלא יהיו פשרות במבחן הממלכתיות והמקצועיות.\n\nאמש, שוחחתי עם נשיא ארצות הברית, דונלד טראמפ. דיברנו על ההזדמנויות האזוריות שעל הפרק, והן רבות, וקבענו להיפגש בהקדם. אני בטוח שנביא להישגים גדולים יחד. בימים הקרובים, יחד עם שר החוץ לפיד, בכוונתי להשלים שורת שיחות עם בעלות בריתה הותיקות של ישראל.\n\nמיד לאחר השיחה עם הנשיא טראמפ, קיימנו את ישיבת הממשלה הראשונה של הממשלה ה-38, בה אישרנו את הרכבו של הקבינט המדיני-ביטחוני.\n\nלאורך הצהריים, קיימתי פגישות ושיחות ביטחוניות ומדיניות, בהן בין היתר פגישת חפיפה עם ראש הממשלה לשעבר, חבר הכנסת בנימין נתניהו.\n\nאויבי ישראל וחורשי רעתנו צריכים לדעת: אין ואקום שלטוני בישראל, ושלא יחשבו שיהיה חסד של תקופת חילופי שלטון. נעמוד על האינטרסים הלאומיים ונשמור עליהם מכל משמר.\n\nמדינת ישראל נמצאת בידיים בטוחות.\n\nאני סומך על שרי הממשלה ויודע שהם האנשים המתאימים לממש את השינוי הנחוץ לו חיכינו.\n\nיש לנו תכניות רציניות ומקיפות לשיפור החיים במדינת ישראל ותיקון הפערים והשברים שהועמקו בשנים האחרונות. אמרתי לשרים הלילה כי בעוד שהעבודה רבה ועלינו לפעול במהירות ובנחישות, עלינו לגלות רגישות ואיפוק. אל לנו לזלזל בפחדים של אלו שלא בחרו בנו, ואל לנו להתעלם מחששותיהם.\n\nמוטלת עלינו החובה לגבש אסטרטגיה לאומית ארוכת טווח, לסמן יעדים ובבוא העת להתייצב בפני הציבור, להסביר את עשייתנו ולענות על שאלות.\n\nכך צריכה לנהוג הנהגה ממלכתית ודמוקרטית. כך בכוונתי שננהג.\n\nאחיי ואחיותיי הישראלים, שבועות וחודשים משמעותיים בפנינו. עכשיו זמן התיקון. עכשיו הזמן לדומם את מנועי הקמפיין ולהתמקד בעשייה למען מדינת ישראל ואזרחיה כולם.\n\nאני מבקש מכולם, מבעד להמולת הכותרות ורעשי הרקע שילוו אותנו בזמן הקרוב, לבחון את המעשים שלנו באופן ענייני.\n\n____\n\nהבוקר קיימנו, משפחתי ואני, את האזכרה של בני האהוב, גל, שנפל השבוע, לפני שלוש שנים.\n\nיצאתי מהאזכרה מחוזק בתחושת החובה העמוקה להיות ראוי - למחיר ולאובדן, ולכם, אזרחי ישראל כולם, אלו שבחרו בי, ואלו שלא.\n\nאני מרגיש את כובד האחריות על כתפיי, ואני מבטיח שאעשה כל שבכוחי כדי להצדיק את האמון שניתן בי.\n\nכפי שאמרתי אתמול: כאב המלחמה לעולם לא יימחק ואי-אפשר לשנות את העבר. אך ניתן לצמוח מתוך הדבר, ניתן לבנות ולהיבנות מחדש.\n\nיש לנו ההזדמנות לכתוב פרק חדש לישראל.\n\nפרק טוב בהרבה.\n\nבואו ניקח את ההזדמנות הזו שניתנה לנו בשתי הידיים.\n\nאני מתחייב שכך אעשה.\n\nשבת שלום🇮🇱",
+   "images": [
+    "https://pbs.twimg.com/media/HZQzc0OW4AEbum3.jpg?name=orig",
+    "https://pbs.twimg.com/media/HZQzc0UW8AA6JV-.jpg?name=orig",
+    "https://pbs.twimg.com/media/HZQzc0TXgAATszr.jpg?name=orig"
+   ],
+   "date": "2026-12-11T13:46:22+00:00",
+   "url": "https://x.com/gadi_eisenkot/status/2131385104006074784",
+   "retweet": false
+  },
+  {
+   "id": "2131375245940359201",
+   "handle": "YairGolan1",
+   "text": "החלטתו של שר הביטחון, אביגדור ליברמן, להחזיר את השימוש בצווי מעצר מנהליים היא צעד נכון וחשוב במאבק בטרור. טרור הוא טרור.\n\nמול כל מי שמתכנן פיגוע או מבצע אותו - יהודי או ערבי - נפעל בנחישות. כשרבין אמר שאלימות היא כרסום יסודות הדמוקרטיה, הוא הציב קו ברור: במדינת ישראל איש לא יכתיב מדיניות בכוח הזרוע.\n\nמשטרת ישראל תחזור להיות זרוע אכיפה משמעותי בטיפול בטרור, תפעל בשיתוף פעולה הדוק עם צה״ל ושב״כ ביהודה ושומרון, כדי לסכל פיגועים ולהגן על חיי אדם. האחריות לביטחונה, מעמדה הבינלאומי ולעתידה המדיני של ישראל היא בידי הממשלה. לא ניתן לטרור לקבוע אותם.",
+   "images": [],
+   "date": "2026-12-11T13:07:12+00:00",
+   "url": "https://x.com/YairGolan1/status/2131375245940359201",
+   "retweet": false
+  },
+  {
+   "id": "2131373190567899353",
+   "handle": "yairlapid",
+   "text": "I spoke with @USAmbIsrael Mike Huckabee on the importance of cooperation and strengthening the special relationship between the US and Israel.\n\nWe’re looking forward to working together to advance our shared interests and we agreed to meet soon. 🇮🇱🇺🇸",
+   "images": [],
+   "date": "2026-12-11T12:59:02+00:00",
+   "url": "https://x.com/yairlapid/status/2131373190567899353",
+   "retweet": false
+  },
+  {
+   "id": "2131372927715320315",
+   "handle": "yairlapid",
+   "text": "שוחחתי ביממה האחרונה עם שגריר ארה״ב בישראל מייק האקבי. דיברנו על חשיבות שיתוף הפעולה וחיזוק היחסים המיוחדים בין ארה״ב לישראל. אנחנו מצפים לעבוד ביחד למען האינטרסים המשותפים וסיכמנו להיפגש בקרוב 🇮🇱🇺🇸\n\n@USAmbIsrael",
+   "images": [],
+   "date": "2026-12-11T12:57:59+00:00",
+   "url": "https://x.com/yairlapid/status/2131372927715320315",
+   "retweet": false
+  },
+  {
+   "id": "2131275273186545671",
+   "handle": "yairlapid",
+   "text": "שוחחתי הלילה עם שרת החוץ של האיחוד האירופי, קאיה קאלאס. דיברנו על חשיבות השותפות החזקה בין ישראל למדינות אירופה והתמודדות משותפות עם אתגרי האזור. סיכמנו להיפגש בקרוב.",
+   "images": [],
+   "date": "2026-12-11T06:29:56+00:00",
+   "url": "https://x.com/yairlapid/status/2131275273186545671",
+   "retweet": false
+  },
+  {
+   "id": "2131165112337826206",
+   "handle": "yairlapid",
+   "text": "I spoke a short while ago with Secretary of State @SecRubio. We had a friendly conversation and are looking forward to working together to tackle the various challenges and take advantage of opportunities in the region. We agreed to meet soon. 🇮🇱🇺🇸",
+   "images": [],
+   "date": "2026-12-10T23:12:12+00:00",
+   "url": "https://x.com/yairlapid/status/2131165112337826206",
+   "retweet": false
+  },
+  {
+   "id": "2131162495176016316",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם מזכיר המדינה האמריקאי, מרקו רוביו. ניהלנו שיחה חמה, שבמהלכה הבענו ציפייה לעבודה משותפת בהתמודדות עם האתגרים השונים ובמימוש ההזדמנויות באזור.  סיכמנו להיפגש בקרוב.\n\n@marcorubio",
+   "images": [],
+   "date": "2026-12-10T23:01:48+00:00",
+   "url": "https://x.com/yairlapid/status/2131162495176016316",
+   "retweet": false
+  },
+  {
+   "id": "2131151505466048733",
+   "handle": "YairGolan1",
+   "text": "🇮🇱❤️",
+   "images": [
+    "https://pbs.twimg.com/media/HZNe-9oWgAAef1R.jpg?name=orig"
+   ],
+   "date": "2026-12-10T22:18:08+00:00",
+   "url": "https://x.com/YairGolan1/status/2131151505466048733",
+   "retweet": false
+  },
+  {
+   "id": "2131151301664739567",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן עם שר החוץ של בחריין, עבד א-לטיף בן ראשד א-זיאני. קיימנו שיחה חמה וחברית שעסקה בחשיבות חיזוק היחסים בין המדינות ובאתגרים וההזדמנויות באזור.",
+   "images": [],
+   "date": "2026-12-10T22:17:19+00:00",
+   "url": "https://x.com/yairlapid/status/2131151301664739567",
+   "retweet": false
+  },
+  {
+   "id": "2131140130555482180",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם חברי הטוב, שר החוץ של איחוד האמירויות, עבדאללה בן זאיד אל נהיאן. דנו ביחסים הבילטרליים בין המדינות, וכן בהתפתחויות האזוריות והבינלאומיות האחרונות. השר הזמין אותי לבקר באיחוד האמירויות בקרוב וכך אעשה.\n\n@ABZayed",
+   "images": [],
+   "date": "2026-12-10T21:32:56+00:00",
+   "url": "https://x.com/yairlapid/status/2131140130555482180",
+   "retweet": false
+  },
+  {
+   "id": "2131133175791247605",
+   "handle": "YairGolan1",
+   "text": "אני מתחייב כחבר ממשלה לשמור אמונים למדינת ישראל ולחוקיה, למלא באמונה את תפקידי כחבר הממשלה ולקיים את החלטות הכנסת.\n\nMedia",
+   "images": [],
+   "date": "2026-12-10T21:05:18+00:00",
+   "url": "https://x.com/YairGolan1/status/2131133175791247605",
+   "retweet": false
+  },
+  {
+   "id": "2131127481503740365",
+   "handle": "gadi_eisenkot",
+   "text": "🇮🇱",
+   "images": [
+    "https://pbs.twimg.com/media/HZNJJSwXYAAOFCN.jpg?name=orig"
+   ],
+   "date": "2026-12-10T20:42:40+00:00",
+   "url": "https://x.com/gadi_eisenkot/status/2131127481503740365",
+   "retweet": false
+  },
+  {
+   "id": "2131127345398366301",
+   "handle": "yairlapid",
+   "text": "אני, יאיר לפיד, מתחייב כחבר הממשלה לשמור אמונים למדינת ישראל ולחוקיה, למלא באמונה את תפקידי כחבר הממשלה ולקיים את החלטות הכנסת",
+   "images": [
+    "https://pbs.twimg.com/media/HZNJBjaXsAE9Wr0.jpg?name=orig"
+   ],
+   "date": "2026-12-10T20:42:08+00:00",
+   "url": "https://x.com/yairlapid/status/2131127345398366301",
+   "retweet": false
+  },
+  {
+   "id": "2131122229320798703",
+   "handle": "YairGolan1",
+   "text": "ויהי אור 🇮🇱",
+   "images": [],
+   "date": "2026-12-10T20:21:48+00:00",
+   "url": "https://x.com/YairGolan1/status/2131122229320798703",
+   "retweet": false
+  },
+  {
+   "id": "2131122070939750713",
+   "handle": "yairlapid",
+   "text": "מתחילים לעבוד. מברך את חברי, ראש ממשלת ישראל ה-15 גדי איזנקוט.\n\nביחד נעבוד להביא תיקון לאזרחי ישראל. נשמור על ביטחון כל אזרחינו, נשפר את היחסים הבינלאומיים ונחזק את הכלכלה.",
+   "images": [],
+   "date": "2026-12-10T20:21:10+00:00",
+   "url": "https://x.com/yairlapid/status/2131122070939750713",
+   "retweet": false
+  },
   {
    "id": "2131103822399275330",
    "handle": "gadi_eisenkot",
@@ -2322,15 +2530,6 @@
    "images": [],
    "date": "2026-10-27T20:12:38+00:00",
    "url": "https://x.com/yairlapid/status/2115174857579069934",
-   "retweet": false
-  },
-  {
-   "id": "2115172894938726736",
-   "handle": "YairGolan1",
-   "text": "הציבור אמר את דברו, הוא פיטר את ממשלת נתניהו. קיבלנו הזדמנות היסטורית להקים ממשלת שינוי אמיתית בישראל ואנחנו לא מתכוונים לוותר עליה. אנחנו מייצגים כאן ציבור אדיר, שנלחם ברחובות במשך 4 שנים, שהתפקד למפלגה ויצא לשטח לשכנע. אנחנו הולכים לעשות הכל כדי להבטיח שממשלה כזו תקום.\n\nאנחנו מוכנים לעבוד עם כל השותפים שלנו, לגשר על הפערים ולקחת אחריות.\n\nהציבור אמר את דברו. עכשיו תורנו לעשות את העבודה.",
-   "images": [],
-   "date": "2026-10-27T20:04:50+00:00",
-   "url": "https://x.com/YairGolan1/status/2115172894938726736",
    "retweet": false
   },
   {
