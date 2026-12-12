@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:40:33.118931+00:00",
+ "updated": "2026-12-12T19:29:08.384607+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -21,23 +21,29 @@
   "gadi_eisenkot": {
    "ok": true,
    "source": "fxtwitter.com",
-   "checked": "2026-12-12T03:40:33.118931+00:00",
-   "last_ok": "2026-12-12T03:40:33.118931+00:00",
+   "checked": "2026-12-12T19:29:08.384607+00:00",
+   "last_ok": "2026-12-12T19:29:08.384607+00:00",
    "count": 86
   },
   "YairGolan1": {
-   "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-12T03:40:33.118931+00:00",
+   "ok": false,
+   "checked": "2026-12-12T19:29:08.384607+00:00",
    "last_ok": "2026-12-12T03:40:33.118931+00:00",
-   "count": 86
+   "errors": [
+    "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
+    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
+    "nitter.net: HTTPError: HTTP Error 410: Gone"
+   ]
   },
   "yairlapid": {
-   "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-12T03:40:33.118931+00:00",
+   "ok": false,
+   "checked": "2026-12-12T19:29:08.384607+00:00",
    "last_ok": "2026-12-12T03:40:33.118931+00:00",
-   "count": 76
+   "errors": [
+    "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
+    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
+    "nitter.net: HTTPError: HTTP Error 410: Gone"
+   ]
   }
  },
  "posts": [
