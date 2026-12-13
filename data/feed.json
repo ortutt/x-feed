@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:29:08.384607+00:00",
+ "updated": "2026-12-13T08:08:18.218150+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -21,32 +21,199 @@
   "gadi_eisenkot": {
    "ok": true,
    "source": "fxtwitter.com",
-   "checked": "2026-12-12T19:29:08.384607+00:00",
-   "last_ok": "2026-12-12T19:29:08.384607+00:00",
+   "checked": "2026-12-13T08:08:18.218150+00:00",
+   "last_ok": "2026-12-13T08:08:18.218150+00:00",
    "count": 86
   },
   "YairGolan1": {
-   "ok": false,
-   "checked": "2026-12-12T19:29:08.384607+00:00",
-   "last_ok": "2026-12-12T03:40:33.118931+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
-    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "fxtwitter.com",
+   "checked": "2026-12-13T08:08:18.218150+00:00",
+   "last_ok": "2026-12-13T08:08:18.218150+00:00",
+   "count": 87
   },
   "yairlapid": {
-   "ok": false,
-   "checked": "2026-12-12T19:29:08.384607+00:00",
-   "last_ok": "2026-12-12T03:40:33.118931+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
-    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "fxtwitter.com",
+   "checked": "2026-12-13T08:08:18.218150+00:00",
+   "last_ok": "2026-12-13T08:08:18.218150+00:00",
+   "count": 83
   }
  },
  "posts": [
+  {
+   "id": "2131872108468666831",
+   "handle": "yairlapid",
+   "text": "Thank you @HoxhaFer!\n\nOur countries and peoples share deep historical ties. We will never forget the courage and humanity demonstrated by the Albanian people in saving Jews during the Holocaust, and we deeply appreciate your commitment to combating antisemitism.\n\nI’m looking forward to strengthening the friendship and partnership between our countries and to meeting you in person.\n\n🇮🇱🇦🇱\nCongratulations to @yairlapid on your return as Foreign Minister of Israel! #Albania deeply values its historic friendship and strong partnership with #Israel. Building on our recently signed General Cooperation Agreement, I look forward to working closely together to deepen",
+   "images": [],
+   "date": "2026-12-12T22:01:33+00:00",
+   "url": "https://x.com/yairlapid/status/2131872108468666831",
+   "retweet": false
+  },
+  {
+   "id": "2131862162133955064",
+   "handle": "yairlapid",
+   "text": "Thank you very much @BuschEbba!\n\nI know you are a great friend of Israel. As we both begin our tenures, I look forward to the chance to work together to deepen ties between our two countries. 🇮🇱🇸🇪\nWarm congratulations to @yairlapid, Israel’s new Foreign Minister. I wish you every success as you take on this important responsibility. At a time of significant challenges for the region, I look forward to working together in support of peace and stability.",
+   "images": [],
+   "date": "2026-12-12T21:22:02+00:00",
+   "url": "https://x.com/yairlapid/status/2131862162133955064",
+   "retweet": false
+  },
+  {
+   "id": "2131854494673633349",
+   "handle": "yairlapid",
+   "text": "I spoke a short while ago with Foreign Secretary @Ed_Miliband. He extended his congratulations on the formation of the new government in Israel.\n\nThe partnership between Israel and the United Kingdom is a strategic one. We must repair and strengthen ties between our countries and promote our shared interests in order to help shape a better future for the region. 🇮🇱🇬🇧",
+   "images": [],
+   "date": "2026-12-12T20:51:34+00:00",
+   "url": "https://x.com/yairlapid/status/2131854494673633349",
+   "retweet": false
+  },
+  {
+   "id": "2131849291362697268",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם שר החוץ הבריטי, אד מיליבנד. השר בירך אותי על הקמת ממשלה חדשה בישראל.  השותפות בין ישראל לבריטניה היא שותפות אסטרטגית, עלינו לתקן ולחזק את היחסים בין המדינות ולקדם את האינטרסים המשותפים שלנו למען עתיד טוב יותר לאזור. 🇮🇱🇬🇧\n\n@Ed_Miliband",
+   "images": [],
+   "date": "2026-12-12T20:30:53+00:00",
+   "url": "https://x.com/yairlapid/status/2131849291362697268",
+   "retweet": false
+  },
+  {
+   "id": "2131846537156444360",
+   "handle": "yairlapid",
+   "text": "Thank you @CKombos for your warm wishes!\n\nI look forward to seeing you soon in Israel and to working closely together to further strengthen and deepen the strategic partnership between Israel and Cyprus.\n\n🇮🇱🇨🇾\nWarm congratulations @yairlapid on your appointment as Foreign Minister of Israel. I look forward to working together to further deepen our strategic partnership, as well as to an open and constructive dialogue. @CyprusinIsrael",
+   "images": [],
+   "date": "2026-12-12T20:19:56+00:00",
+   "url": "https://x.com/yairlapid/status/2131846537156444360",
+   "retweet": false
+  },
+  {
+   "id": "2131838745116553376",
+   "handle": "YairGolan1",
+   "text": "חופש המחאה הוא ערך יסוד בדמוקרטיה הישראלית. כשר לביטחון הפנים, אפעל לשמור עליו ולהגן על זכותו של כל אדם להפגין, גם נגד הממשלה שאני חבר בה.\n\nאבל חופש המחאה אינו היתר להסתה לאלימות. קריאות כמו ״מוות לערבים״ ואיומים על נבחרי ציבור הם קו אדום. נפעל בנחישות נגד הסתה לאלימות, ללא הבדל בין צדדים פוליטיים.\n\nנגן על חופש המחאה. לא נאפשר הסתה לאלימות.",
+   "images": [],
+   "date": "2026-12-12T19:48:59+00:00",
+   "url": "https://x.com/YairGolan1/status/2131838745116553376",
+   "retweet": false
+  },
+  {
+   "id": "2131829085223428468",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם שר החוץ הקרואטי גורדן גרליץ׳ רדמן. הוא בירך אותי על החלפת הממשלה בישראל. דנו בחשיבות חיזוק היחסים בין שתי המדינות שלנו. 🇮🇱🇭🇷\n\n@grlicradman",
+   "images": [],
+   "date": "2026-12-12T19:10:36+00:00",
+   "url": "https://x.com/yairlapid/status/2131829085223428468",
+   "retweet": false
+  },
+  {
+   "id": "2131816717621903373",
+   "handle": "YairGolan1",
+   "text": "אני שמח למנות למנכ״ל המשרד לביטחון פנים את תומר לוטן.\n\nתומר היה מנכ״ל המשרד בממשלה ה-36, הוא איש מקצוע מוערך ומנוסה, שהוכיח את יכולותיו והוביל עבודה משמעותית לצמצום הפשיעה. אני שמח על כניסתו לתפקיד ובטוח שיביא איתו ניסיון, מקצועיות ומחויבות רבה. אני משוכנע שתומר יוביל יחד עם כלל גופי המשרד להישגים משמעותיים במאבק בפשיעה, בחיזוק המשילות ובהגברת הביטחון האישי של אזרחי ישראל. מאחל לו הצלחה גדולה בתפקיד.",
+   "images": [
+    "https://pbs.twimg.com/media/HZW8APXWMAAbPd4.jpg?name=orig"
+   ],
+   "date": "2026-12-12T18:21:27+00:00",
+   "url": "https://x.com/YairGolan1/status/2131816717621903373",
+   "retweet": false
+  },
+  {
+   "id": "2131815680899191291",
+   "handle": "yairlapid",
+   "text": "Thank you, dear Minister, for your warm congratulations and kind Hanukkah wishes.\n\nI attach great importance to further strengthening the relations between our two countries. This year, we mark the 35th anniversary of diplomatic relations between Israel 🇮🇱 and Ukraine 🇺🇦, but the bonds between our peoples go back much further.\n\nI was deeply saddened by the tragic news of the many civilian lives lost in your country in recent days by Russian attacks. Please accept my heartfelt condolences to the families who have lost their loved ones and my wishes for a swift and full recovery to those injured.\n\nI look forward to welcoming you to Jerusalem soon and continuing our joint efforts to advance peace, security and prosperity.\nSincere congratulations to @yairlapid on your appointment as Minister of Foreign Affairs of the State of Israel. I look forward to working closely with you for the benefit of both our nations. Ukraine values its friendly relations with Israel, and we remain committed to further …",
+   "images": [],
+   "date": "2026-12-12T18:17:20+00:00",
+   "url": "https://x.com/yairlapid/status/2131815680899191291",
+   "retweet": false
+  },
+  {
+   "id": "2131805577470943507",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם חברי שר החוץ של אזרבייג’ן, ג’ייהון בייראמוב. אזרבייג’ן היא ידידה קרובה ושותפה אסטרטגית חשובה של מדינת ישראל. יש חשיבות רבה לחיזוק והעמקת היחסים בין המדינות שלנו. 🇮🇱🇦🇿\n\n@Bayramov_Jeyhun",
+   "images": [],
+   "date": "2026-12-12T17:37:11+00:00",
+   "url": "https://x.com/yairlapid/status/2131805577470943507",
+   "retweet": false
+  },
+  {
+   "id": "2131789889561629093",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם שר החוץ הצ׳כי פטר מצינקה. צ׳כיה היא חברה קרובה של מדינת ישראל. נפעל ביחד בשביל לקדם את האינטרסים המשותפים של המדינות שלנו. 🇮🇱🇨🇿\n\n@petr_macinka",
+   "images": [],
+   "date": "2026-12-12T16:34:51+00:00",
+   "url": "https://x.com/yairlapid/status/2131789889561629093",
+   "retweet": false
+  },
+  {
+   "id": "2131778652350329325",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם חברי שר החוץ היווני יורגוס יראפטריטיס. הוא בירך אותי על החלפת השלטון בישראל. יוון היא שותפה חשובה וקרובה של ישראל. בשיחתנו עסקנו באתגרים השונים באזור ובשותפות החזקה בין המדינות שלנו. סיכמנו שניפגש בקרוב.\n\n 🇮🇱🇬🇷",
+   "images": [],
+   "date": "2026-12-12T15:50:11+00:00",
+   "url": "https://x.com/yairlapid/status/2131778652350329325",
+   "retweet": false
+  },
+  {
+   "id": "2131769799747490064",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם שרת החוץ האוסטרית ביאטה מיינל־רייזינגר. היא בירכה אותי על החלפת השלטון בישראל.  אוסטריה היא ידידה קרובה של ישראל ובכוונתנו לפעול יחד למען האינטרסים המשותפים. סיכמנו שניפגש בקרוב. 🇮🇱🇦🇹\n\n@BMeinl",
+   "images": [],
+   "date": "2026-12-12T15:15:01+00:00",
+   "url": "https://x.com/yairlapid/status/2131769799747490064",
+   "retweet": false
+  },
+  {
+   "id": "2131719894052077899",
+   "handle": "yairlapid",
+   "text": "Thank you @TKajzer!\n\nSlovenia and Israel are strong friends and partners. Working together, we will make that relationship even stronger. 🇮🇱 🇸🇮\nCongratulations to the 🇮🇱 Prime Minister @gadi_eisenkot on the formation of Israel's new government, and sincere best wishes to @yairlapid on assuming office as Foreign Minister. 🇸🇮🇮🇱 Thanks also to the former FM @gidonsaar for the great contribution to 🇸🇮 🇮🇱 friendshi…",
+   "images": [],
+   "date": "2026-12-12T11:56:42+00:00",
+   "url": "https://x.com/yairlapid/status/2131719894052077899",
+   "retweet": false
+  },
+  {
+   "id": "2131717341092491660",
+   "handle": "yairlapid",
+   "text": "Thank you so much @AussenMinDE.\n\nIt was great speaking with you today. The relationship between Israel and Germany is an important and special one for both our countries, and I’m looking forward to working together to strengthen those ties in the years to come. 🇮🇱🇩🇪\nDear @yairlapid, congratulations on taking office as Foreign Minister @IsraelMFA. We very much look forward to working closely & energetically together for our friendship, the security of #Israel and peace & stability in the Middle East. Let's shape our future together 🇩🇪🤝…",
+   "images": [],
+   "date": "2026-12-12T11:46:34+00:00",
+   "url": "https://x.com/yairlapid/status/2131717341092491660",
+   "retweet": false
+  },
+  {
+   "id": "2131711831060398522",
+   "handle": "yairlapid",
+   "text": "Thank you @KarlNehammer. Our visit to Mauthausen was one of the most moving moments of my life. I thank you for your friendship and your commitment– on my behalf, on behalf of my grandfather and on behalf of the State of Israel.\nIsrael’s new Foreign Minister is again @yairlapid. We first met 2022, when we gathered together in Mauthausen to commemorate his grandfather, Bela Lampel, who was murdered at the Ebensee camp. It was a very emotional moment back then, one that forged a strong bond between us. I …",
+   "images": [],
+   "date": "2026-12-12T11:24:40+00:00",
+   "url": "https://x.com/yairlapid/status/2131711831060398522",
+   "retweet": false
+  },
+  {
+   "id": "2131693690259399150",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם שר החוץ הגרמני יוהאן ואדפול. שיחתנו עסקה בין היתר במעקב אחר ההתפתחויות באסון המפעלים בבלגרד. עוד שוחחנו על אתגרי הביטחון המשותפים. סיכמנו שניפגש בקרוב. 🇮🇱🇩🇪\n\n@AussenMinDE",
+   "images": [],
+   "date": "2026-12-12T10:12:35+00:00",
+   "url": "https://x.com/yairlapid/status/2131693690259399150",
+   "retweet": false
+  },
+  {
+   "id": "2131689989302030543",
+   "handle": "yairlapid",
+   "text": "Thank you @BMeinl! Working together, I know that we will further strengthen the already deep bonds of friendship and partnership between Israel and Austria.\n\n🇮🇱🇦🇹\nCongratulations, dear @yairlapid, on your return as Israel’s Foreign Minister! I look forward to continuing our personal dialogue and strengthening the friendship between Austria and Israel. Wishing you every success in your role!",
+   "images": [],
+   "date": "2026-12-12T09:57:52+00:00",
+   "url": "https://x.com/yairlapid/status/2131689989302030543",
+   "retweet": false
+  },
+  {
+   "id": "2131686603286581267",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם שר החוץ הסרבי מרקו גוריץ. התעדכנתי ממנו אודות הפיצוץ במתחם התעשייה בבלגרד והדגשתי בפניו כי ישראל תהיה מוכנה לעזור לסרביה בשעתה הקשה בכל אשר יידרש. 🇮🇱🇷🇸\n\n@markodjuric",
+   "images": [],
+   "date": "2026-12-12T09:44:25+00:00",
+   "url": "https://x.com/yairlapid/status/2131686603286581267",
+   "retweet": false
+  },
   {
    "id": "2131501044819448131",
    "handle": "yairlapid",
@@ -2489,35 +2656,12 @@
    "retweet": false
   },
   {
-   "id": "2115341697303417186",
-   "handle": "YairGolan1",
-   "text": "נתניהו הפסיד. אני יודע לספור עד 120. 65 זה יותר מ-55. ככה עובדת הדמוקרטיה הישראלית. נקודה.\n\nתמונת המציאות חייבת ללמד אותנו לקח אחד מהדהד: אין לנו עתיד כאן אם לא נפסיק לפחד. ואם לא נפסיק עם הגזענות. אסור לנו לקבל יותר את החלוקה הגזענית של נתניהו בין קולות יהודיים לקולות ערביים.\n\nהקול של אזרח ישראלי שמצביע בטירה שווה בדיוק כמו הקול של אזרח ישראלי שמצביע בגבעת שמואל. לא פחות. לא בערך. בדיוק.\n\nמי שמנסה למחוק את הקולות של האזרחים הערבים, נכנע לנתניהו ומוותר על ישראל.\n\nועכשיו בואו נדבר על ציונות.\n\nבגוש של נתניהו יושבים 16 חברי כנסת ממפלגות חרדיות לא ציוניות, שמקדמות השתמטות המונית בזמן שהילדים שלנו נלחמים ונהרגים.\n\nאם נתניהו מתעקש לספור רק רוב ציוני, שיגרע קודם כול מהגוש שלו את 16 חברי הכנסת של המפלגות החרדיות הלא־ציוניות.\n\nהם לא יטיפו לנו על ציונות.\n\nלגוש השינוי יש רוב ציוני: 49 מול 39.\n\nלגוש השינוי יש רוב ישראלי: 65 מול 55.\n\nיש לנו רוב. יש לנו אחריות. ויש לנו הזדמנות להקים ממשלת שינוי בשותפות עם אזרחי ישראל הערבים. ממשלה שתשרת את כל אזרחי ישראל.\n\nעכשיו צריך אומץ. צריך מנהיגות. צריך להפסיק לפחד ולהתחיל לפעול.\n\nממשלת שינוי עכשיו!",
-   "images": [],
-   "date": "2026-10-28T07:15:36+00:00",
-   "url": "https://x.com/YairGolan1/status/2115341697303417186",
-   "retweet": false
-  },
-  {
    "id": "2115218024391209243",
    "handle": "yairlapid",
    "text": "מדינת ישראל ניצלה היום.\n\nאו ליתר דיוק – מדינת ישראל הצילה היום את עצמה.\n\nהמדינה ניצלה היום. בנימין נתניהו וממשלתו קרסו היום, זו תבוסה גמורה. עם ישראל ניצח. אנחנו הרוב. בדמוקרטיה, הצד שהביא יותר קולות, ניצח, והוא צריך ויכול וזוהי חובתו להקים ממשלה.\n\nהמשימה ברורה: להקים ממשלה ציונית. אולי היא לא תהיה מושלמת ביום הראשון, נתקן בהמשך. אולי לא תהיה קואליציה רחבה ביום הראשון, נרחיב אותה בהמשך.\n\nאנחנו צריכים לעשות את זה בשביל כל האנשים המדהימים שבמקום לשבת בבית ולהגיד \"מה יהיה״, אמרו: ״מה נעשה?״ הם לא אמרו, \"המצב קשה.\" הם אמרו: \"כשהמצב קשה, אז צריך אותנו, ואם צריך אותנו – אנחנו באים.\"\n\nאני רוצה להגיד תודה לפעילים שלנו, למתנדבים שלנו, לכל מי שנתן את הנשמה. אין ארגון שטח כזה, עשיתם עבודה מדהימה. הצלתם את המדינה. אני רוצה להגיד תודה לחברי הכנסת שלנו, הנבחרת הכי טובה בישראל.\n\nאני רוצה להגיד מפה לאחי, נפתלי בנט - כשחיברנו את המפלגות שלנו אף אחד לא האמין שזה ישרוד. אני אמרתי לכולם, \"זה ישרוד, כי זה מבוסס על אמון וחברות.\" אני גאה בך. אתה לוחם, אתה חבר, לא יכולתי לבקש שותף טוב יותר או מנהיג ישראלי ראוי יותר לצעוד איתו ביחד.\n\nלקלפי ליד ביתי באה איתי היום נכדתי, נעמי. זה היה שיעור האזרחות הראשון שלה. ליד הקלפי במרכז תל אביב, בשכונת ילדותי, פגשתי את אמי, שולמית. נעמי בת שנתיים, אמי בת 92, העתיד והעבר באו להציל את ההווה.\n\nהאתגרים לפנינו הם הגדולים ביותר מאז הוקמה המדינה. מוושינגטון עד מטולה, מעזה עד לגבעות השומרון, מהקמפוס החדש של אנבידיה לחדר האוכל הישן של קיבוץ נחל עוז. מחוק ועדת חקירה ממלכתית, עד לשיוויון בנטל וגיוס לכולם.\n\nהמסע שלנו לא הסתיים היום, הוא רק התחיל. יש לנו מדינה לתקן וחברה לרפא. אנחנו צריכים להחזיר לאזרחי ישראל את האמון בשלטון החוק ובמוסדות המדינה, את האמונה שאנחנו יכולים להיות טובים יותר.\n\n\"רק ביחד\" זה לא פתק של מפלגה, זו דרך חיים. זה המסלול שיוביל לתיקון של כל מה שנשבר. רק ביחד נרפא את הפצעים ונבנה מחדש. תודה רבה, אין כמוכם בעולם.",
    "images": [],
    "date": "2026-10-27T23:04:10+00:00",
    "url": "https://x.com/yairlapid/status/2115218024391209243",
-   "retweet": false
-  },
-  {
-   "id": "2115210469061382642",
-   "handle": "YairGolan1",
-   "text": "מחר בבוקר תזרח השמש על מדינה שעברה טלטלה אדירה, אבל בחרה בחיים.\n\n \n\nיש לנו עם נפלא, חזק, אמיץ, שמגיעה לו הנהגה אחראית. אנחנו מוכנים למשימה. בלי פחד, בלי שנאה, ובמלוא האחריות והאמפתיה לכל אזרח בישראל.\n\nהמטרה העליונה היא אחת: הצלת ישראל על ידי הקמת ממשלת שינוי ותקווה מתפקדת.\n\n \n\nמהלילה ישראל נושמת. ממחר מתחילים לבנות מחדש.\n\nקרדיט צילום: רענן כהן",
-   "images": [
-    "https://pbs.twimg.com/media/HVq8tJrWcAAYgtm.jpg?name=orig",
-    "https://pbs.twimg.com/media/HVq8tJgXsAA59ie.jpg?name=orig",
-    "https://pbs.twimg.com/media/HVq8tJrXMAA_JIg.jpg?name=orig",
-    "https://pbs.twimg.com/media/HVq8tJ3XsAIV59n.jpg?name=orig"
-   ],
-   "date": "2026-10-27T22:34:09+00:00",
-   "url": "https://x.com/YairGolan1/status/2115210469061382642",
    "retweet": false
   },
   {
