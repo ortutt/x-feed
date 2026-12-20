@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:31:56.771922+00:00",
+ "updated": "2026-12-20T22:42:55.645102+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -19,25 +19,34 @@
  ],
  "status": {
   "gadi_eisenkot": {
-   "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-20T19:31:56.771922+00:00",
+   "ok": false,
+   "checked": "2026-12-20T22:42:55.645102+00:00",
    "last_ok": "2026-12-20T19:31:56.771922+00:00",
-   "count": 86
+   "errors": [
+    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
+    "nitter.mie.foundation: HTTPError: HTTP Error 503: Service Unavailable",
+    "nitter.net: HTTPError: HTTP Error 410: Gone"
+   ]
   },
   "YairGolan1": {
-   "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-20T19:31:56.771922+00:00",
+   "ok": false,
+   "checked": "2026-12-20T22:42:55.645102+00:00",
    "last_ok": "2026-12-20T19:31:56.771922+00:00",
-   "count": 87
+   "errors": [
+    "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
+    "nitter.mie.foundation: HTTPError: HTTP Error 503: Service Unavailable",
+    "nitter.net: HTTPError: HTTP Error 410: Gone"
+   ]
   },
   "yairlapid": {
-   "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-20T19:31:56.771922+00:00",
+   "ok": false,
+   "checked": "2026-12-20T22:42:55.645102+00:00",
    "last_ok": "2026-12-20T19:31:56.771922+00:00",
-   "count": 68
+   "errors": [
+    "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
+    "nitter.mie.foundation: HTTPError: HTTP Error 503: Service Unavailable",
+    "nitter.net: HTTPError: HTTP Error 410: Gone"
+   ]
   }
  },
  "posts": [
