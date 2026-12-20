@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:15:55.242964+00:00",
+ "updated": "2026-12-20T08:41:02.225939+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -20,27 +20,38 @@
  "status": {
   "gadi_eisenkot": {
    "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-20T02:15:55.242964+00:00",
-   "last_ok": "2026-12-20T02:15:55.242964+00:00",
-   "count": 86
+   "source": "nitter.mie.foundation",
+   "checked": "2026-12-20T08:41:02.225939+00:00",
+   "last_ok": "2026-12-20T08:41:02.225939+00:00",
+   "count": 20
   },
   "YairGolan1": {
    "ok": true,
    "source": "fxtwitter.com",
-   "checked": "2026-12-20T02:15:55.242964+00:00",
-   "last_ok": "2026-12-20T02:15:55.242964+00:00",
-   "count": 87
+   "checked": "2026-12-20T08:41:02.225939+00:00",
+   "last_ok": "2026-12-20T08:41:02.225939+00:00",
+   "count": 40
   },
   "yairlapid": {
    "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-20T02:15:55.242964+00:00",
-   "last_ok": "2026-12-20T02:15:55.242964+00:00",
-   "count": 72
+   "source": "nitter.mie.foundation",
+   "checked": "2026-12-20T08:41:02.225939+00:00",
+   "last_ok": "2026-12-20T08:41:02.225939+00:00",
+   "count": 20
   }
  },
  "posts": [
+  {
+   "id": "2134530277162602760",
+   "handle": "YairGolan1",
+   "text": "43 שוטרות ושוטרים נפצעו בהפגנות.\n\nנתניהו מסית נגד שוטרי משטרת ישראל ומסכן את חייהם. השוטרים אינם אויבי העם - הם העם. הם בנינו ובנותינו, והם אלה שניצבים בחזית מדי יום כדי להגן על ביטחונם של כלל אזרחי ישראל\n\nהם ממלאים את תפקידם ומגינים על אזרחי ישראל.\n\nנתניהו צריך להתבייש. אני רואה בו אחראי להשלכות ההסתה שלו ולכל פגיעה בשוטרים שתיגרם כתוצאה ממנה.",
+   "images": [
+    "https://pbs.twimg.com/media/HZ9f-AKWUAAQYb9.jpg?name=orig"
+   ],
+   "date": "2026-12-20T06:04:10+00:00",
+   "url": "https://x.com/YairGolan1/status/2134530277162602760",
+   "retweet": false
+  },
   {
    "id": "2134365796746813939",
    "handle": "YairGolan1",
@@ -80,7 +91,7 @@
   {
    "id": "2133937597034500426",
    "handle": "yairlapid",
-   "text": "רולין, עובדת איתי כבר כמעט עשור. חברה. ערביה. אזרחית ישראלית.\n\nהאלימות הגזענית כלפי אזרחי ישראל הערבים היא חרפה ליהדות, שנאת ישראל ונצחון לתרבות הדם והמוות של חמאס.\n\nמותר להפגין, מותר למחות, אבל הסתה גזענית ואלימות כלפי ערבים שלא עשו דבר היא חציית גבול. לא יהיה פה שלטון פחד, הרחובות לא ינהלו את המדינה.\n\nזוהי חובתנו כממשלה לפעול נגד האלימות ונגד ההסתה.\nאתם צועקים ״מוות לערבים״. ואני רק רוצה לחיות. לא נולדתי בישראל כדי לפחד בה. לא כדי להסתיר את הָעַרְבִיּוּת שלי. לא כדי להתנצל על מי שאני. לא כדי לבקש רשות להיות שווה. לא אתן לשנאה לגרש אותי מביתי. לא אתן לפחד להשתיק אותי. ולא אתן לחושך לנצח. לאף אדם לא מגיע להרגיש זר בביתו.",
+   "text": "רולין, עובדת איתי כבר כמעט עשור. חברה. ערביה. אזרחית ישראלית.\n\nהאלימות הגזענית כלפי אזרחי ישראל הערבים היא חרפה ליהדות, שנאת ישראל ונצחון לתרבות הדם והמוות של חמאס.\n\nמותר להפגין, מותר למחות, אבל הסתה גזענית ואלימות כלפי ערבים שלא עשו דבר היא חציית גבול. לא יהיה פה שלטון פחד, הרחובות לא ינהלו את המדינה.\n\nזוהי חובתנו כממשלה לפעול נגד האלימות ונגד ההסתה.\n\n𝐑𝐨𝐥𝐢𝐧 𝐊𝐭𝐢𝐥𝐚𝐭 (@rolinktilat)\n\nאתם צועקים ״מוות לערבים״. ואני רק רוצה לחיות.\n\nלא נולדתי בישראל כדי לפחד בה.\n\nלא כדי להסתיר את הָעַרְבִיּוּת שלי.\n\nלא כדי להתנצל על מי שאני.\n\nלא כדי לבקש רשות להיות שווה.\n\nלא אתן לשנאה לגרש אותי מביתי.\n\nלא אתן לפחד להשתיק אותי.\n\nולא אתן לחושך לנצח.\n\nלאף אדם לא מגיע להרגיש זר בביתו.\n\n— https://xitter.cf/rolinktilat/status/2133857577691922642",
    "images": [],
    "date": "2026-12-18T14:49:04+00:00",
    "url": "https://x.com/yairlapid/status/2133937597034500426",
@@ -100,9 +111,9 @@
    "handle": "gadi_eisenkot",
    "text": "אזרחי ישראל,\n\nמספר דברים ועדכונים ממני אליכם לקראת שבת:\n\nמוקדם יותר היום, קיימתי הערכת מצב באוגדת עזה ומפגש עם ראשי רשויות במועצה איזורית שער הנגב. התעדכנתי בהתקדמות המאמצים לשיקום יישובי הדרום, כמו גם בפערים שעודם קיימים וטרם קיבלו מענה מספק. בדיוק עבור כך קיבלנו החלטה השבוע, בהובלת שרת האוצר ושרת ההתיישבות, לבטל קיצוץ מתוכנן של כ-300 מיליון ש\"ח מתקציבי השיקום לדרום ולצפון. במהלך הביקור, שמעתי גם מההנהגה המקומית, וגם מהתושבים, על אהבתם הגדולה לדרום, אך גם על חששם מכך שחמאס ממשיך להתעצם ולשלוט מעבר לגבול.\n\nבעוד הממשלה מחויבת להסכמים ולסיכומים, בכתב ובעל פה, שביצעה הממשלה הקודמת, אני נחוש: חמאס לא יכול להמשיך להיות הריבון ברצועת עזה. המשך שליטתו בעזה, יותר משלוש שנים לאחר טבח השבעה באוקטובר, היא דבר שחובה לתקנו. יחד עם שר הביטחון והמועצה לביטחון לאומי, ובהובלת הקבינט המדיני-ביטחוני המצומצם שכונס השבוע לראשונה, נייצר תכנית ואסטרטגיה ארוכת טווח, שתתקן את המצב ותשלים את משימת פירוק חמאס והשמדת יכולותיו הצבאיות והשלטוניות. זהו צעד קריטי ביכולתנו להבטיח ביטחון לתושבי הדרום, זו חובתנו. צעד קריטי והכרחי נוסף לשמירה על ביטחון הדרום, ומדינת ישראל בכלל, הוא בדיקת הכשלים והמחדל, ותיקונם תוך זמן קצר, למען דורות העתיד.\n\nבדיוק לשם כך, הממשלה אישרה השבוע את הקמתה של ועדת חקירה ממלכתית לטבח השבעה באוקטובר וניהול המלחמה. לאחר שהממשלה אישרה את ההחלטה, הזמנתי למשרדי בני ובנות משפחות נפגעי הטבח והמלחמה - מנהיגים ומנהיגות שבמשך יותר משלוש שנים נלחמו כדי שהציבור הישראלי כולו יקבל תשובות. כדי שנוכל ללמוד, לתקן ולמנוע אסון נוסף.\n\nאני מבקש להתחייב שדלת משרד ראש הממשלה תישאר פתוחה עבור כל האזרחים, אלו שתומכים בממשלה הזו, ואלו שמתנגדים לה נחרצות. אני עומד על התחייבות זו גם בלהט הרוחות הנוכחי. כי גודל השעה מחייב, והוא גדול מכל אחד מאיתנו.\n\nמראות השבוע החולף, מזכירות את גודל המלאכה שבפנינו. החברה הישראלית קרועה וכואבת, סוחבת פצע שגדל והתרחב.\n\nלשרי הממשלה אמרתי השבוע: ביד אחת, עלינו לפעול ברגישות, באיפוק ומתוך קור רוח. אל לנו להתעלם מאלו שחושדים במניעינו, ואל לנו לזלזל בפחדים שלהם. נפעל לילות כימים, מתוך מחויבות עמוקה, על מנת לזכות באמונם של כלל האזרחים. עלינו לשמור מכל משמר על זכות ההפגנה והמחאה, לברך על מימושה, ולא לקבל אירועים חריגים, דוגמת הדיפתה של חברת כנסת.\n\nבה בעת, ביד השנייה, נדרשים מאיתנו נחישות, אומץ לב, ופעולה בלתי מתפשרת נגד מעשי אלימות וקריאות הסתה החורגות מהשיח הדמוקרטי הלגיטימי, שמטרתם הפחדה, פגיעה באזרחים ישראלים מן השורה, אנשי תקשורת או שוטרים.\n\nממשלת ישראל לא תעמוד חסרת מעשה לנוכח מסע ציד אלים נגד אזרחי ישראל הערבים. זכות המחאה אינה מקנה את הזכות לתקוף ולהטיל אימה על אזרחים.\n\nולכל אלו שמכשירים את האלימות תחת קריאות ופירוש שגוי של המושג \"מדינה יהודית\", אני מבקש להזכיר: כן, מדינת ישראל היא ללא ספק מדינה יהודית, כפי שכתוב במגילת העצמאות. באותה המגילה ממש, המסמך המכונן של המדינה שלנו כתוב בבירור: \"מדינת ישראל תשקוד על פיתוח הארץ לטובת כל תושביה; תהא מושתתה על יסודות החירות, הצדק והשלום לאור חזונם של נביאי ישראל; תקיים שוויון זכויות חברתי ומדיני גמור לכל אזרחיה בלי הבדל דת, גזע ומין; תבטיח חופש דת, מצפון, לשון, חינוך ותרבות\".\n\nזו מגילת העצמאות שלנו, אלו ערכי היסוד שלנו, זהו המצפן שלנו - אני לא מתכוון שנסטה ממנו.\n\nהניסיונות להבעיר את רחובות ישראל מסוכנים, ועלולים לגבות מחיר דמים. ממשלת ישראל נחושה במשימתה לבלום את התופעות המסוכנות הללו, שמתודלקות - ברמיזה או במפורש.\n\nשוחחתי השבוע מספר פעמים עם השר לביטחון פנים, נפגשתי עם ראש השב\"כ וקיימתי הערכות מצב שוטפות. אנו פועלים, ונמשיך לפעול, במספר צירים ומאמצים כדי למגר את האלימות.",
    "images": [
-    "https://pbs.twimg.com/media/HZ0yvA3XIAAzbGj.jpg?name=orig",
-    "https://pbs.twimg.com/media/HZ0yvA2XMAABrAI.jpg?name=orig",
-    "https://pbs.twimg.com/media/HZ0yvA8WkAA1Vj9.jpg?name=orig"
+    "https://pbs.twimg.com/media/HZ0yvA3XIAAzbGj.jpg",
+    "https://pbs.twimg.com/media/HZ0yvA2XMAABrAI.jpg",
+    "https://pbs.twimg.com/media/HZ0yvA8WkAA1Vj9.jpg"
    ],
    "date": "2026-12-18T13:29:34+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2133917590024036711",
@@ -122,7 +133,7 @@
    "handle": "yairlapid",
    "text": "גאווה ישראלית 🇮🇱",
    "images": [
-    "https://pbs.twimg.com/media/HZ0UfqhWYAA0fLV.jpg?name=orig"
+    "https://pbs.twimg.com/media/HZ0UfqhWYAA0fLV.jpg"
    ],
    "date": "2026-12-18T11:17:26+00:00",
    "url": "https://x.com/yairlapid/status/2133884338421080473",
@@ -169,7 +180,7 @@
    "handle": "yairlapid",
    "text": "ישראל שאתם אוהבים ועשיתם איתה שלום - חזרה.\n\nביוני 2021 עמדתי באבו דאבי, וקבעתי מזוזה בפתח שגרירות ישראל. הייתי השר הישראלי הראשון שבא לביקור רשמי באמירויות. זה היה פחות משלושה שבועות אחרי שנכנסתי לתפקיד.\n\n \n\nהפעם זה לקח לי רק שבוע מאז שהוקמה הממשלה החדשה. היום נחתתי באבו דאבי. רציתי שזה יהיה הביקור הרשמי הראשון שלי כשר החוץ, כסמל לחשיבות שאנחנו, ואני אישית - מייחסים לקשר שלנו עם איחוד האמירויות.\n\nבשנים האחרונות העולם התרגל לראות את ישראל רק דרך המלחמות שלה. נלחמנו כי תקפו אותנו בשפלות ובאכזריות, ולעולם לא נתנצל על זה שהגנו על עצמנו, אבל מלחמה היא לא מדיניות, מלחמה היא מה שקורה כשהמדיניות נכשלת.\n\nמלחמה לא יכולה להיות תוכנית העבודה של מדינה. ישראל מחפשת היום את ההסכם הבא, את בעלת הברית הבאה. מול ברית הקיצונים של המזרח התיכון, אנחנו בונים עכשיו את ברית המתונים.\n\nבאתי להגיד דבר פשוט: ישראל חזרה. ישראל שאתם אוהבים ועשיתם איתה שלום - חזרה.",
    "images": [
-    "https://pbs.twimg.com/media/HZwlM60WsAAdd_6.jpg?name=orig"
+    "https://pbs.twimg.com/media/HZwlM60WsAAdd_6.jpg"
    ],
    "date": "2026-12-17T17:51:58+00:00",
    "url": "https://x.com/yairlapid/status/2133621236181688539",
@@ -180,9 +191,9 @@
    "handle": "yairlapid",
    "text": "אני עושה כעת את דרכי חזרה לישראל מאיחוד האמירויות, שם קיימתי את ביקורי המדיני הראשון כשר חוץ. אני מודה לכבוד שר החוץ של איחוד האמירויות עבדאללה בן זאיד שהזמין אותי ואירח אותי במדינתו.\n\nבמסגרת הביקור סיכמנו לפעול יחד לחידוש פורום הנגב, לחידוש הפורום הכלכלי-אסטרטגי I2U2 וכן דנו בהרחבה בהעמקה של ההסכמים בין המדינות.\n\n🇮🇱🇦🇪\n\n@ABZayed",
    "images": [
-    "https://pbs.twimg.com/media/HZwWyFOWgAAOvTc.jpg?name=orig",
-    "https://pbs.twimg.com/media/HZwWyFDXYAASTon.jpg?name=orig",
-    "https://pbs.twimg.com/media/HZwWyFGXUAE77Vn.jpg?name=orig"
+    "https://pbs.twimg.com/media/HZwWyFOWgAAOvTc.jpg",
+    "https://pbs.twimg.com/media/HZwWyFDXYAASTon.jpg",
+    "https://pbs.twimg.com/media/HZwWyFGXUAE77Vn.jpg"
    ],
    "date": "2026-12-17T16:54:28+00:00",
    "url": "https://x.com/yairlapid/status/2133606766222999779",
@@ -204,7 +215,7 @@
    "handle": "gadi_eisenkot",
    "text": "🇮🇱",
    "images": [
-    "https://pbs.twimg.com/media/HZveQ-VWoAAmrzC.jpg?name=orig"
+    "https://pbs.twimg.com/media/HZveQ-VWoAAmrzC.jpg"
    ],
    "date": "2026-12-17T12:42:02+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2133543240532107767",
@@ -231,7 +242,7 @@
   {
    "id": "2133263763134398484",
    "handle": "yairlapid",
-   "text": "Thank you @AnitaAnandMP 🇮🇱🇨🇦\n\nIsrael and Canada share a decades-long friendship and I look forward to having the chance to work together on advancing shared interests. Progress towards regional stability depends on respectful, open bilateral diplomatic engagement.\nCongratulations to @YairLapid on his appointment as Israel’s Foreign Minister. Together, we will work to advance cooperation on areas of common interest between Canada and Israel. I also look forward to engaging with the new Israeli government on building a pathway to durable pe…",
+   "text": "Thank you @AnitaAnandMP 🇮🇱🇨🇦\n\nIsrael and Canada share a decades-long friendship and I look forward to having the chance to work together on advancing shared interests. Progress towards regional stability depends on respectful, open bilateral diplomatic engagement.\n\nAnita Anand (@AnitaAnandMP)\n\nCongratulations to @YairLapid on his appointment as Israel’s Foreign Minister. Together, we will work to advance cooperation on areas of common interest between Canada and Israel.\n\nI also look forward to engaging with the new Israeli government on building a pathway to durable peace in the region, so that both Israelis and Palestinians can live in peace, security, and dignity.\n\n— https://xitter.cf/AnitaAnandMP/status/2131159395933536554",
    "images": [],
    "date": "2026-12-16T18:11:29+00:00",
    "url": "https://x.com/yairlapid/status/2133263763134398484",
@@ -279,8 +290,10 @@
   {
    "id": "2133183424005615979",
    "handle": "yairlapid",
-   "text": "הבוקר נפגשתי עם כבוד השגריר של איחוד האמירויות הערביות בישראל מוחמד אל חאג׳ה לפגישת עבודה ראשונה מאז כניסתי לתפקיד שר החוץ. החברות בין המדינות שלנו היא חברות עמוקה ואני שמח על השותפות בנינו 🇮🇱🇦🇪\n\n@AmbAlKhaja\n\nMedia",
-   "images": [],
+   "text": "הבוקר נפגשתי עם כבוד השגריר של איחוד האמירויות הערביות בישראל מוחמד אל חאג׳ה לפגישת עבודה ראשונה מאז כניסתי לתפקיד שר החוץ. החברות בין המדינות שלנו היא חברות עמוקה ואני שמח על השותפות בנינו 🇮🇱🇦🇪\n\n@AmbAlKhaja\n\nVideo",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2133183403520393216/img/F69viR8k8Ub3Vot-.jpg"
+   ],
    "date": "2026-12-16T12:52:15+00:00",
    "url": "https://x.com/yairlapid/status/2133183424005615979",
    "retweet": false
@@ -315,7 +328,7 @@
   {
    "id": "2132904432270516579",
    "handle": "yairlapid",
-   "text": "Thank you @MihaiPopsoi!\n\nIsrael and Moldova share an important relationship. I look forward to working with you, deepening our dialogue and expanding bilateral cooperation for the benefit of both our peoples. 🇮🇱🇲🇩\n🇲🇩🇮🇱Congratulations to @yairlapid on his appointment as Israel’s Minister of Foreign Affairs. Moldova attaches great importance to its longstanding partnership with Israel. I look forward to working closely with you to further strengthen our bilateral relations.",
+   "text": "Thank you @MihaiPopsoi!\n\nIsrael and Moldova share an important relationship. I look forward to working with you, deepening our dialogue and expanding bilateral cooperation for the benefit of both our peoples. 🇮🇱🇲🇩\n\nMihai Popșoi (@MihaiPopsoi)\n\n🇲🇩🇮🇱Congratulations to @yairlapid on his appointment as Israel’s Minister of Foreign Affairs.\n\nMoldova attaches great importance to its longstanding partnership with Israel. I look forward to working closely with you to further strengthen our bilateral relations.\n\n— https://xitter.cf/MihaiPopsoi/status/2131287226248233382",
    "images": [],
    "date": "2026-12-15T18:23:38+00:00",
    "url": "https://x.com/yairlapid/status/2132904432270516579",
@@ -324,7 +337,7 @@
   {
    "id": "2132890761704403276",
    "handle": "yairlapid",
-   "text": "Thank you @TimcoMucunski for your warm wishes!\n\nIsrael and North Macedonia have long been friends and partners. I look forward to working closely with you to explore new avenues of cooperation and further strengthen ties between our two countries. 🇮🇱🇲🇰\nMy sincere congratulations to @yairlapid on assuming office as Minister of Foreign Affairs of the State of Israel. I look forward to working closely together to further strengthen our excellent bilateral relations, advance our shared interests and deepen the longstanding friends…",
+   "text": "Thank you @TimcoMucunski for your warm wishes!\n\nIsrael and North Macedonia have long been friends and partners. I look forward to working closely with you to explore new avenues of cooperation and further strengthen ties between our two countries. 🇮🇱🇲🇰\n\nTimco Mucunski (@TimcoMucunski)\n\nMy sincere congratulations to @yairlapid on assuming office as Minister of Foreign Affairs of the State of Israel.\n\nI look forward to working closely together to further strengthen our excellent bilateral relations, advance our shared interests and deepen the longstanding friendship between our countries and peoples.\n\nWishing you every success in your new role! 🇲🇰🇮🇱\n\n— https://xitter.cf/TimcoMucunski/status/2131425143515664733",
    "images": [],
    "date": "2026-12-15T17:29:19+00:00",
    "url": "https://x.com/yairlapid/status/2132890761704403276",
@@ -333,7 +346,7 @@
   {
    "id": "2132885743483916367",
    "handle": "yairlapid",
-   "text": "Thank you @KonjufcaGlauk for your kind words!\n\nI greatly value the friendship between our countries and look forward to further strengthening our ties and deepening our cooperation. 🇮🇱🇽🇰\n🇽🇰 🇮🇱 Congratulations on your appointment as Israel’s Foreign Minister, @yairlapid. The Republic of Kosova values the role you played in strengthening the friendship between our countries during your previous term. I look forward to continuing that work with you and broadeni…",
+   "text": "Thank you @KonjufcaGlauk for your kind words!\n\nI greatly value the friendship between our countries and look forward to further strengthening our ties and deepening our cooperation. 🇮🇱🇽🇰\n\nGlauk Konjufca (@KonjufcaGlauk)\n\n🇽🇰 🇮🇱\n\nCongratulations on your appointment as Israel’s Foreign Minister, @yairlapid.\n\nThe Republic of Kosova values the role you played in strengthening the friendship between our countries during your previous term. I look forward to continuing that work with you and broadening our cooperation in the years ahead.\n\n— https://xitter.cf/KonjufcaGlauk/status/2131703381609619561",
    "images": [],
    "date": "2026-12-15T17:09:23+00:00",
    "url": "https://x.com/yairlapid/status/2132885743483916367",
@@ -344,7 +357,7 @@
    "handle": "yairlapid",
    "text": "נפגשתי לפני זמן קצר עם ראש הממשלה גדי איזנקוט לפגישת עבודה ראשונה, בלשכת רה\"מ בירושלים.\n\nדנו על הסוגיות המדיניות והביטחוניות המרכזיות העומדות בפני ישראל, האתגרים וההזדמנויות האזוריים והבינלאומיים וסדרי העדיפויות של מדיניות החוץ הישראלית. סיכמנו לפעול יחד לחיזוק מעמדה הבינלאומי של ישראל ולקידום האינטרסים הלאומיים שלה.",
    "images": [
-    "https://pbs.twimg.com/media/HZlfea_XgAAlfey.jpg?name=orig"
+    "https://pbs.twimg.com/media/HZlfea_XgAAlfey.jpg"
    ],
    "date": "2026-12-15T14:11:07+00:00",
    "url": "https://x.com/yairlapid/status/2132840881312919618",
@@ -376,7 +389,7 @@
    "handle": "yairlapid",
    "text": "אני מברך את שרת החוץ של האיחוד האירופי, קאיה קאלאס, על הביקור הזה. היא המנהיגה הזרה הראשונה שבאה לבקר בישראל מאז הוקמה הממשלה החדשה.\n\nהזמנתי את השרה קאלאס לבוא לבקר בעיצומה של השבעת הממשלה, ביום חמישי בערב. היישר מאולם המליאה של הכנסת, כמה דקות אחרי שהושבעתי לשר החוץ.\n\nזו היתה דרכי ואני מקווה שהיא הסכימה מפני שזו היתה גם דרכה להגיד בקול רם עד כמה היחסים עם אירופה חשובים לנו.\n\nהאיחוד האירופי הוא שותף הסחר הגדול ביותר של ישראל. גדול יותר מארצות הברית ומסין. אירופה היא שותף מדעי, טכנולוגי, כלכלי, והיא עוד דבר: היא שותף ערכי.\n\nאנחנו מאמינים בדמוקרטיה. אנחנו מאמינים בזכויות אדם. אנחנו מאמינים בחופש הביטוי. אנחנו מאמינים שילדים לא צריכים למות במלחמות של מבוגרים.\n\nאנחנו מסכימים שלכל מדינה בעולם יש זכות להגן על עצמה מפני אויביה. אנחנו מסכימים שגם האנשים הסובלניים והמתונים ביותר צריכים להתייצב מול טרור רדיקלי בלי להסס ובלי למצמץ.\n\nיש גם דברים שאנחנו לא מסכימים עליהם. זו בדיוק הסיבה שאנחנו נפגשים. חברים הם לא אנשים שמסכימים על הכל. חברים הם אנשים שיודעים לדבר על כל מה שהם לא מסכימים עליו. אי אפשר לשכנע אנשים בלי לדבר איתם.\n\nיש לי תשובה קבועה לכל מי שחושב שישראל היא מדינת אפרטהייד: בוא לבקר אותנו ואני אוכיח לך שאתה טועה. אפגיש אותך עם חברי כנסת מוסלמים, שופטים ערבים בבית המשפט העליון ואפילו חיילים מוסלמים בצה״ל.\n\nיש לי תשובה קבועה לכל מי שחוזר על עלילת הדם האומרת שישראל ביצעה בעזה ג׳נוסייד: בוא לכאן ונראה לך את העובדות האמיתיות.\n\nנראה לך את הזוועות שהתרחשו ב-7 באוקטובר – הטבח שהתחיל את המלחמה הזו. נראה לך איך החמאס משתמש בילדים שלו כ״מגן אנושי״ רק כדי להרוויח כותרות. נראה לך איך צה״ל עשה כל מאמץ אפשרי כדי לצמצם את הפגיעה באזרחים חפים מפשע.\n\nיש לי גם תשובה לכל מי שהתלונן בפנינו על אלימות מתנחלים קיצונים נגד פלשתינים חפים מפשע. התשובה היא: אתם צודקים. הממשלה היוצאת לא עשתה מספיק כדי למגר את התופעה הזו שממיטה עלינו בושה. אנחנו הולכים לשנות את זה. כבר התחלנו.\n\nיש לי תשובה לכל מי שאמר שבעזה יש לא רק מלחמה, אלא גם טרגדיה אנושית קורעת לב. התשובה היא: אתם צודקים – ואנחנו צריכים לטפל בזה.\n\nבעיני ברור מי אשם במצבה של עזה – החמאס אחראי לכל זה. החיילים האמיצים שלנו הגנו על ישראל מפני ארגון טרור רצחני ופחדני שהסתתר בבתי חולים ובגני ילדים.\n\nאבל זה לא פוטר אותנו מהשאלה: מה אנחנו הולכים לעשות כדי לשפר את מצבה של האוכלוסיה האזרחית שחיה שם בתנאים מחרידים ובלתי נסבלים?\n\nהשרה קאלאס, גם אם לא הסכמתי עם כל מה שאמרת בפגישה שלנו, אני אוהב את זה שנפגשנו. גם אם לא הסכמת עם כל מה שאני אמרתי, אני מאמין שהשיחה בינינו התנהלה מתוך כנות – מתוך אותו גילוי לב שמאפשר לחברים לדבר על הכל. יותר מכל, אני מאמין שיצאנו מהפגישה הזו עם בסיס רחב הרבה יותר לשיתופי פעולה ולעתיד משותף.\n\nתודה שהגעת הנה. תודה על זה שלא ויתרת על הדיאלוג גם כשמהצד שלנו הדלת היתה סגורה. ותודה על הנכונות שלך לתמוך בשינוי שאנחנו עושים.",
    "images": [
-    "https://pbs.twimg.com/media/HZkgv-tX0AAm4vb.jpg?name=orig"
+    "https://pbs.twimg.com/media/HZkgv-tX0AAm4vb.jpg"
    ],
    "date": "2026-12-15T09:37:03+00:00",
    "url": "https://x.com/yairlapid/status/2132771913109762101",
@@ -414,7 +427,7 @@
    "handle": "yairlapid",
    "text": "We have a real opportunity to deepen ties between our countries and build a better future for our entire region.\n\n🇲🇦🤝🇮🇱",
    "images": [
-    "https://pbs.twimg.com/media/HZhpq5dXgAEE-cm.jpg?name=orig"
+    "https://pbs.twimg.com/media/HZhpq5dXgAEE-cm.jpg"
    ],
    "date": "2026-12-14T20:17:10+00:00",
    "url": "https://x.com/yairlapid/status/2132570614208573861",
@@ -506,7 +519,7 @@
    "handle": "gadi_eisenkot",
    "text": "החלטת הממשלה הראשונה של ממשלת ישראל ה-38.\n\nנהיה ראויים.",
    "images": [
-    "https://pbs.twimg.com/media/HZffd4EXEAAGM0l.jpg?name=orig"
+    "https://pbs.twimg.com/media/HZffd4EXEAAGM0l.jpg"
    ],
    "date": "2026-12-14T10:13:21+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2132418661038391634",
@@ -975,9 +988,9 @@
    "handle": "gadi_eisenkot",
    "text": "אזרחי ישראל,\n\nמספר דברים קצרים ממני אליכם לקראת שבת:\n\nתמה תקופת המילים, הגיעה עת המעשים.\n\nכבר הבוקר, החלו שרי הממשלה בפגישות עבודה וחפיפה ממושכות עם גורמי המקצוע.\n\nבימים הקרובים תמנה הממשלה שורת בעלי תפקידים ואנשים מקצוע מצוינים וכשירים, במטרה לייצב ולהתחיל לשקם את מוסדות המדינה, משרדי הממשלה ואמון הציבור.\n\nכפי שאמרתי: המבחן היחיד שיעמוד בפני כל משרת ציבור, הוא נאמנותו לממלכה ולאינטרס הלאומי.\n\nלא יהיו פשרות במבחן הממלכתיות והמקצועיות.\n\nאמש, שוחחתי עם נשיא ארצות הברית, דונלד טראמפ. דיברנו על ההזדמנויות האזוריות שעל הפרק, והן רבות, וקבענו להיפגש בהקדם. אני בטוח שנביא להישגים גדולים יחד. בימים הקרובים, יחד עם שר החוץ לפיד, בכוונתי להשלים שורת שיחות עם בעלות בריתה הותיקות של ישראל.\n\nמיד לאחר השיחה עם הנשיא טראמפ, קיימנו את ישיבת הממשלה הראשונה של הממשלה ה-38, בה אישרנו את הרכבו של הקבינט המדיני-ביטחוני.\n\nלאורך הצהריים, קיימתי פגישות ושיחות ביטחוניות ומדיניות, בהן בין היתר פגישת חפיפה עם ראש הממשלה לשעבר, חבר הכנסת בנימין נתניהו.\n\nאויבי ישראל וחורשי רעתנו צריכים לדעת: אין ואקום שלטוני בישראל, ושלא יחשבו שיהיה חסד של תקופת חילופי שלטון. נעמוד על האינטרסים הלאומיים ונשמור עליהם מכל משמר.\n\nמדינת ישראל נמצאת בידיים בטוחות.\n\nאני סומך על שרי הממשלה ויודע שהם האנשים המתאימים לממש את השינוי הנחוץ לו חיכינו.\n\nיש לנו תכניות רציניות ומקיפות לשיפור החיים במדינת ישראל ותיקון הפערים והשברים שהועמקו בשנים האחרונות. אמרתי לשרים הלילה כי בעוד שהעבודה רבה ועלינו לפעול במהירות ובנחישות, עלינו לגלות רגישות ואיפוק. אל לנו לזלזל בפחדים של אלו שלא בחרו בנו, ואל לנו להתעלם מחששותיהם.\n\nמוטלת עלינו החובה לגבש אסטרטגיה לאומית ארוכת טווח, לסמן יעדים ובבוא העת להתייצב בפני הציבור, להסביר את עשייתנו ולענות על שאלות.\n\nכך צריכה לנהוג הנהגה ממלכתית ודמוקרטית. כך בכוונתי שננהג.\n\nאחיי ואחיותיי הישראלים, שבועות וחודשים משמעותיים בפנינו. עכשיו זמן התיקון. עכשיו הזמן לדומם את מנועי הקמפיין ולהתמקד בעשייה למען מדינת ישראל ואזרחיה כולם.\n\nאני מבקש מכולם, מבעד להמולת הכותרות ורעשי הרקע שילוו אותנו בזמן הקרוב, לבחון את המעשים שלנו באופן ענייני.\n\n____\n\nהבוקר קיימנו, משפחתי ואני, את האזכרה של בני האהוב, גל, שנפל השבוע, לפני שלוש שנים.\n\nיצאתי מהאזכרה מחוזק בתחושת החובה העמוקה להיות ראוי - למחיר ולאובדן, ולכם, אזרחי ישראל כולם, אלו שבחרו בי, ואלו שלא.\n\nאני מרגיש את כובד האחריות על כתפיי, ואני מבטיח שאעשה כל שבכוחי כדי להצדיק את האמון שניתן בי.\n\nכפי שאמרתי אתמול: כאב המלחמה לעולם לא יימחק ואי-אפשר לשנות את העבר. אך ניתן לצמוח מתוך הדבר, ניתן לבנות ולהיבנות מחדש.\n\nיש לנו ההזדמנות לכתוב פרק חדש לישראל.\n\nפרק טוב בהרבה.\n\nבואו ניקח את ההזדמנות הזו שניתנה לנו בשתי הידיים.\n\nאני מתחייב שכך אעשה.\n\nשבת שלום🇮🇱",
    "images": [
-    "https://pbs.twimg.com/media/HZQzc0OW4AEbum3.jpg?name=orig",
-    "https://pbs.twimg.com/media/HZQzc0UW8AA6JV-.jpg?name=orig",
-    "https://pbs.twimg.com/media/HZQzc0TXgAATszr.jpg?name=orig"
+    "https://pbs.twimg.com/media/HZQzc0OW4AEbum3.jpg",
+    "https://pbs.twimg.com/media/HZQzc0UW8AA6JV-.jpg",
+    "https://pbs.twimg.com/media/HZQzc0TXgAATszr.jpg"
    ],
    "date": "2026-12-11T13:46:22+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2131385104006074784",
@@ -1080,7 +1093,7 @@
    "handle": "gadi_eisenkot",
    "text": "🇮🇱",
    "images": [
-    "https://pbs.twimg.com/media/HZNJJSwXYAAOFCN.jpg?name=orig"
+    "https://pbs.twimg.com/media/HZNJJSwXYAAOFCN.jpg"
    ],
    "date": "2026-12-10T20:42:40+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2131127481503740365",
@@ -1118,8 +1131,10 @@
   {
    "id": "2131103822399275330",
    "handle": "gadi_eisenkot",
-   "text": "״הולך תמים, פועל צדק ודובר אמת בלבבו״ הוא מצפן להנהגה ולחברה כולה. כי זהו תפקיד ההנהגה: לומר אמת.להתוות דרך. לתת תקווה.\n\nבעזרת השם, נעשה ונצליח!\n\nצפו בדברים המלאים שאמרתי במעמד כינון הממשלה ה-38 🇮🇱\n\nMedia",
-   "images": [],
+   "text": "״הולך תמים, פועל צדק ודובר אמת בלבבו״ הוא מצפן להנהגה ולחברה כולה. כי זהו תפקיד ההנהגה: לומר אמת.להתוות דרך. לתת תקווה.\n\nבעזרת השם, נעשה ונצליח!\n\nצפו בדברים המלאים שאמרתי במעמד כינון הממשלה ה-38 🇮🇱\n\nVideo",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2131103722465845248/img/C87_IO7z7UOxJtRh.jpg"
+   ],
    "date": "2026-12-10T19:08:39+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2131103822399275330",
    "retweet": false
@@ -1138,7 +1153,7 @@
    "handle": "gadi_eisenkot",
    "text": "איננו יכולים לשנות את העבר,\n\nואיננו יכולים למחוק את כאב המלחמה.\n\nאך אנחנו יכולים לכתוב את העתיד.\n\nאנחנו יכולים לפתוח יחד פרק חדש,\n\nולנווט לעבר עתיד משותף טוב יותר למדינת ישראל.\n\nבעזרת השם,\n\nנעשה ונצליח!🇮🇱",
    "images": [
-    "https://pbs.twimg.com/media/HZMoXO7WgAExUwU.jpg?name=orig"
+    "https://pbs.twimg.com/media/HZMoXO7WgAExUwU.jpg"
    ],
    "date": "2026-12-10T18:19:26+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2131091436552540475",
@@ -1231,7 +1246,7 @@
    "handle": "gadi_eisenkot",
    "text": "לפני זמן קצר הונחו על שולחן הכנסת ההסכמים הקואליציוניים של ממשלת ישראל ה-38.\n\nלמען השינוי,\n\nלמען אוהבי הארץ ומגניה,\n\nלמען הישראלים כולם, מכל רחבי המדינה,\n\nלמען הציווי העליון - ״להיות ראויים״,\n\nבעד הסיפור הישראלי המשותף של כולנו,\n\nזה שהיה ומחבר בינינו, זה שאנו חיים היום ולקראת הסיפור שנבנה ממחר.\n\nנעשה ונצליח,\n\nאני ואנחנו מתחייבים",
    "images": [
-    "https://pbs.twimg.com/media/HZGuaeeXwAAMrOL.jpg?name=orig"
+    "https://pbs.twimg.com/media/HZGuaeeXwAAMrOL.jpg"
    ],
    "date": "2026-12-09T14:48:10+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2130675878493348161",
@@ -1304,8 +1319,10 @@
   {
    "id": "2129671188725268878",
    "handle": "gadi_eisenkot",
-   "text": "🇮🇱\n\nMedia",
-   "images": [],
+   "text": "🇮🇱\n\nVideo",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2129671072219836416/img/At0Hz-1uiQHIYaU9.jpg"
+   ],
    "date": "2026-12-06T20:15:53+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2129671188725268878",
    "retweet": false
@@ -1313,8 +1330,10 @@
   {
    "id": "2129665073031397757",
    "handle": "gadi_eisenkot",
-   "text": "🇮🇱\n\nMedia",
-   "images": [],
+   "text": "🇮🇱\n\nVideo",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2129664726904852480/img/YxmOfuM4F0LawYiH.jpg"
+   ],
    "date": "2026-12-06T19:51:35+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2129665073031397757",
    "retweet": false
@@ -1398,7 +1417,7 @@
    "handle": "gadi_eisenkot",
    "text": "חזרתי הבוקר מאירוע לזכרם של איל ברקוביץ' ז\"ל ושל גל בני, שנערך במרכז החדשנות ״המאירים״ בבית החולים שיבא – תל השומר, שלוש שנים מאז בוקר נפילתו בעזה. זהו יום מורכב עבורי ועבור משפחתי וגם בו אני מבקש לפנות אליכם, אחיי ואחיותיי הישראלים:\n\nבכ\"ד בכסלו תשפ\"ד, ערב נר ראשון של חנוכה, קיבלנו את הבשורות הקשות מכל: בני אהובי, גל נפל ברצועת עזה.\n\nאותה בשורה מרה דפקה גם על דלת בית משפחתו של איל ברקוביץ', חברו לנשק של גל.\n\nאנו, שתי המשפחות, מצאנו עצמנו שותפות לבשורה המרה, שותפות לסיפור ישראלי אחד.\n\nבימים האלה אני חושב הרבה על השנים האחרונות שחווינו, וביתר שאת על שלוש השנים האחרונות - מאז בוקר השבעה באוקטובר.\n\nאני שומע על יותר מדי ישראלים, מכל חלקי החברה ומכל הגילאים, שחשים כ\"בורחים מבשורה\" בארצם. קצב האירועים מסחרר, והבשורות אורבות בכל פינה - העייפות מבשורה על אכזבה פוליטית נוספת, החרדה מבשורה על סבב מילואים נוסף - בלי לראות את האופק, הבשורה על מלחמה נוספת שאולי תפרוץ, ואולי לא, וכמובן, הנורא מכל, הפחד המצמית לקום בבוקר לבשורת \"הותר לפרסום\". פחד שעודנו קיים, גם אחרי שנות מלחמה, כשהזירות עדיין פתוחות.\n\nבמציאות מתמשכת, מתסכלת ומעייפת כזו - מה נותר מלבד לפתח אדישות, ציניות ואטימות? או לחילופין, לוותר, להתנתק ולגזור על עצמך להיות \"אזרח בורח מבשורה\"?\n\nרבים חשים שאין תקווה למציאות אחרת ולבשורות טובות אמיתיות.\n\nאני מתעקש שנדחה גישות אלו.\n\nהערב נתכנס ונדליק נר ראשון של חנוכה. נזכור כיצד אבותינו קמו מתוך חושך גדול וחורבן וכיצד יש בידינו לשנות את המצב ולייצר מציאות חדשה. נזכור, כי חלק מרכזי בסיפור הישראלי והיהודי הוא הפעולה מתוך עוצמה גדולה, לקום, לבנות ולהיבנות מחדש. באופן אישי, הוא מחזיר אותי להחלטה שקיבלתי יחד עם משפחתי, לקום ולעשות מתוך מחויבות ועוצמה, לעם ולמדינה.\n\nבמהלך השבעה קיבלנו חיבוק וחיזוק אדירים מכל רחבי החברה הישראלית. בתוך האובדן והכאב קיבלתי עדכון על דיון חשוב במיוחד בקבינט שמתקיים באותו זמן. זו נקודת ההחלטה האישית שלי. החלטתי להשתתף באותו דיון ומאז המשכתי לפעול מתוך אותו ציווי. הציווי למען הישראלים, הציווי שנהיה ראויים. החלטתי כי הבשורות הקשות חייבות, במעלה הדרך, לייצר בשורות אחרות - טובות יותר.\n\nאני מאמין שיש בכוחנו להביא בימים הקרובים בשורות טובות לישראל.\n\nיש חלון הזדמנויות ממשי, אחרי שנים קשות מאוד. להביא לשינוי מיוחל ואמיתי לטובת כל האזרחים.\n\nיש בכוחנו להביא בשורה למשפחות השכולות ולשורדי השבי, ולהקים ועדת חקירה ממלכתית.\n\nיש בכוחנו להביא בשורה למשפחה הישראלית באמצעות מינוי שרים מצוינים ומוכשרים, שלוקחים אחריות על המעשים שלהם ונכנסים לתפקידם בחרדת קודש, עם תכניות עבודה רציניות.\n\nיש בכוחנו להביא בשורה למערכת הבריאות, למערכת החינוך - מהגיל הרך ועד התיכון ולשירותי התחבורה הציבורית.\n\nיש בכוחנו להביא בשורה בתחום ביטחון הפנים, ולבלום את מחדל הפשיעה שפוקד את רחובות ישראל.\n\nיש בכוחנו להביא בשורה בגיוס ולמשרתים - מתווה שעל אף כל חצאי האמיתות והפרסומים, מביא שינוי היסטורי, ומביא כבר בטווח הזמנים הקרוב להגדלת שורות צה״ל והקלה על המשרתים. כמי שעוסק בנושא הגיוס למעלה מ-20 שנה, וכפי שאמרתי ביושר בכל הזדמנות בשנה שקדמה לבחירות, אביא לאישור רק מתווה שיתן מענה לצרכי הצבא והבטחון הישראלי, כמו גם הוקרה מוחלטת של המשרתים. לצד זאת, המתווה יכבד את עולם התורה כפי שעשה עוד בן גוריון במלחמת הקוממיות. זהו לא מתווה מושלם, אבל טוב - והכי טוב בגבולות האפשר וביחס למה שהוצע עד היום.\n\nיש בכוחנו להביא בשורה במצבה האזורי והבינלאומי של ישראל, באמצעות ניצול הזדמנויות אזוריות, יוזמה ויצירתיות. לאחר שיחתי השבוע עם הנשיא טראמפ, אני משוכנע בזה יותר מתמיד ומשוכנע שנדע לעשות דברים משמעותיים ביחד למען ישראל, ארה״ב ובטחון האזור.\n\nיש בכוחנו להביא בשורה לכלל החברה הישראלית, ולהביא מנהיגות שגם אם לא מסכימים איתה - אפשר להאמין לה ולכוונותיה. בניגוד להנהגה הנוכחית שבוחרת פעם אחר פעם שלא לומר אמת לציבור ולהפעיל מניפולציות. לצערי, קיבלנו הוכחה לכך רק לפני זמן קצר, כאשר נתניהו פרסם הצהרה שאינה הולמת את הניסוחים והאמירות המלאות שהוא וצוותו אומרים בחדרים הסגורים. אחרי שמזימה אחת שלו השבוע נכשלה, הוא מנסה לעבור למזימה הבאה.\n\nאני לא אוותר על בשורות טובות ואמיתיות, עבור חלומות ותרגילים תקשורתיים.\n\nאל לנו להשלות את עצמנו. יש בכוחנו להביא את הבשורות האלו, אבל זה ייקח זמן.\n\nמדינת ישראל היא מדינה רוויית שסעים, אתגרים ושברים - כולל כאלו שהועמקו במכוון, במשך שנים. אי-אפשר לפתור את כולם בבת אחת ובהסכם אחד. מי שאומר שכן, זורה חול בעיני מי שבחר בו.",
    "images": [
-    "https://pbs.twimg.com/media/HYsyv4BWQAAMfMA.jpg?name=orig"
+    "https://pbs.twimg.com/media/HYsyv4BWQAAMfMA.jpg"
    ],
    "date": "2026-12-04T13:56:59+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2128851059342712934",
@@ -1430,7 +1449,7 @@
    "handle": "gadi_eisenkot",
    "text": "בסבלנות ובנחישות, השינוי יקרה.\n\nאנחנו מתחייבים 🇮🇱",
    "images": [
-    "https://pbs.twimg.com/media/HYpRIQhXIAAgOqd.jpg?name=orig"
+    "https://pbs.twimg.com/media/HYpRIQhXIAAgOqd.jpg"
    ],
    "date": "2026-12-03T21:31:13+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2128602983176802702",
@@ -2711,15 +2730,6 @@
    "images": [],
    "date": "2026-11-03T16:09:17+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2117650332494790740",
-   "retweet": false
-  },
-  {
-   "id": "2117623063982256413",
-   "handle": "YairGolan1",
-   "text": "דווקא בתקופה שההוצאות הביטחוניות של ישראל הגיעו למימדים עצומים, שישראל צריכה להשלים את מלאי הנשק ההתקפי שלה, ושיכולות ההגנה האווירית נשחקו אחרי מלחמה כל כך ארוכה - נתניהו רושם עוד כישלון עצום על שמו.\n\nהפסקת הסיוע האמריקאי הוא נזק כבד לביטחון ישראל ולאיכות החיים במדינה, כי מימון צורכי הביטחון בעת כל כך קריטית, יפלו אך ורק על הציבור הישראלי.\n\nראש ממשלה אחראי היה נאבק להגדלת הסיוע האמריקאי, לא מחסל אותו. נתניהו מעמיק את המשבר הביטחוני והכלכלי ומסכן את עתידה של ישראל.",
-   "images": [],
-   "date": "2026-11-03T14:20:56+00:00",
-   "url": "https://x.com/YairGolan1/status/2117623063982256413",
    "retweet": false
   },
   {
