@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:40:17.661234+00:00",
+ "updated": "2026-12-23T08:39:24.527034+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -21,26 +21,46 @@
   "gadi_eisenkot": {
    "ok": true,
    "source": "nitter.mie.foundation",
-   "checked": "2026-12-23T01:40:17.661234+00:00",
-   "last_ok": "2026-12-23T01:40:17.661234+00:00",
+   "checked": "2026-12-23T08:39:24.527034+00:00",
+   "last_ok": "2026-12-23T08:39:24.527034+00:00",
    "count": 20
   },
   "YairGolan1": {
    "ok": true,
    "source": "nitter.mie.foundation",
-   "checked": "2026-12-23T01:40:17.661234+00:00",
-   "last_ok": "2026-12-23T01:40:17.661234+00:00",
+   "checked": "2026-12-23T08:39:24.527034+00:00",
+   "last_ok": "2026-12-23T08:39:24.527034+00:00",
    "count": 20
   },
   "yairlapid": {
    "ok": true,
    "source": "nitter.mie.foundation",
-   "checked": "2026-12-23T01:40:17.661234+00:00",
-   "last_ok": "2026-12-23T01:40:17.661234+00:00",
+   "checked": "2026-12-23T08:39:24.527034+00:00",
+   "last_ok": "2026-12-23T08:39:24.527034+00:00",
    "count": 20
   }
  },
  "posts": [
+  {
+   "id": "2135635974738559419",
+   "handle": "yairlapid",
+   "text": "אפשר אחרת\n\nhttps://teapaw.org/t.co/YzAE1vzkDT",
+   "images": [
+    "https://pbs.twimg.com/card_img/2135635888579268608/xA8AC6RW?format=jpg&name=800x419"
+   ],
+   "date": "2026-12-23T07:17:49+00:00",
+   "url": "https://x.com/yairlapid/status/2135635974738559419",
+   "retweet": false
+  },
+  {
+   "id": "2135598789243371793",
+   "handle": "yairlapid",
+   "text": "מברך את ראש הממשלה גדי איזנקוט, על פגישה היסטורית, מוצלחת ופורצת דרך עם הנשיא דונלד טראמפ. היחסים המיוחדים עם ארה״ב הם בליבת הבטחון הלאומי של ישראל ואין להם תחליף. נשתית אותם על שיח פתוח ואמירת אמת, על ערכים משותפים והתמודדות משותפת מול האיום האיראני. ישראל חזרה.",
+   "images": [],
+   "date": "2026-12-23T04:50:03+00:00",
+   "url": "https://x.com/yairlapid/status/2135598789243371793",
+   "retweet": false
+  },
   {
    "id": "2135500325427769453",
    "handle": "gadi_eisenkot",
@@ -1523,17 +1543,6 @@
    "retweet": false
   },
   {
-   "id": "2131042257289826427",
-   "handle": "yairlapid",
-   "text": "תכירו את ח״כ דבורה שרפיאן בכר ממפלגת ישר! - אשת ציבור מופלאה, ובעוד כמה שעות גם סגנית שר החוץ. יש הרבה עבודה לפנינו, מתרגש לצאת לדרך המשותפת!",
-   "images": [
-    "https://pbs.twimg.com/media/HZL7oqGX0AA3q3c.jpg?name=orig"
-   ],
-   "date": "2026-12-10T15:04:01+00:00",
-   "url": "https://x.com/yairlapid/status/2131042257289826427",
-   "retweet": false
-  },
-  {
    "id": "2130992699394154539",
    "handle": "YairGolan1",
    "text": "מוכן ומלובש.",
@@ -1542,15 +1551,6 @@
    ],
    "date": "2026-12-10T11:47:06+00:00",
    "url": "https://x.com/YairGolan1/status/2130992699394154539",
-   "retweet": false
-  },
-  {
-   "id": "2130890858371178702",
-   "handle": "yairlapid",
-   "text": "היום זה היום. חוזרים לנשום.",
-   "images": [],
-   "date": "2026-12-10T05:02:25+00:00",
-   "url": "https://x.com/yairlapid/status/2130890858371178702",
    "retweet": false
   },
   {
