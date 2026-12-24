@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:20:36.728906+00:00",
+ "updated": "2026-12-24T21:26:03.436646+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -19,37 +19,104 @@
  ],
  "status": {
   "gadi_eisenkot": {
-   "ok": false,
-   "checked": "2026-12-24T16:20:36.728906+00:00",
-   "last_ok": "2026-12-24T08:40:25.193948+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
-    "nitter.mie.foundation: TimeoutError: The read operation timed out",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "nitter.mie.foundation",
+   "checked": "2026-12-24T21:26:03.436646+00:00",
+   "last_ok": "2026-12-24T21:26:03.436646+00:00",
+   "count": 20
   },
   "YairGolan1": {
-   "ok": false,
-   "checked": "2026-12-24T16:20:36.728906+00:00",
-   "last_ok": "2026-12-24T08:40:25.193948+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
-    "nitter.mie.foundation: TimeoutError: The read operation timed out",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "nitter.mie.foundation",
+   "checked": "2026-12-24T21:26:03.436646+00:00",
+   "last_ok": "2026-12-24T21:26:03.436646+00:00",
+   "count": 20
   },
   "yairlapid": {
-   "ok": false,
-   "checked": "2026-12-24T16:20:36.728906+00:00",
-   "last_ok": "2026-12-24T08:40:25.193948+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
-    "nitter.mie.foundation: TimeoutError: The read operation timed out",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "nitter.mie.foundation",
+   "checked": "2026-12-24T21:26:03.436646+00:00",
+   "last_ok": "2026-12-24T21:26:03.436646+00:00",
+   "count": 20
   }
  },
  "posts": [
+  {
+   "id": "2136200197378109634",
+   "handle": "yairlapid",
+   "text": "I spoke this evening with my friend, incoming Majority Leader @SenSchumer.\n\nWe discussed the situation in the region and opportunities for promoting a better future here.\n\nI thanked him for his friendship and his decades of standing with Israel, and told him I’m looking forward to our work together and planning to visit the United States next month. 🇮🇱🇺🇸",
+   "images": [],
+   "date": "2026-12-24T20:39:50+00:00",
+   "url": "https://x.com/yairlapid/status/2136200197378109634",
+   "retweet": false
+  },
+  {
+   "id": "2136196714130214999",
+   "handle": "yairlapid",
+   "text": "שוחחתי הערב עם צ׳אק שומר, שיכהן כמנהיג הרוב בסנאט החל מינואר 2027. שוחחנו על המצב באזור ועל ההזדמנויות הקיימות לקידום עתיד טוב יותר באזור.\n\nהודיתי לו על החברות ועל העמידה לצד ישראל לאורך עשרות שנים, ציינתי בפניו כי מצפה להתחיל בעבודה המשותפת בינינו, וכי אני צפוי להגיע לארה״ב בחודש הקרוב.\n\n@SenSchumer",
+   "images": [],
+   "date": "2026-12-24T20:25:59+00:00",
+   "url": "https://x.com/yairlapid/status/2136196714130214999",
+   "retweet": false
+  },
+  {
+   "id": "2136102795195699585",
+   "handle": "yairlapid",
+   "text": "Merry Christmas🎄to everyone celebrating in Israel and around the world.",
+   "images": [
+    "https://pbs.twimg.com/media/HaT2Ky4WoAAvSjd.jpg"
+   ],
+   "date": "2026-12-24T14:12:47+00:00",
+   "url": "https://x.com/yairlapid/status/2136102795195699585",
+   "retweet": false
+  },
+  {
+   "id": "2136097938149412969",
+   "handle": "YairGolan1",
+   "text": "כל מי שמפגין כנגד ממשלת ישראל הנוכחית - אנחנו נאבק על זכותם להפגין.\n\nאבל נפעל ביד קשה מול מי שמנצל את ההפגנות בשביל לבצע ניסיונות לינצ׳ים וטרור ברחובות.\n\nVideo",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2136097836957614080/img/g9e9nviaNE-93gvH.jpg"
+   ],
+   "date": "2026-12-24T13:53:29+00:00",
+   "url": "https://x.com/YairGolan1/status/2136097938149412969",
+   "retweet": false
+  },
+  {
+   "id": "2136071183628218368",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם שר החוץ של רואנדה, אוליבייה נדוהונגירה. הוא בירך אותי על הקמת הממשלה החדשה בישראל. אמרתי לו כי הממשלה החדשה תפעל להמשיך את שיתוף הפעולה והידידות הקיימת בין המדינות. סיכמנו כי ניערך לתיאום פגישה בנינו. 🇮🇱🇷🇼\n\n@onduhungirehe",
+   "images": [],
+   "date": "2026-12-24T12:07:11+00:00",
+   "url": "https://x.com/yairlapid/status/2136071183628218368",
+   "retweet": false
+  },
+  {
+   "id": "2136064222543089839",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם סגן ראש ממשלת מונטנגרו והממונה על ענייני החוץ ואירופה, פיליפ איבנוביץ׳. הוא בירך אותי על הקמת הממשלה החדשה בישראל. שיחתנו עסקה ביחסים החמים בין המדינות והדרכים לחיזוקם. סיכמנו כי ניפגש בירושלים בזמן הקרוב. 🇲🇪🇮🇱\n\n@fivanovicpg",
+   "images": [],
+   "date": "2026-12-24T11:39:31+00:00",
+   "url": "https://x.com/yairlapid/status/2136064222543089839",
+   "retweet": false
+  },
+  {
+   "id": "2136034862100312445",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם שר החוץ של אתיופיה, גדעון טימותיאוס. הוא בירך אותי על הקמת הממשלה החדשה. אתיופיה היא שותפה חשובה של ישראל ביבשת אפריקה ואנו נפעל לחיזוק הקשרים בין המדינות. 🇮🇱🇪🇹\n\n@GHessebon",
+   "images": [],
+   "date": "2026-12-24T09:42:51+00:00",
+   "url": "https://x.com/yairlapid/status/2136034862100312445",
+   "retweet": false
+  },
+  {
+   "id": "2136030452871798919",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם שר החוץ האלבני, פריט הוג׳ה. הוא בירך אותי על הקמת ההמשלה החדשה בישראל. הידידות בין המדינות שלנו חזקה ועסקנו בדרכים לחיזוק הקשרים בנינו. סיכמנו שניפגש בקרוב. 🇮🇱🇦🇱\n\n@HoxhaFer",
+   "images": [],
+   "date": "2026-12-24T09:25:20+00:00",
+   "url": "https://x.com/yairlapid/status/2136030452871798919",
+   "retweet": false
+  },
   {
    "id": "2135821746733219998",
    "handle": "yairlapid",
@@ -222,7 +289,7 @@
   {
    "id": "2135635974738559419",
    "handle": "yairlapid",
-   "text": "אפשר אחרת\n\nhttps://teapawt.net/t.co/YzAE1vzkDT",
+   "text": "אפשר אחרת\n\nhttps://xitter.cf/t.co/YzAE1vzkDT",
    "images": [
     "https://pbs.twimg.com/card_img/2135635888579268608/xA8AC6RW?format=jpg&name=800x419"
    ],
@@ -1462,69 +1529,6 @@
    "retweet": false
   },
   {
-   "id": "2131686603286581267",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם שר החוץ הסרבי מרקו גוריץ. התעדכנתי ממנו אודות הפיצוץ במתחם התעשייה בבלגרד והדגשתי בפניו כי ישראל תהיה מוכנה לעזור לסרביה בשעתה הקשה בכל אשר יידרש. 🇮🇱🇷🇸\n\n@markodjuric",
-   "images": [],
-   "date": "2026-12-12T09:44:25+00:00",
-   "url": "https://x.com/yairlapid/status/2131686603286581267",
-   "retweet": false
-  },
-  {
-   "id": "2131501044819448131",
-   "handle": "yairlapid",
-   "text": "Thank you, @SenatorWong. Israel values its longstanding relationship with Australia, and I welcome the opportunity to work together on our shared priorities. Progress toward regional stability depends on open, respectful bilateral diplomatic engagement.\nCongratulations to @yairlapid on his appointment as Foreign Minister. Australia will work with the new Israeli Government to advance our bilateral priorities and to progress a lasting peace in the Middle East.",
-   "images": [],
-   "date": "2026-12-11T21:27:05+00:00",
-   "url": "https://x.com/yairlapid/status/2131501044819448131",
-   "retweet": false
-  },
-  {
-   "id": "2131488847594754369",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם שר החוץ המצרי, ד\"ר בדר עבד אל-עאטי. דנו בסוגיות האזוריות השונות וסיכמנו להיפגש בקרוב 🇮🇱🇪🇬",
-   "images": [],
-   "date": "2026-12-11T20:38:37+00:00",
-   "url": "https://x.com/yairlapid/status/2131488847594754369",
-   "retweet": false
-  },
-  {
-   "id": "2131456594034540755",
-   "handle": "yairlapid",
-   "text": "שוחחתי מוקדם יותר הערב עם שר החוץ של מרוקו, נאסר בוריטה. קיימנו שיחה חמה במסגרתה הוא בירך אותי על הקמת ממשלה חדשה בישראל.\n\nדיברנו על המשך חיזוק היחסים בין המדינות, בדגש על חידוש פעילותו של פורום הנגב וכן על האתגרים וההזדמנויות באזור. סיכמנו שניפגש בקרוב. 🇮🇱🇲🇦",
-   "images": [],
-   "date": "2026-12-11T18:30:27+00:00",
-   "url": "https://x.com/yairlapid/status/2131456594034540755",
-   "retweet": false
-  },
-  {
-   "id": "2131429592124579949",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם ניקולאי מלדנוב, מנכ״ל מועצת השלום לניהול עזה. דנו במאמצים לקידום יציבות וביטחון באזור. הדגשתי את מחויבותה של ישראל לביטחון אזרחיה ולשיתוף פעולה עם הקהילה הבינלאומית.\n\n@nmladenov",
-   "images": [],
-   "date": "2026-12-11T16:43:09+00:00",
-   "url": "https://x.com/yairlapid/status/2131429592124579949",
-   "retweet": false
-  },
-  {
-   "id": "2131425313171116135",
-   "handle": "yairlapid",
-   "text": "Thank you @DrSJaishankar!\n\nIndia is a close friend and partner of Israel and I’m looking forward to continuing our work together strengthening the important ties between our two nations. 🇮🇱🇮🇳\nCongratulations to @yairlapid on assuming the role of Foreign Minister of Israel. Look forward to working with you to further strengthen our Special Strategic Partnership for Peace, Innovation & Prosperity. 🇮🇳 🇮🇱",
-   "images": [],
-   "date": "2026-12-11T16:26:09+00:00",
-   "url": "https://x.com/yairlapid/status/2131425313171116135",
-   "retweet": false
-  },
-  {
-   "id": "2131423577165484529",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם דוברבקה שוויצה, נציבת האיחוד האירופי לענייני הים התיכון, דיברנו על חשיבות השותפות החזקה בין ישראל למדינות אירופה והתמודדות משותפות עם אתגרי האזור. סיכמנו להיפגש בקרוב.\n\n@dubravkasuica",
-   "images": [],
-   "date": "2026-12-11T16:19:15+00:00",
-   "url": "https://x.com/yairlapid/status/2131423577165484529",
-   "retweet": false
-  },
-  {
    "id": "2131385104006074784",
    "handle": "gadi_eisenkot",
    "text": "אזרחי ישראל,\n\nמספר דברים קצרים ממני אליכם לקראת שבת:\n\nתמה תקופת המילים, הגיעה עת המעשים.\n\nכבר הבוקר, החלו שרי הממשלה בפגישות עבודה וחפיפה ממושכות עם גורמי המקצוע.\n\nבימים הקרובים תמנה הממשלה שורת בעלי תפקידים ואנשים מקצוע מצוינים וכשירים, במטרה לייצב ולהתחיל לשקם את מוסדות המדינה, משרדי הממשלה ואמון הציבור.\n\nכפי שאמרתי: המבחן היחיד שיעמוד בפני כל משרת ציבור, הוא נאמנותו לממלכה ולאינטרס הלאומי.\n\nלא יהיו פשרות במבחן הממלכתיות והמקצועיות.\n\nאמש, שוחחתי עם נשיא ארצות הברית, דונלד טראמפ. דיברנו על ההזדמנויות האזוריות שעל הפרק, והן רבות, וקבענו להיפגש בהקדם. אני בטוח שנביא להישגים גדולים יחד. בימים הקרובים, יחד עם שר החוץ לפיד, בכוונתי להשלים שורת שיחות עם בעלות בריתה הותיקות של ישראל.\n\nמיד לאחר השיחה עם הנשיא טראמפ, קיימנו את ישיבת הממשלה הראשונה של הממשלה ה-38, בה אישרנו את הרכבו של הקבינט המדיני-ביטחוני.\n\nלאורך הצהריים, קיימתי פגישות ושיחות ביטחוניות ומדיניות, בהן בין היתר פגישת חפיפה עם ראש הממשלה לשעבר, חבר הכנסת בנימין נתניהו.\n\nאויבי ישראל וחורשי רעתנו צריכים לדעת: אין ואקום שלטוני בישראל, ושלא יחשבו שיהיה חסד של תקופת חילופי שלטון. נעמוד על האינטרסים הלאומיים ונשמור עליהם מכל משמר.\n\nמדינת ישראל נמצאת בידיים בטוחות.\n\nאני סומך על שרי הממשלה ויודע שהם האנשים המתאימים לממש את השינוי הנחוץ לו חיכינו.\n\nיש לנו תכניות רציניות ומקיפות לשיפור החיים במדינת ישראל ותיקון הפערים והשברים שהועמקו בשנים האחרונות. אמרתי לשרים הלילה כי בעוד שהעבודה רבה ועלינו לפעול במהירות ובנחישות, עלינו לגלות רגישות ואיפוק. אל לנו לזלזל בפחדים של אלו שלא בחרו בנו, ואל לנו להתעלם מחששותיהם.\n\nמוטלת עלינו החובה לגבש אסטרטגיה לאומית ארוכת טווח, לסמן יעדים ובבוא העת להתייצב בפני הציבור, להסביר את עשייתנו ולענות על שאלות.\n\nכך צריכה לנהוג הנהגה ממלכתית ודמוקרטית. כך בכוונתי שננהג.\n\nאחיי ואחיותיי הישראלים, שבועות וחודשים משמעותיים בפנינו. עכשיו זמן התיקון. עכשיו הזמן לדומם את מנועי הקמפיין ולהתמקד בעשייה למען מדינת ישראל ואזרחיה כולם.\n\nאני מבקש מכולם, מבעד להמולת הכותרות ורעשי הרקע שילוו אותנו בזמן הקרוב, לבחון את המעשים שלנו באופן ענייני.\n\n____\n\nהבוקר קיימנו, משפחתי ואני, את האזכרה של בני האהוב, גל, שנפל השבוע, לפני שלוש שנים.\n\nיצאתי מהאזכרה מחוזק בתחושת החובה העמוקה להיות ראוי - למחיר ולאובדן, ולכם, אזרחי ישראל כולם, אלו שבחרו בי, ואלו שלא.\n\nאני מרגיש את כובד האחריות על כתפיי, ואני מבטיח שאעשה כל שבכוחי כדי להצדיק את האמון שניתן בי.\n\nכפי שאמרתי אתמול: כאב המלחמה לעולם לא יימחק ואי-אפשר לשנות את העבר. אך ניתן לצמוח מתוך הדבר, ניתן לבנות ולהיבנות מחדש.\n\nיש לנו ההזדמנות לכתוב פרק חדש לישראל.\n\nפרק טוב בהרבה.\n\nבואו ניקח את ההזדמנות הזו שניתנה לנו בשתי הידיים.\n\nאני מתחייב שכך אעשה.\n\nשבת שלום🇮🇱",
@@ -2694,15 +2698,6 @@
    ],
    "date": "2026-11-10T11:55:21+00:00",
    "url": "https://x.com/YairGolan1/status/2120123143066956214",
-   "retweet": false
-  },
-  {
-   "id": "2120118673595933012",
-   "handle": "YairGolan1",
-   "text": "ההחלטה הראשונה שנקיים עם הקמת הממשלה היא הקמת ועדת חקירה ממלכתית.",
-   "images": [],
-   "date": "2026-11-10T11:37:36+00:00",
-   "url": "https://x.com/YairGolan1/status/2120118673595933012",
    "retweet": false
   },
   {
