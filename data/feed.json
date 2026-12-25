@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:26:03.436646+00:00",
+ "updated": "2026-12-25T01:41:31.554961+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -21,22 +21,22 @@
   "gadi_eisenkot": {
    "ok": true,
    "source": "nitter.mie.foundation",
-   "checked": "2026-12-24T21:26:03.436646+00:00",
-   "last_ok": "2026-12-24T21:26:03.436646+00:00",
+   "checked": "2026-12-25T01:41:31.554961+00:00",
+   "last_ok": "2026-12-25T01:41:31.554961+00:00",
    "count": 20
   },
   "YairGolan1": {
    "ok": true,
    "source": "nitter.mie.foundation",
-   "checked": "2026-12-24T21:26:03.436646+00:00",
-   "last_ok": "2026-12-24T21:26:03.436646+00:00",
+   "checked": "2026-12-25T01:41:31.554961+00:00",
+   "last_ok": "2026-12-25T01:41:31.554961+00:00",
    "count": 20
   },
   "yairlapid": {
    "ok": true,
    "source": "nitter.mie.foundation",
-   "checked": "2026-12-24T21:26:03.436646+00:00",
-   "last_ok": "2026-12-24T21:26:03.436646+00:00",
+   "checked": "2026-12-25T01:41:31.554961+00:00",
+   "last_ok": "2026-12-25T01:41:31.554961+00:00",
    "count": 20
   }
  },
@@ -289,7 +289,7 @@
   {
    "id": "2135635974738559419",
    "handle": "yairlapid",
-   "text": "אפשר אחרת\n\nhttps://xitter.cf/t.co/YzAE1vzkDT",
+   "text": "אפשר אחרת\n\nhttps://teapawt.net/t.co/YzAE1vzkDT",
    "images": [
     "https://pbs.twimg.com/card_img/2135635888579268608/xA8AC6RW?format=jpg&name=800x419"
    ],
