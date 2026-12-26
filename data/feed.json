@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:35:30.080855+00:00",
+ "updated": "2026-12-26T07:47:15.214973+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -19,46 +19,55 @@
  ],
  "status": {
   "gadi_eisenkot": {
-   "ok": false,
-   "checked": "2026-12-26T01:35:30.080855+00:00",
-   "last_ok": "2026-12-25T16:26:55.715601+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
-    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "fxtwitter.com",
+   "checked": "2026-12-26T07:47:15.214973+00:00",
+   "last_ok": "2026-12-26T07:47:15.214973+00:00",
+   "count": 85
   },
   "YairGolan1": {
-   "ok": false,
-   "checked": "2026-12-26T01:35:30.080855+00:00",
-   "last_ok": "2026-12-25T21:30:02.162236+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
-    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "fxtwitter.com",
+   "checked": "2026-12-26T07:47:15.214973+00:00",
+   "last_ok": "2026-12-26T07:47:15.214973+00:00",
+   "count": 89
   },
   "yairlapid": {
-   "ok": false,
-   "checked": "2026-12-26T01:35:30.080855+00:00",
-   "last_ok": "2026-12-25T16:26:55.715601+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
-    "nitter.mie.foundation: HTTPError: HTTP Error 429: Too Many Requests",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "fxtwitter.com",
+   "checked": "2026-12-26T07:47:15.214973+00:00",
+   "last_ok": "2026-12-26T07:47:15.214973+00:00",
+   "count": 64
   }
  },
  "posts": [
+  {
+   "id": "2136454634793562425",
+   "handle": "gadi_eisenkot",
+   "text": "קרדיטים: אבי אוחיון / לע״מ. דובר צה״ל, מתוך אתר צה״ל",
+   "images": [],
+   "date": "2026-12-25T13:30:52+00:00",
+   "url": "https://x.com/gadi_eisenkot/status/2136454634793562425",
+   "retweet": false
+  },
+  {
+   "id": "2136452913278939578",
+   "handle": "gadi_eisenkot",
+   "text": "ביום ראשון, אקיים דיון מיוחד בהובלת המל\"ל, בנושא תופעות האלימות וההסתה בחברה הישראלית. ברור לי, כמו לשרי הממשלה, שלא מדובר בבעיה נקודתית של משטרת ישראל, אלא כי נחוץ פה מהלך ארוך טווח ומתואם על ידי משרדי הממשלה השונים. כחלק מכך, יגיעו לדיון גם שרת החינוך ואנשי משרדה, שלהם חלק משמעותי מהפתרון.\n\n----\n\nלסיום, בשל נסיעתי לארצות הברית השבוע, נבצר ממני להשתתף בטקס סיום קורס הטיס ה-193 שנערך ביום רביעי האחרון. שמחתי לשמוע כי בטקס מסדר הכנפיים המרגש והמשמעותי המסמל עוצמה ישראלית, עמדו חמש בוגרות. תעודת כבוד לחברה הישראלית ולצה\"ל. זו חובתנו, להפוך את ישראל לכזו ששיאים כאלה יהפכו בה לשגרה. בכל מקום, מכיתות הטכנולוגיות והמדעיות, דרך רחבת המסדרים בחצרים ועד לישיבות הממשלה, נשים ימשיכו להנהיג, לפקד ולנווט את החברה הישראלית – קדימה.\n\nשבת שלום ישראל.",
+   "images": [],
+   "date": "2026-12-25T13:24:02+00:00",
+   "url": "https://x.com/gadi_eisenkot/status/2136452913278939578",
+   "retweet": false
+  },
   {
    "id": "2136452909042737370",
    "handle": "gadi_eisenkot",
    "text": "אזרחי ישראל,\n\nמספר עדכונים ממני אליכם, לסיכום שבוע זה ולקראת השבוע הבא:\n\nבנסיעת הבזק לארצות הברית, פגשתי השבוע את נשיא ארצות הברית וגדול ידידי ישראל, הנשיא טראמפ. לאחר פגישה בארבע עיניים עם הנשיא, קיימנו פגישת עבודה מעמיקה ומקיפה, צוותי ואני, עם בכירי הממשל האמריקאי.\n\nמתוך מחויבות עמוקה לחיזוק אמון הציבור במוסדות המדינה, וכחלק ממחויבותה של הממשלה לתת דין וחשבון לכלל האזרחים, הקפדתי לעדכן ככל שניתן, בשקיפות, בתוכן הפגישות ושמחתי על הצטרפותם של עיתונאים ועיתונאיות לנסיעה קצרה זו. מה שלא פורסם עד כה, מוטב שימשיך להישמר מאחורי הקלעים, בחדרים המתאימים לכך.\n\nאני שמח לומר שהפגישות שקיימנו היו מצוינות, חשובות ובעלות ערך רב. אני חש זכות גדולה לייצג את מדינת ישראל ולדאוג לאינטרסים הלאומיים והביטחוניים שלה. חשתי את התמיכה הגדולה והרוח הגבית שניתנו לי על ידכם, ואני מודה לכם על כך. אני מבטיח להמשיך לייצג ולהילחם למען כל אזרחי ישראל, למען טובתם ולמען האינטרס המשותף לכולנו.\n\nעם חזרתי ארצה, קיימנו רצף פגישות מדיניות וביטחוניות. בשבועות הקרובים, בכוונתנו להעמיק בכל אחת מהזירות, לשוב למטרות המקוריות שנקבעו בהן וטרם הושגו, ולהתאים תוכניות על מנת לממשן. זו תהיה הממשלה הראשונה שמממשת את חוק \"אסטרטגיית הביטחון הלאומי\", שהעברתי יחד עם חבר הכנסת לשעבר יולי אדלשטיין בכנסת הקודמת. התחלנו כבר עתה בגיבוש אסטרטגיה זו.\n\nכשנבוא לאשר תוכניות, נשאל לא רק מה המטרה שתוקפים, אלא מה המטרה שרוצים להשיג; נשאל מה הדרך הטובה והנכונה ביותר להשיג את אותה המטרה, לא רק מה הדרך הכי מהירה והכי זוהרת. כפי שהמדיניות הזו נכונה בנושאי הביטחון, היא נכונה גם בכל תחום חיים אחר – כלכלה, תחבורה, תשתיות, שיכון ובינוי ועוד. זו מדיניות הממשלה, וזו תפיסת העולם בה אני דוגל ושאני שואף שתלווה את ישראל בשנים הקרובות. זו הסיבה שסיכמנו עם שותפינו האמריקאים על הקמת פורום אסטרטגי שיעסוק במטרות המלחמה ובתכנון ארוך טווח, ולא רק בתכנון מבצעי.\n\nכחלק מתפיסה זו, נפעל לחיזוק ושיקום מערכים קריטיים ומרכזיים בשירות המדינה שתפקידם לסייע בניהול המדינה ולשמור על מערכת שלטון בריאה ומתפקדת - כאלו שעוותו והוחלשו במכוון.\n\nכעת, אנו מתחילים את מלאכת התיקון. להחזרת הממלכתיות למרכז הבמה, יש חשיבות גדולה במאמץ זה. לכן, כמו שהיה חשוב לי לעדכן באופן מסודר את הקבינט במצב המדיני-ביטחוני, היה לי חשוב לקיים הבוקר פגישת עדכון עם יו\"ר האופוזיציה. אני מאמין שכך ראוי לעשות במדינה דמוקרטית, בה יש פיקוח אפקטיבי ומערכת איזונים ובלמים.\n\nלכן, בכוונתי להחזיר את נוהג העדכון הקבוע בין ראש הממשלה ליו\"ר האופוזיציה. איני מתכוון להיכנס לפרטי העדכון היום. נכון שתוכן מפגשים מסוג זה יישמר בשש עיניים. לטובת ביטחון מדינת ישראל, מגיעה לאזרחי ישראל מנהיגות הנמנעת מסיכון סודות מדינה, ממניפולציות ומשקרים מסוכנים.\n\nאיננו יכולים לעצור את מי שנחוש לפעול בחוסר אחריות ובאופן לא ראוי, אבל אנחנו יכולים להחליט מצידנו לדבוק בדרך של אמת ואחריות לאומית ואישית. כך עשיתי כל חיי, וכך אני מבקש שנעשה גם לקראת ההפגנות המתוכננות במוצאי שבת.\n\nאני מבקש לפנות לאלו שמתכוונים לצאת מחר ולהפגין – אני רואה חשיבות במימוש זכותכם הדמוקרטית, בביטחון ותוך הקפדה על החוק. זכרו שיש לכולנו אחריות אישית לשמור על שיח ראוי, למנוע הפצת שקרים לא מבוססים ולמנוע הידרדרות ממחאות לגיטימיות, להתפרעויות אלימות וגזעניות. זכרו, שיש ילדים ובני נוער שמסתכלים על כולנו, מתרשמים ומחקים את התנהגותנו. האחריות שלנו היא לתת דוגמה אישית ולשמור על שיח ענייני ובלתי אלים, גם אם קשה ונוקב.\n\nעלינו גם לזכור, מילים ללא גיבוי במעשים הן חסרות משמעות. אין ערך בקריאה ריקה לעצירת האלימות, אם מיד לאחר מכן מפיצים דברי שטנה שקריים ומכוערים, או מגבים פורעים שנוהגים באופן חמור ופסול. אי-אפשר לנסות לכבות שריפה ביד אחת, וביד השנייה להמשיך לתדלק אותה. זה לא הולך יחד.\n\nלכן, לכולנו יש תפקיד בהרגעת הרוחות, בין אם בתוך ביתנו ומול ילדינו, בין אם מול החברים שלנו ובמסגרות החברתיות בהן אנו נמצאים. שבוע שעבר קיבלתי מכתב מיו\"ר מרכז השלטון המקומי, ראש העיר מודיעין חיים ביבס, הכולל את חתימותיהם של עשרות ראשי רשויות מקומיות בישראל, שביקשו להשמיע קול ברור נגד ההסתה והאלימות שמופנות כנגד אזרחי ישראל הערבים. זוהי דוגמה ומופת בעיניי לתפקידה של הנהגה בעת משבר, ואני מזמין עוד אישי ציבור ומנהיגים לקחת חלק במאמץ החשוב הזה. עלינו להשמיע קול ערכי חד וברור, בלתי משתמע לשתי פנים, נגד גזענות ואלימות כלפי כל חלק בחברה הישראלית.",
    "images": [
-    "https://pbs.twimg.com/media/HaY0mESWYAAtqp5.jpg",
-    "https://pbs.twimg.com/media/HaY0mEUWwAAW9p3.jpg",
-    "https://pbs.twimg.com/media/HaY0mESXsAA_c49.jpg",
-    "https://pbs.twimg.com/media/HaY0mEQXwAA-4ED.jpg"
+    "https://pbs.twimg.com/media/HaY0mESWYAAtqp5.jpg?name=orig",
+    "https://pbs.twimg.com/media/HaY0mEUWwAAW9p3.jpg?name=orig",
+    "https://pbs.twimg.com/media/HaY0mESXsAA_c49.jpg?name=orig",
+    "https://pbs.twimg.com/media/HaY0mEQXwAA-4ED.jpg?name=orig"
    ],
    "date": "2026-12-25T13:24:01+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2136452909042737370",
@@ -69,7 +78,7 @@
    "handle": "yairlapid",
    "text": "שבוע שני במשרד החוץ\n\n1. אירחנו בישראל את שרי החוץ של צרפת, קפריסין ונפאל. מסבירים. משכנעים. מתווכחים. בונים אמון.\n\n2. שוחחתי עם שרי החוץ של: קנדה, פינלנד, ליטא, דנמרק, בלגיה, בולגריה, ארגנטינה, אלבניה, אתיופיה, רואנדה ומונטנגרו, וגם עם נשיא סומלילנד.\n\n3. משדרגים את היחסים עם מרוקו. חברי מאיר כהן, יליד מרוקו, מונה לשגריר הראשון של ישראל במרוקו.\n\n4. נפגשתי עם הלוחמים שלנו בכנסת, מירב כהן, ולדימיר בליאק ורם בן ברק.\n\n5. מחברים את ישראל לכלכלת העולם. קיימתי שולחן עגול עם שר הכלכלה והתעשייה, שאול מרידור לקידום יוזמת IMEC, המסדרון הכלכלי שיחבר בין הודו, המזרח התיכון ואירופה, זו הזדמנות כלכלית חשובה למדינת ישראל.\n\n6. הגיע הזמן להחזיר את אירועי הספורט הבינלאומיים לישראל. נפגשתי עם שר התרבות והספורט, גלעד קריב, נעבוד על כך בשיתוף פעולה מלא.\n\n7. נפגשתי עם הנציב העליון של מועצת השלום, ניקולאי מלדנוב, ועם חבר המועצה טוני בלייר. הבהרתי כי כדי להבטיח את יציבות האזור כולו, על ישראל לפעול יחד עם שותפיה לפירוק חמאס מנשקו בהקדם האפשרי.\n\n8. על רקע אירועי האלימות נגד אזרחים ערבים, קיימתי שיחת Zoom עם עובדי משרד החוץ מהחברה הערבית. אמרתי להם: ״אף חברה לא בוחרת אם תהיה בה גזענות. היא רק בוחרת מה לעשות איתה. לפחד ממנה, להעמיד פנים שהיא לא קיימת, להיכנע לה, או לקום נגדה. הדרך שבה אנחנו נתייצב – ביחד, מול הגל העכור והמכוער הזה, היא המבחן שלנו כבני אדם, כהנהגה פוליטית, גם כמשרד החוץ.״\n\n9. אפשר אחרת. האיחוד האירופי הודיע על ביטול סנקציות ועל הזמנת מדינת ישראל לשולחן השרים בבריסל. זו בשורה משמעותית לכלכלה הישראלית.\n\nשיקום יחסי החוץ של מדינת ישראל נמשך.\n\nישראל שאתם אוהבים חזרה 🇮🇱",
    "images": [
-    "https://pbs.twimg.com/media/HaYsfibXsAA9dpd.jpg"
+    "https://pbs.twimg.com/media/HaYsfibXsAA9dpd.jpg?name=orig"
    ],
    "date": "2026-12-25T12:48:37+00:00",
    "url": "https://x.com/yairlapid/status/2136443998055039221",
@@ -107,7 +116,7 @@
    "handle": "yairlapid",
    "text": "Merry Christmas🎄to everyone celebrating in Israel and around the world.",
    "images": [
-    "https://pbs.twimg.com/media/HaT2Ky4WoAAvSjd.jpg"
+    "https://pbs.twimg.com/media/HaT2Ky4WoAAvSjd.jpg?name=orig"
    ],
    "date": "2026-12-24T14:12:47+00:00",
    "url": "https://x.com/yairlapid/status/2136102795195699585",
@@ -120,6 +129,42 @@
    "images": [],
    "date": "2026-12-24T13:53:29+00:00",
    "url": "https://x.com/YairGolan1/status/2136097938149412969",
+   "retweet": false
+  },
+  {
+   "id": "2136089916434006249",
+   "handle": "yairlapid",
+   "text": "I just spoke with the Minister of Foreign Affairs of Rwanda, @ONduhungirehe. He conveyed his congratulations on the formation of Israel’s new government. I told him that new government will work to continue the existing friendship and cooperation between our countries. We also agreed to work on coordinating a meeting between us. 🇮🇱🇷🇼",
+   "images": [],
+   "date": "2026-12-24T13:21:37+00:00",
+   "url": "https://x.com/yairlapid/status/2136089916434006249",
+   "retweet": false
+  },
+  {
+   "id": "2136089828751991233",
+   "handle": "yairlapid",
+   "text": "I just spoke with Montenegro’s Deputy Prime Minister for Foreign and European Affairs, @FIvanovicpg. He conveyed his congratulations on the formation of our new government in Israel. Our conversation focused on the warm relationship between our countries and ways of strengthening it even further. We agreed to meet soon in Jerusalem. 🇮🇱🇲🇪",
+   "images": [],
+   "date": "2026-12-24T13:21:16+00:00",
+   "url": "https://x.com/yairlapid/status/2136089828751991233",
+   "retweet": false
+  },
+  {
+   "id": "2136089770438668301",
+   "handle": "yairlapid",
+   "text": "I spoke today with the Minister of Foreign Affairs of Ethiopia, @GHessebon. He shared his congratulations on the establishment of our new government in Israel. Ethiopia is an important partner of Israel in Africa and we’ll work to further strengthen ties between our countries. 🇮🇱🇪🇹",
+   "images": [],
+   "date": "2026-12-24T13:21:02+00:00",
+   "url": "https://x.com/yairlapid/status/2136089770438668301",
+   "retweet": false
+  },
+  {
+   "id": "2136084328933183835",
+   "handle": "yairlapid",
+   "text": "I spoke a short while ago with my Albanian counterpart, @HoxhaFer. He conveyed his congratulations on the formation of the new government in Israel. Our countries’ friendship is strong and we discussed how to strengthen it even further. We agreed to meet soon. 🇮🇱🇦🇱",
+   "images": [],
+   "date": "2026-12-24T12:59:25+00:00",
+   "url": "https://x.com/yairlapid/status/2136084328933183835",
    "retweet": false
   },
   {
@@ -163,7 +208,7 @@
    "handle": "yairlapid",
    "text": "חברתי היקרה, קארין אלהרר, קיבלה אות הוקרה של עמותת נגישות ישראל, על פעילותה רבת השנים לקידום הנגישות, השוויון וזכויותיהם של אנשים עם מוגבלויות.\n\nבמשך שנים זכיתי לראות מקרוב את הנחישות שבה קארין נלחמת על זכותו של כל אדם בישראל לחיות בעצמאות ולהגשים חלומות. אין ראויה ממנה.",
    "images": [
-    "https://pbs.twimg.com/media/HaP2jqlXYAAYV7L.jpg"
+    "https://pbs.twimg.com/media/HaP2jqlXYAAYV7L.jpg?name=orig"
    ],
    "date": "2026-12-23T19:36:00+00:00",
    "url": "https://x.com/yairlapid/status/2135821746733219998",
@@ -172,10 +217,8 @@
   {
    "id": "2135805873394237767",
    "handle": "gadi_eisenkot",
-   "text": "תודה לכל העוסקים במלאכה, שותפיי לנסיעה קצרה, חשובה ואיכותית. חוזרים הביתה לעבודה הרבה שלפנינו🇮🇱\n\nVideo",
-   "images": [
-    "https://pbs.twimg.com/amplify_video_thumb/2135805659648036864/img/mBbhlN3vLORIHBWS.jpg"
-   ],
+   "text": "תודה לכל העוסקים במלאכה, שותפיי לנסיעה קצרה, חשובה ואיכותית. חוזרים הביתה לעבודה הרבה שלפנינו🇮🇱\n\nMedia",
+   "images": [],
    "date": "2026-12-23T18:32:56+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2135805873394237767",
    "retweet": false
@@ -185,7 +228,7 @@
    "handle": "yairlapid",
    "text": "מברך את חברי, ח״כ רם בן ברק שמונה ליו״ר ועדת חוץ וביטחון. אין לי ספק שתביא את הניסיון והנחישות שלך למען ביטחונם של אזרחי ישראל. @Ram_Ben_Barak",
    "images": [
-    "https://pbs.twimg.com/media/HaPhtzQXMAAn14O.jpg"
+    "https://pbs.twimg.com/media/HaPhtzQXMAAn14O.jpg?name=orig"
    ],
    "date": "2026-12-23T18:04:57+00:00",
    "url": "https://x.com/yairlapid/status/2135798831656911276",
@@ -196,7 +239,7 @@
    "handle": "yairlapid",
    "text": "מברך את חברתי, ח״כ מירב כהן שמונתה ליו״ר הוועדה לביטחון לאומי. הביטחון האישי של כולנו נמצא בידיים טובות יותר עכשיו. @cohen_meirav",
    "images": [
-    "https://pbs.twimg.com/media/HaPhSjtWUAAL3j0.jpg"
+    "https://pbs.twimg.com/media/HaPhSjtWUAAL3j0.jpg?name=orig"
    ],
    "date": "2026-12-23T18:03:05+00:00",
    "url": "https://x.com/yairlapid/status/2135798362150404368",
@@ -248,10 +291,10 @@
    "handle": "gadi_eisenkot",
    "text": "Thank you, Mr. President, for your unwavering support for the strategic alliance and partnership between the State of Israel and the United States.\n\nTogether, we will work to build a better future for both our nations, our people, our children, and grandchildren.\n\nPhotos: Avi Ohayon / GPO",
    "images": [
-    "https://pbs.twimg.com/media/HaPAyGZWsAA1Ic0.jpg",
-    "https://pbs.twimg.com/media/HaPAyGcX0AAXUxB.jpg",
-    "https://pbs.twimg.com/media/HaPAyGkXYAExlBW.jpg",
-    "https://pbs.twimg.com/media/HaPAyGnWkAAqLDC.jpg"
+    "https://pbs.twimg.com/media/HaPAyGZWsAA1Ic0.jpg?name=orig",
+    "https://pbs.twimg.com/media/HaPAyGcX0AAXUxB.jpg?name=orig",
+    "https://pbs.twimg.com/media/HaPAyGkXYAExlBW.jpg?name=orig",
+    "https://pbs.twimg.com/media/HaPAyGnWkAAqLDC.jpg?name=orig"
    ],
    "date": "2026-12-23T15:57:13+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2135766688117227936",
@@ -280,7 +323,7 @@
    "handle": "yairlapid",
    "text": "נפגשתי לפני זמן קצר עם שר התרבות והספורט גלעד קריב לדיון בנושא החזרת אירועי הספורט הבינלאומיים לישראל.\n\nשוחחנו על האתגרים והיעדים העומדים בפני צוותי המשרדים, והתחייבנו לפעול למען השבתם הקרבה של המפעלים ואירועי הספורט לישראל.\n\nסוכם כי התהליך יעשה בתיאום עם גורמי המקצוע בעולם הספורט. באירוע שולחן עגול שנערך במשרד החוץ, התכנסו כלל הגורמים המתכללים את המאמצים להשבתם של אירועי הספורט ארצה.",
    "images": [
-    "https://pbs.twimg.com/media/HaOy4dRXsAA1X6b.jpg"
+    "https://pbs.twimg.com/media/HaOy4dRXsAA1X6b.jpg?name=orig"
    ],
    "date": "2026-12-23T14:40:20+00:00",
    "url": "https://x.com/yairlapid/status/2135747340866654376",
@@ -312,7 +355,7 @@
    "handle": "yairlapid",
    "text": "נפגשתי לפני זמן קצר עם שר הכלכלה, שאול מרידור, עסקנו בקידום יוזמת IMEC - המסדרון הכלכלי שיחבר בין הודו, המזרח התיכון ואירופה.\n\nבמהלך הפגישה דנו בהזדמנויות האסטרטגיות והכלכליות הטמונות ביוזמה עבור ישראל, בחיזוק מעמדה כצומת מרכזי בנתיבי הסחר הבינלאומיים ובהעמקת שיתופי הפעולה עם מדינות האזור, הודו ואירופה.\n\nסיכמנו על המשך עבודה משותפת לקידום היוזמה ולמיצוי הפוטנציאל הכלכלי והמדיני הגלום בה.",
    "images": [
-    "https://pbs.twimg.com/media/HaOL8Q7WEAAIAPJ.jpg"
+    "https://pbs.twimg.com/media/HaOL8Q7WEAAIAPJ.jpg?name=orig"
    ],
    "date": "2026-12-23T11:50:12+00:00",
    "url": "https://x.com/yairlapid/status/2135704522634809760",
@@ -330,7 +373,7 @@
   {
    "id": "2135635974738559419",
    "handle": "yairlapid",
-   "text": "אפשר אחרת\n\nhttps://nitter.gq/t.co/YzAE1vzkDT",
+   "text": "אפשר אחרת\n\nhttps://www.ynet.co.il/news/article/r11ejjtbqx?utm_source=ynet.app.ios&utm_term=r11ejjtbqx&utm_campaign=general_share&utm_medium=social&utm_content=Header",
    "images": [
     "https://pbs.twimg.com/card_img/2135635888579268608/xA8AC6RW?format=jpg&name=800x419"
    ],
@@ -352,7 +395,7 @@
    "handle": "gadi_eisenkot",
    "text": "🇮🇱🇺🇸",
    "images": [
-    "https://pbs.twimg.com/media/HaLSNsdX0AABaW6.jpg"
+    "https://pbs.twimg.com/media/HaLSNsdX0AABaW6.jpg?name=orig"
    ],
    "date": "2026-12-22T22:18:47+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2135500325427769453",
@@ -381,9 +424,9 @@
    "handle": "gadi_eisenkot",
    "text": "אבן מג׳אבליה, מקום נפילתו של בני, גל, ועל גביו עץ זית אשר עשוי מחלקי רקטות שנורו על ידי חמאס לשטח הארץ.\n\nסמל לצמיחה מתוך השבר והמלחמה,\n\nסמל לחוסנם של אזרחי ישראל,\n\nסמל לשותפות העמוקה בין ישראל לארצות הברית,\n\nסמל למשימת השבת החטופים - המחויבות הישראלית העמוקה, שלא להשאיר אף אחד מאחור. בני גל נפל במשימה לחילוץ חטופים חללים, והנשיא טראמפ לקח חלק משמעותי בהשלמתה.\n\nלצד הפסל, בקבוק שמן זית פרי ידיו של חברי, אלוף (במיל׳) מוטי אלמוז, המיוצר במושבה מגדל שלחוף הכנרת, היא מגדלא - הכפר מימי בית שני, מושבה של מרים המגדלית.\n\nסמל לקשר ולשותפות בין העמים ובין הדתות, על אדמת ארץ ישראל.\n\nאלו המתנות האישיות שבחרתי להעניק לנשיא ארצות הברית, בשמי ובשם אזרחי ישראל 🇮🇱🇺🇸",
    "images": [
-    "https://pbs.twimg.com/media/HaKVReeWIAAcsGW.jpg",
-    "https://pbs.twimg.com/media/HaKVRekXQAA6jxq.jpg",
-    "https://pbs.twimg.com/media/HaKVRebW8AAjE7H.jpg"
+    "https://pbs.twimg.com/media/HaKVReeWIAAcsGW.jpg?name=orig",
+    "https://pbs.twimg.com/media/HaKVRekXQAA6jxq.jpg?name=orig",
+    "https://pbs.twimg.com/media/HaKVRebW8AAjE7H.jpg?name=orig"
    ],
    "date": "2026-12-22T17:54:20+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2135433771931574604",
@@ -412,9 +455,9 @@
    "handle": "gadi_eisenkot",
    "text": "נעשה ונצליח🇮🇱",
    "images": [
-    "https://pbs.twimg.com/media/HaJjTPGWIAIaaDx.jpg",
-    "https://pbs.twimg.com/media/HaJjTPKXAAAZgjV.jpg",
-    "https://pbs.twimg.com/media/HaJjTPHWwAA0_oj.jpg"
+    "https://pbs.twimg.com/media/HaJjTPGWIAIaaDx.jpg?name=orig",
+    "https://pbs.twimg.com/media/HaJjTPKXAAAZgjV.jpg?name=orig",
+    "https://pbs.twimg.com/media/HaJjTPHWwAA0_oj.jpg?name=orig"
    ],
    "date": "2026-12-22T14:14:12+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2135378373283098823",
@@ -454,8 +497,8 @@
    "handle": "gadi_eisenkot",
    "text": "עונה לשאלות עיתונאים בדרכי לפגישה עם נשיא ארצות הברית, דונלד טראמפ, על מטוס כנף ציון 🇮🇱\n\nאני מתחייב לפעול כדי לשקם את אמון הציבור, להתנהל בשקיפות ולהתייצב כדי לענות תשובות אמת.\n\nזה חלק מתפקיד ההנהגה.\n\nרק כך נבנה מחדש שיח ענייני וראוי.",
    "images": [
-    "https://pbs.twimg.com/media/HaIgk7mXQAAuf-z.jpg",
-    "https://pbs.twimg.com/media/HaIgk7rWIAAq1XE.jpg"
+    "https://pbs.twimg.com/media/HaIgk7mXQAAuf-z.jpg?name=orig",
+    "https://pbs.twimg.com/media/HaIgk7rWIAAq1XE.jpg?name=orig"
    ],
    "date": "2026-12-22T09:23:11+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2135305136108929360",
@@ -466,7 +509,7 @@
    "handle": "yairlapid",
    "text": "נפגשתי לפני זמן קצר עם שר החוץ של נפאל, שישיר חאנאל.\n\nהבעתי בשם מדינת ישראל צער עמוק ותנחומים על מותם של ארבעת החיילים הנפאלים שנהרגו במוצב האו״ם בסוריה.\n\nעדכנתי את עמיתי כי מדינת ישראל עורכת בימים אלה תחקיר לבירור נסיבות האירוע המצער. והודעתי לו כי עם השלמת התחקיר, תגיע סגנית שר החוץ, דבורה שריפיאן בכר, לנפאל כדי להציג את ממצאיו.\n\nדנו גם בחשיבות היחסים בין המדינות ובדרכים להעמקת שיתוף הפעולה בנינו. שר החוץ חאנאל הודה לי על הטיפול הרפואי המקצועי שהעניקה מערכת הבריאות הישראלית לחיילים הנפאלים שנפצעו באירוע.\n\n🇮🇱🇳🇵",
    "images": [
-    "https://pbs.twimg.com/media/HaIgES8W8AEw1XA.jpg"
+    "https://pbs.twimg.com/media/HaIgES8W8AEw1XA.jpg?name=orig"
    ],
    "date": "2026-12-22T09:20:24+00:00",
    "url": "https://x.com/yairlapid/status/2135304438793245040",
@@ -477,7 +520,7 @@
    "handle": "yairlapid",
    "text": "מאחל הצלחה גדולה לחברי, ראש ממשלת ישראל, גדי איזנקוט, בנסיעתו המדינית לארה״ב.\n\nפגישתו עם נשיא ארה״ב דונלד טראמפ חשובה לביטחון מדינת ישראל וליציבות האזור כולו.\n\nיחסי ארה״ב וישראל תמיד היו יחסים מיוחדים וכך יהיה ביתר שאת בתקופת הממשלה שלנו 🇮🇱🇺🇸",
    "images": [
-    "https://pbs.twimg.com/media/HaIIJ1zXwAApa7a.jpg"
+    "https://pbs.twimg.com/media/HaIIJ1zXwAApa7a.jpg?name=orig"
    ],
    "date": "2026-12-22T07:35:55+00:00",
    "url": "https://x.com/yairlapid/status/2135278144701489504",
@@ -486,11 +529,10 @@
   {
    "id": "2135152463346815160",
    "handle": "gadi_eisenkot",
-   "text": "בתחושת אחריות גדולה יוצא לפגישה עם הנשיא טראמפ, גדול ידידיה של מדינת ישראל!\n\nאמשיך לפעול לחיזוק הביטחון הלאומי של ישראל והיחסים המיוחדים עם ארה״ב\n\n🇺🇸🇮🇱\n\nVideo",
+   "text": "בתחושת אחריות גדולה יוצא לפגישה עם הנשיא טראמפ, גדול ידידיה של מדינת ישראל!\n\nאמשיך לפעול לחיזוק הביטחון הלאומי של ישראל והיחסים המיוחדים עם ארה״ב\n\n🇺🇸🇮🇱\n\nMedia",
    "images": [
-    "https://pbs.twimg.com/media/HaGV1W4WMAAgjaq.jpg",
-    "https://pbs.twimg.com/media/HaGV1W4X0AADDzq.jpg",
-    "https://pbs.twimg.com/amplify_video_thumb/2135152442316664833/img/MFbnbklMgf1hTkv5.jpg"
+    "https://pbs.twimg.com/media/HaGV1W4WMAAgjaq.jpg?name=orig",
+    "https://pbs.twimg.com/media/HaGV1W4X0AADDzq.jpg?name=orig"
    ],
    "date": "2026-12-21T23:16:31+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2135152463346815160",
@@ -528,7 +570,7 @@
    "handle": "yairlapid",
    "text": "יש אנשים שאחרי כל שיחה איתם יוצאים עם יותר כוח. מירב היא כזאת. @cohen_meirav",
    "images": [
-    "https://pbs.twimg.com/media/HaE9s1pXoAAFQQn.jpg"
+    "https://pbs.twimg.com/media/HaE9s1pXoAAFQQn.jpg?name=orig"
    ],
    "date": "2026-12-21T16:51:24+00:00",
    "url": "https://x.com/yairlapid/status/2135055545568723283",
@@ -763,9 +805,9 @@
    "handle": "gadi_eisenkot",
    "text": "אזרחי ישראל,\n\nמספר דברים ועדכונים ממני אליכם לקראת שבת:\n\nמוקדם יותר היום, קיימתי הערכת מצב באוגדת עזה ומפגש עם ראשי רשויות במועצה איזורית שער הנגב. התעדכנתי בהתקדמות המאמצים לשיקום יישובי הדרום, כמו גם בפערים שעודם קיימים וטרם קיבלו מענה מספק. בדיוק עבור כך קיבלנו החלטה השבוע, בהובלת שרת האוצר ושרת ההתיישבות, לבטל קיצוץ מתוכנן של כ-300 מיליון ש\"ח מתקציבי השיקום לדרום ולצפון. במהלך הביקור, שמעתי גם מההנהגה המקומית, וגם מהתושבים, על אהבתם הגדולה לדרום, אך גם על חששם מכך שחמאס ממשיך להתעצם ולשלוט מעבר לגבול.\n\nבעוד הממשלה מחויבת להסכמים ולסיכומים, בכתב ובעל פה, שביצעה הממשלה הקודמת, אני נחוש: חמאס לא יכול להמשיך להיות הריבון ברצועת עזה. המשך שליטתו בעזה, יותר משלוש שנים לאחר טבח השבעה באוקטובר, היא דבר שחובה לתקנו. יחד עם שר הביטחון והמועצה לביטחון לאומי, ובהובלת הקבינט המדיני-ביטחוני המצומצם שכונס השבוע לראשונה, נייצר תכנית ואסטרטגיה ארוכת טווח, שתתקן את המצב ותשלים את משימת פירוק חמאס והשמדת יכולותיו הצבאיות והשלטוניות. זהו צעד קריטי ביכולתנו להבטיח ביטחון לתושבי הדרום, זו חובתנו. צעד קריטי והכרחי נוסף לשמירה על ביטחון הדרום, ומדינת ישראל בכלל, הוא בדיקת הכשלים והמחדל, ותיקונם תוך זמן קצר, למען דורות העתיד.\n\nבדיוק לשם כך, הממשלה אישרה השבוע את הקמתה של ועדת חקירה ממלכתית לטבח השבעה באוקטובר וניהול המלחמה. לאחר שהממשלה אישרה את ההחלטה, הזמנתי למשרדי בני ובנות משפחות נפגעי הטבח והמלחמה - מנהיגים ומנהיגות שבמשך יותר משלוש שנים נלחמו כדי שהציבור הישראלי כולו יקבל תשובות. כדי שנוכל ללמוד, לתקן ולמנוע אסון נוסף.\n\nאני מבקש להתחייב שדלת משרד ראש הממשלה תישאר פתוחה עבור כל האזרחים, אלו שתומכים בממשלה הזו, ואלו שמתנגדים לה נחרצות. אני עומד על התחייבות זו גם בלהט הרוחות הנוכחי. כי גודל השעה מחייב, והוא גדול מכל אחד מאיתנו.\n\nמראות השבוע החולף, מזכירות את גודל המלאכה שבפנינו. החברה הישראלית קרועה וכואבת, סוחבת פצע שגדל והתרחב.\n\nלשרי הממשלה אמרתי השבוע: ביד אחת, עלינו לפעול ברגישות, באיפוק ומתוך קור רוח. אל לנו להתעלם מאלו שחושדים במניעינו, ואל לנו לזלזל בפחדים שלהם. נפעל לילות כימים, מתוך מחויבות עמוקה, על מנת לזכות באמונם של כלל האזרחים. עלינו לשמור מכל משמר על זכות ההפגנה והמחאה, לברך על מימושה, ולא לקבל אירועים חריגים, דוגמת הדיפתה של חברת כנסת.\n\nבה בעת, ביד השנייה, נדרשים מאיתנו נחישות, אומץ לב, ופעולה בלתי מתפשרת נגד מעשי אלימות וקריאות הסתה החורגות מהשיח הדמוקרטי הלגיטימי, שמטרתם הפחדה, פגיעה באזרחים ישראלים מן השורה, אנשי תקשורת או שוטרים.\n\nממשלת ישראל לא תעמוד חסרת מעשה לנוכח מסע ציד אלים נגד אזרחי ישראל הערבים. זכות המחאה אינה מקנה את הזכות לתקוף ולהטיל אימה על אזרחים.\n\nולכל אלו שמכשירים את האלימות תחת קריאות ופירוש שגוי של המושג \"מדינה יהודית\", אני מבקש להזכיר: כן, מדינת ישראל היא ללא ספק מדינה יהודית, כפי שכתוב במגילת העצמאות. באותה המגילה ממש, המסמך המכונן של המדינה שלנו כתוב בבירור: \"מדינת ישראל תשקוד על פיתוח הארץ לטובת כל תושביה; תהא מושתתה על יסודות החירות, הצדק והשלום לאור חזונם של נביאי ישראל; תקיים שוויון זכויות חברתי ומדיני גמור לכל אזרחיה בלי הבדל דת, גזע ומין; תבטיח חופש דת, מצפון, לשון, חינוך ותרבות\".\n\nזו מגילת העצמאות שלנו, אלו ערכי היסוד שלנו, זהו המצפן שלנו - אני לא מתכוון שנסטה ממנו.\n\nהניסיונות להבעיר את רחובות ישראל מסוכנים, ועלולים לגבות מחיר דמים. ממשלת ישראל נחושה במשימתה לבלום את התופעות המסוכנות הללו, שמתודלקות - ברמיזה או במפורש.\n\nשוחחתי השבוע מספר פעמים עם השר לביטחון פנים, נפגשתי עם ראש השב\"כ וקיימתי הערכות מצב שוטפות. אנו פועלים, ונמשיך לפעול, במספר צירים ומאמצים כדי למגר את האלימות.",
    "images": [
-    "https://pbs.twimg.com/media/HZ0yvA3XIAAzbGj.jpg",
-    "https://pbs.twimg.com/media/HZ0yvA2XMAABrAI.jpg",
-    "https://pbs.twimg.com/media/HZ0yvA8WkAA1Vj9.jpg"
+    "https://pbs.twimg.com/media/HZ0yvA3XIAAzbGj.jpg?name=orig",
+    "https://pbs.twimg.com/media/HZ0yvA2XMAABrAI.jpg?name=orig",
+    "https://pbs.twimg.com/media/HZ0yvA8WkAA1Vj9.jpg?name=orig"
    ],
    "date": "2026-12-18T13:29:34+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2133917590024036711",
@@ -867,7 +909,7 @@
    "handle": "gadi_eisenkot",
    "text": "🇮🇱",
    "images": [
-    "https://pbs.twimg.com/media/HZveQ-VWoAAmrzC.jpg"
+    "https://pbs.twimg.com/media/HZveQ-VWoAAmrzC.jpg?name=orig"
    ],
    "date": "2026-12-17T12:42:02+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2133543240532107767",
@@ -932,8 +974,8 @@
    "handle": "YairGolan1",
    "text": "קיימתי היום סיור בשירות בתי הסוהר ונפגשתי עם הפיקוד הבכיר כדי לעמוד על האתגרים המבצעיים, הצרכים והיכולות הנדרשות להתמודדות עמם.\n\nללוחמי הכליאה חלק חשוב במערך הביטחון של מדינת ישראל. האחריות שלי היא להעניק להם את מלוא הגיבוי והכלים המבצעיים הדרושים למילוי משימתם.\n\nהמדיניות שלי ברורה: בטרור נילחם ביד ברזל, בלי היסוס ובלי פשרות. לא נאפשר למחבלים לנהל טרור מתוך הכלא. נקפיד על משטר כליאה ביטחוני מחמיר, נילחם באויבינו בכל הכוח, תוך שמירה על החוק הישראלי והבינלאומי.\n\nישראל היא מדינה חזקה, דמוקרטית ושומרת חוק. כך היא תישאר.\n\nקרדיט: דוברות שירות בתי הסוהר",
    "images": [
-    "https://pbs.twimg.com/media/HZqaB-xXwAA0gpb.jpg",
-    "https://pbs.twimg.com/media/HZqaB-zXkAAmBge.jpg"
+    "https://pbs.twimg.com/media/HZqaB-xXwAA0gpb.jpg?name=orig",
+    "https://pbs.twimg.com/media/HZqaB-zXkAAmBge.jpg?name=orig"
    ],
    "date": "2026-12-16T13:05:25+00:00",
    "url": "https://x.com/YairGolan1/status/2133186738377879946",
@@ -1169,7 +1211,7 @@
    "handle": "gadi_eisenkot",
    "text": "החלטת הממשלה הראשונה של ממשלת ישראל ה-38.\n\nנהיה ראויים.",
    "images": [
-    "https://pbs.twimg.com/media/HZffd4EXEAAGM0l.jpg"
+    "https://pbs.twimg.com/media/HZffd4EXEAAGM0l.jpg?name=orig"
    ],
    "date": "2026-12-14T10:13:21+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2132418661038391634",
@@ -1508,49 +1550,13 @@
    "retweet": false
   },
   {
-   "id": "2131769799747490064",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם שרת החוץ האוסטרית ביאטה מיינל־רייזינגר. היא בירכה אותי על החלפת השלטון בישראל.  אוסטריה היא ידידה קרובה של ישראל ובכוונתנו לפעול יחד למען האינטרסים המשותפים. סיכמנו שניפגש בקרוב. 🇮🇱🇦🇹\n\n@BMeinl",
-   "images": [],
-   "date": "2026-12-12T15:15:01+00:00",
-   "url": "https://x.com/yairlapid/status/2131769799747490064",
-   "retweet": false
-  },
-  {
-   "id": "2131719894052077899",
-   "handle": "yairlapid",
-   "text": "Thank you @TKajzer!\n\nSlovenia and Israel are strong friends and partners. Working together, we will make that relationship even stronger. 🇮🇱 🇸🇮\nCongratulations to the 🇮🇱 Prime Minister @gadi_eisenkot on the formation of Israel's new government, and sincere best wishes to @yairlapid on assuming office as Foreign Minister. 🇸🇮🇮🇱 Thanks also to the former FM @gidonsaar for the great contribution to 🇸🇮 🇮🇱 friendshi…",
-   "images": [],
-   "date": "2026-12-12T11:56:42+00:00",
-   "url": "https://x.com/yairlapid/status/2131719894052077899",
-   "retweet": false
-  },
-  {
-   "id": "2131717341092491660",
-   "handle": "yairlapid",
-   "text": "Thank you so much @AussenMinDE.\n\nIt was great speaking with you today. The relationship between Israel and Germany is an important and special one for both our countries, and I’m looking forward to working together to strengthen those ties in the years to come. 🇮🇱🇩🇪\nDear @yairlapid, congratulations on taking office as Foreign Minister @IsraelMFA. We very much look forward to working closely & energetically together for our friendship, the security of #Israel and peace & stability in the Middle East. Let's shape our future together 🇩🇪🤝…",
-   "images": [],
-   "date": "2026-12-12T11:46:34+00:00",
-   "url": "https://x.com/yairlapid/status/2131717341092491660",
-   "retweet": false
-  },
-  {
-   "id": "2131711831060398522",
-   "handle": "yairlapid",
-   "text": "Thank you @KarlNehammer. Our visit to Mauthausen was one of the most moving moments of my life. I thank you for your friendship and your commitment– on my behalf, on behalf of my grandfather and on behalf of the State of Israel.\nIsrael’s new Foreign Minister is again @yairlapid. We first met 2022, when we gathered together in Mauthausen to commemorate his grandfather, Bela Lampel, who was murdered at the Ebensee camp. It was a very emotional moment back then, one that forged a strong bond between us. I …",
-   "images": [],
-   "date": "2026-12-12T11:24:40+00:00",
-   "url": "https://x.com/yairlapid/status/2131711831060398522",
-   "retweet": false
-  },
-  {
    "id": "2131385104006074784",
    "handle": "gadi_eisenkot",
    "text": "אזרחי ישראל,\n\nמספר דברים קצרים ממני אליכם לקראת שבת:\n\nתמה תקופת המילים, הגיעה עת המעשים.\n\nכבר הבוקר, החלו שרי הממשלה בפגישות עבודה וחפיפה ממושכות עם גורמי המקצוע.\n\nבימים הקרובים תמנה הממשלה שורת בעלי תפקידים ואנשים מקצוע מצוינים וכשירים, במטרה לייצב ולהתחיל לשקם את מוסדות המדינה, משרדי הממשלה ואמון הציבור.\n\nכפי שאמרתי: המבחן היחיד שיעמוד בפני כל משרת ציבור, הוא נאמנותו לממלכה ולאינטרס הלאומי.\n\nלא יהיו פשרות במבחן הממלכתיות והמקצועיות.\n\nאמש, שוחחתי עם נשיא ארצות הברית, דונלד טראמפ. דיברנו על ההזדמנויות האזוריות שעל הפרק, והן רבות, וקבענו להיפגש בהקדם. אני בטוח שנביא להישגים גדולים יחד. בימים הקרובים, יחד עם שר החוץ לפיד, בכוונתי להשלים שורת שיחות עם בעלות בריתה הותיקות של ישראל.\n\nמיד לאחר השיחה עם הנשיא טראמפ, קיימנו את ישיבת הממשלה הראשונה של הממשלה ה-38, בה אישרנו את הרכבו של הקבינט המדיני-ביטחוני.\n\nלאורך הצהריים, קיימתי פגישות ושיחות ביטחוניות ומדיניות, בהן בין היתר פגישת חפיפה עם ראש הממשלה לשעבר, חבר הכנסת בנימין נתניהו.\n\nאויבי ישראל וחורשי רעתנו צריכים לדעת: אין ואקום שלטוני בישראל, ושלא יחשבו שיהיה חסד של תקופת חילופי שלטון. נעמוד על האינטרסים הלאומיים ונשמור עליהם מכל משמר.\n\nמדינת ישראל נמצאת בידיים בטוחות.\n\nאני סומך על שרי הממשלה ויודע שהם האנשים המתאימים לממש את השינוי הנחוץ לו חיכינו.\n\nיש לנו תכניות רציניות ומקיפות לשיפור החיים במדינת ישראל ותיקון הפערים והשברים שהועמקו בשנים האחרונות. אמרתי לשרים הלילה כי בעוד שהעבודה רבה ועלינו לפעול במהירות ובנחישות, עלינו לגלות רגישות ואיפוק. אל לנו לזלזל בפחדים של אלו שלא בחרו בנו, ואל לנו להתעלם מחששותיהם.\n\nמוטלת עלינו החובה לגבש אסטרטגיה לאומית ארוכת טווח, לסמן יעדים ובבוא העת להתייצב בפני הציבור, להסביר את עשייתנו ולענות על שאלות.\n\nכך צריכה לנהוג הנהגה ממלכתית ודמוקרטית. כך בכוונתי שננהג.\n\nאחיי ואחיותיי הישראלים, שבועות וחודשים משמעותיים בפנינו. עכשיו זמן התיקון. עכשיו הזמן לדומם את מנועי הקמפיין ולהתמקד בעשייה למען מדינת ישראל ואזרחיה כולם.\n\nאני מבקש מכולם, מבעד להמולת הכותרות ורעשי הרקע שילוו אותנו בזמן הקרוב, לבחון את המעשים שלנו באופן ענייני.\n\n____\n\nהבוקר קיימנו, משפחתי ואני, את האזכרה של בני האהוב, גל, שנפל השבוע, לפני שלוש שנים.\n\nיצאתי מהאזכרה מחוזק בתחושת החובה העמוקה להיות ראוי - למחיר ולאובדן, ולכם, אזרחי ישראל כולם, אלו שבחרו בי, ואלו שלא.\n\nאני מרגיש את כובד האחריות על כתפיי, ואני מבטיח שאעשה כל שבכוחי כדי להצדיק את האמון שניתן בי.\n\nכפי שאמרתי אתמול: כאב המלחמה לעולם לא יימחק ואי-אפשר לשנות את העבר. אך ניתן לצמוח מתוך הדבר, ניתן לבנות ולהיבנות מחדש.\n\nיש לנו ההזדמנות לכתוב פרק חדש לישראל.\n\nפרק טוב בהרבה.\n\nבואו ניקח את ההזדמנות הזו שניתנה לנו בשתי הידיים.\n\nאני מתחייב שכך אעשה.\n\nשבת שלום🇮🇱",
    "images": [
-    "https://pbs.twimg.com/media/HZQzc0OW4AEbum3.jpg",
-    "https://pbs.twimg.com/media/HZQzc0UW8AA6JV-.jpg",
-    "https://pbs.twimg.com/media/HZQzc0TXgAATszr.jpg"
+    "https://pbs.twimg.com/media/HZQzc0OW4AEbum3.jpg?name=orig",
+    "https://pbs.twimg.com/media/HZQzc0UW8AA6JV-.jpg?name=orig",
+    "https://pbs.twimg.com/media/HZQzc0TXgAATszr.jpg?name=orig"
    ],
    "date": "2026-12-11T13:46:22+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2131385104006074784",
@@ -1590,7 +1596,7 @@
    "handle": "gadi_eisenkot",
    "text": "🇮🇱",
    "images": [
-    "https://pbs.twimg.com/media/HZNJJSwXYAAOFCN.jpg"
+    "https://pbs.twimg.com/media/HZNJJSwXYAAOFCN.jpg?name=orig"
    ],
    "date": "2026-12-10T20:42:40+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2131127481503740365",
@@ -1608,10 +1614,8 @@
   {
    "id": "2131103822399275330",
    "handle": "gadi_eisenkot",
-   "text": "״הולך תמים, פועל צדק ודובר אמת בלבבו״ הוא מצפן להנהגה ולחברה כולה. כי זהו תפקיד ההנהגה: לומר אמת.להתוות דרך. לתת תקווה.\n\nבעזרת השם, נעשה ונצליח!\n\nצפו בדברים המלאים שאמרתי במעמד כינון הממשלה ה-38 🇮🇱\n\nVideo",
-   "images": [
-    "https://pbs.twimg.com/amplify_video_thumb/2131103722465845248/img/C87_IO7z7UOxJtRh.jpg"
-   ],
+   "text": "״הולך תמים, פועל צדק ודובר אמת בלבבו״ הוא מצפן להנהגה ולחברה כולה. כי זהו תפקיד ההנהגה: לומר אמת.להתוות דרך. לתת תקווה.\n\nבעזרת השם, נעשה ונצליח!\n\nצפו בדברים המלאים שאמרתי במעמד כינון הממשלה ה-38 🇮🇱\n\nMedia",
+   "images": [],
    "date": "2026-12-10T19:08:39+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2131103822399275330",
    "retweet": false
@@ -1630,7 +1634,7 @@
    "handle": "gadi_eisenkot",
    "text": "איננו יכולים לשנות את העבר,\n\nואיננו יכולים למחוק את כאב המלחמה.\n\nאך אנחנו יכולים לכתוב את העתיד.\n\nאנחנו יכולים לפתוח יחד פרק חדש,\n\nולנווט לעבר עתיד משותף טוב יותר למדינת ישראל.\n\nבעזרת השם,\n\nנעשה ונצליח!🇮🇱",
    "images": [
-    "https://pbs.twimg.com/media/HZMoXO7WgAExUwU.jpg"
+    "https://pbs.twimg.com/media/HZMoXO7WgAExUwU.jpg?name=orig"
    ],
    "date": "2026-12-10T18:19:26+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2131091436552540475",
@@ -1683,7 +1687,7 @@
    "handle": "gadi_eisenkot",
    "text": "לפני זמן קצר הונחו על שולחן הכנסת ההסכמים הקואליציוניים של ממשלת ישראל ה-38.\n\nלמען השינוי,\n\nלמען אוהבי הארץ ומגניה,\n\nלמען הישראלים כולם, מכל רחבי המדינה,\n\nלמען הציווי העליון - ״להיות ראויים״,\n\nבעד הסיפור הישראלי המשותף של כולנו,\n\nזה שהיה ומחבר בינינו, זה שאנו חיים היום ולקראת הסיפור שנבנה ממחר.\n\nנעשה ונצליח,\n\nאני ואנחנו מתחייבים",
    "images": [
-    "https://pbs.twimg.com/media/HZGuaeeXwAAMrOL.jpg"
+    "https://pbs.twimg.com/media/HZGuaeeXwAAMrOL.jpg?name=orig"
    ],
    "date": "2026-12-09T14:48:10+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2130675878493348161",
@@ -2996,26 +3000,6 @@
    "images": [],
    "date": "2026-10-29T08:14:43+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2115718961514070262",
-   "retweet": false
-  },
-  {
-   "id": "2115528472193892377",
-   "handle": "gadi_eisenkot",
-   "text": "מסיים יום ארוך של פגישות, שיחות והיערכות למען מימוש רצון הבוחר.\n\nמצפים לנו עוד ימי עבודה ארוכים, אך אנו ממוקדים במשימה הכבדה שהוטלה עלינו - הבאת שינוי לישראל והקמת ממשלת גיוס ציונית. זהו רצון העם שהביע אי-אמון בממשלת השבעה באוקטובר וההשתמטות ובגוש המשתמטים בכלל. גוש שנמצא בשפל של שני עשורים.\n\nאני חש את כובד האחריות והאמון שהעניקו לי מאות אלפי אזרחים ואזרחיות שמאמינים במדינת ישראל ובציונות.\n\nתודה לכם על האמון! בזכותכם עשינו היסטוריה - תוך שנה בלבד ייסדנו בישראל מפלגה כלל ישראלית חדשה שמהווה אלטרנטיבה שלטונית ראויה וממלכתית.\n\nתודה מעומק ליבי לכל המצביעים, לכל התומכים ולכל הפעילים ששטפו אתמול את הארץ.\n\nלמענכם ועבורכם, נעמוד במשימה הגדולה שלפנינו. נעשה ונצליח.\n\nאני מתחייב🇮🇱",
-   "images": [
-    "https://pbs.twimg.com/media/HVvd7iCWMAErryk.jpg?name=orig"
-   ],
-   "date": "2026-10-28T19:37:47+00:00",
-   "url": "https://x.com/gadi_eisenkot/status/2115528472193892377",
-   "retweet": false
-  },
-  {
-   "id": "2115177150341140966",
-   "handle": "gadi_eisenkot",
-   "text": "תוצאות המדגם הראשוניות מצביעות על אי אמון מוחלט בנתניהו וממשלת השבעה באוקטובר, של הרוב הציוני ושל רוב אזרחי ישראל.\n\nאם אלו התוצאות הסופיות זהו נצחון לרוב הממלכתי-ציוני בישראל.\n\nאפעל באופן מיידי למימוש הכרעת העם, להחלפת ממשלת נתניהו ולהקמת ממשלת גיוס ציונית, בהקדם האפשרי.",
-   "images": [],
-   "date": "2026-10-27T20:21:45+00:00",
-   "url": "https://x.com/gadi_eisenkot/status/2115177150341140966",
    "retweet": false
   }
  ]
