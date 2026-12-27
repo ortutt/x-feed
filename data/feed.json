@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:31:46.697010+00:00",
+ "updated": "2026-12-27T20:56:07.883174+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -19,25 +19,34 @@
  ],
  "status": {
   "gadi_eisenkot": {
-   "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-27T16:31:46.697010+00:00",
+   "ok": false,
+   "checked": "2026-12-27T20:56:07.883174+00:00",
    "last_ok": "2026-12-27T16:31:46.697010+00:00",
-   "count": 85
+   "errors": [
+    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
+    "nitter.mie.foundation: URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "nitter.net: HTTPError: HTTP Error 410: Gone"
+   ]
   },
   "YairGolan1": {
-   "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-27T16:31:46.697010+00:00",
+   "ok": false,
+   "checked": "2026-12-27T20:56:07.883174+00:00",
    "last_ok": "2026-12-27T16:31:46.697010+00:00",
-   "count": 89
+   "errors": [
+    "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
+    "nitter.mie.foundation: URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "nitter.net: HTTPError: HTTP Error 410: Gone"
+   ]
   },
   "yairlapid": {
-   "ok": true,
-   "source": "fxtwitter.com",
-   "checked": "2026-12-27T16:31:46.697010+00:00",
+   "ok": false,
+   "checked": "2026-12-27T20:56:07.883174+00:00",
    "last_ok": "2026-12-27T16:31:46.697010+00:00",
-   "count": 66
+   "errors": [
+    "fxtwitter.com: HTTPError: HTTP Error 404: Not Found",
+    "nitter.mie.foundation: URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "nitter.net: HTTPError: HTTP Error 410: Gone"
+   ]
   }
  },
  "posts": [
