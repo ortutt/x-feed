@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:51:50.247295+00:00",
+ "updated": "2026-12-31T16:15:46.531494+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -19,37 +19,204 @@
  ],
  "status": {
   "gadi_eisenkot": {
-   "ok": false,
-   "checked": "2026-12-31T07:51:50.247295+00:00",
-   "last_ok": "2026-12-29T02:17:57.180984+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
-    "nitter.mie.foundation: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "fxtwitter.com",
+   "checked": "2026-12-31T16:15:46.531494+00:00",
+   "last_ok": "2026-12-31T16:15:46.531494+00:00",
+   "count": 86
   },
   "YairGolan1": {
-   "ok": false,
-   "checked": "2026-12-31T07:51:50.247295+00:00",
-   "last_ok": "2026-12-29T02:17:57.180984+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
-    "nitter.mie.foundation: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "fxtwitter.com",
+   "checked": "2026-12-31T16:15:46.531494+00:00",
+   "last_ok": "2026-12-31T16:15:46.531494+00:00",
+   "count": 89
   },
   "yairlapid": {
-   "ok": false,
-   "checked": "2026-12-31T07:51:50.247295+00:00",
-   "last_ok": "2026-12-27T16:31:46.697010+00:00",
-   "errors": [
-    "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
-    "nitter.mie.foundation: URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "nitter.net: HTTPError: HTTP Error 410: Gone"
-   ]
+   "ok": true,
+   "source": "fxtwitter.com",
+   "checked": "2026-12-31T16:15:46.531494+00:00",
+   "last_ok": "2026-12-31T16:15:46.531494+00:00",
+   "count": 75
   }
  },
  "posts": [
+  {
+   "id": "2138620601581580334",
+   "handle": "yairlapid",
+   "text": "אבא טומי מוסר שהוא ידע קודם.",
+   "images": [
+    "https://pbs.twimg.com/media/Ha3oGXVXAAAZRgu.jpg?name=orig"
+   ],
+   "date": "2026-12-31T12:57:39+00:00",
+   "url": "https://x.com/yairlapid/status/2138620601581580334",
+   "retweet": false
+  },
+  {
+   "id": "2138598433053098023",
+   "handle": "yairlapid",
+   "text": "Thank you @POTUS for signing the Eastern Mediterranean Gateway Act into law. This is yet another expression of your great friendship towards Israel.\n\nThis critical bipartisan legislation not only deepens strategic cooperation in the Eastern Mediterranean and strengthens the pivotal 3+1 partnership between Israel 🇮🇱 , Greece 🇬🇷 , Cyprus 🇨🇾 and the United States 🇺🇸 . It also helps lay the groundwork for transformative connectivity and prosperity through IMEC, the India-Middle East-Europe Economic Corridor, that will benefit us all.\n\nA special thank you to our friends @SenBooker, @SenMcCormickPA, @RepSchneider and @RepGusBilirakis for your leadership on this important initiative.",
+   "images": [],
+   "date": "2026-12-31T11:29:34+00:00",
+   "url": "https://x.com/yairlapid/status/2138598433053098023",
+   "retweet": false
+  },
+  {
+   "id": "2138572670622982331",
+   "handle": "YairGolan1",
+   "text": "נפגשתי הבוקר עם חברי עוז דוידיאן,\n\nבן, ירדן ואחיהם עידן. את בן וירדן חילצנו באותה שבת שחורה מאזור הנובה.\n\nאני חושב שרואים על הפנים את החיוך שלי, כמה התרגשתי לראות אותם.\n\nהממשלה שלנו מחויבת לשיקום של שורדי הטבח, משפחותיהם והקהילות המוכות. אנחנו באים לתקן ולשקם.",
+   "images": [
+    "https://pbs.twimg.com/media/Ha28gTtXUAAk5eK.jpg?name=orig"
+   ],
+   "date": "2026-12-31T09:47:12+00:00",
+   "url": "https://x.com/YairGolan1/status/2138572670622982331",
+   "retweet": false
+  },
+  {
+   "id": "2138549953332908418",
+   "handle": "yairlapid",
+   "text": "Few leaders have left a legacy of service and impact like @Lauder_Ronald.\n\nFor decades, Ron has been selfless in his commitment, tireless in his work and fearless in his advocacy. Israel and the Jewish people are better off because of him.\n\nRon, on behalf of the State of Israel: Thank you. I am confident that under its new leadership, the @WorldJewishCong will build on the strong foundation you’ve helped lay and play a vital role in shaping our shared future.",
+   "images": [],
+   "date": "2026-12-31T08:16:55+00:00",
+   "url": "https://x.com/yairlapid/status/2138549953332908418",
+   "retweet": false
+  },
+  {
+   "id": "2138529991453200611",
+   "handle": "yairlapid",
+   "text": "ביום ראשון אביא לממשלה הצעת החלטה לסגירת המשרד לשת״פ אזורי והעברת יחידותיו למשרד החוץ.\n\nמתוך דברי ההסבר להחלטה: ביטול המשרד לשיתוף פעולה אזורי והעברת שטח פעילותו למשרד החוץ נועדו לייעל את עבודת הממשלה, לצמצם את מספר משרדי הממשלה ואת הכפילויות ביניהם, ולקדם שימוש יעיל יותר במשאבי המדינה מתוך ראייה אסטרטגית שחותרת לרכז את הפעילות המדינית ושיתוף הפעולה האזורי תחת משרד החוץ.",
+   "images": [],
+   "date": "2026-12-31T06:57:36+00:00",
+   "url": "https://x.com/yairlapid/status/2138529991453200611",
+   "retweet": false
+  },
+  {
+   "id": "2138527177561837931",
+   "handle": "yairlapid",
+   "text": "מסדרון של הזדמנויות כלכליות: ביום ראשון הממשלה תצביע על הקמת ועדת שרים לקידום מסדרון IMEC - בראשותי ובראשות שר הכלכלה שאול מרידור\n\nהגשנו לממשלה הצעת החלטה להקמת ועדת שרים ייעודית לקידום המסדרון הכלכלי הודו, המזרח התיכון ואירופה (IMEC), בראשותם המשותפת.\n\nהוועדה שלנו תגבש את מדיניות הממשלה לקידום המסדרון, תתכלל את היבטיו המדיניים, הכלכליים והתשתיתיים, ותפעל להסרת חסמים במטרה לחזק את מעמדה של ישראל כציר סחר וצומת אסטרטגי בין אסיה לאירופה, לגוון את נתיבי האספקה ולהפחית את יוקר המחיה.\n\n@meridors",
+   "images": [],
+   "date": "2026-12-31T06:46:25+00:00",
+   "url": "https://x.com/yairlapid/status/2138527177561837931",
+   "retweet": false
+  },
+  {
+   "id": "2138506870037917721",
+   "handle": "YairGolan1",
+   "text": "הבטחנו קבינט פשיעה. ביום ראשון הוא קם.\n\nבקיץ, בנצרת, עמדתי מול אבות ואימהות שקברו את הילדים שלהם, והתחייבתי: כשנהיה בממשלה, המלחמה בפשיעה תהפוך למשימה לאומית.\n\nפחות מחודש אחרי שנכנסנו לתפקיד, זה קורה.\n\nביום ראשון יקום קבינט הפשיעה, בראשות ראש הממשלה איזנקוט ואני כממלא מקום. כל משרדי הממשלה שצריכים להיות במלחמה הזאת יישבו סביב שולחן אחד. משימה אחת. אחריות אחת. בלי תירוצים ובלי ״זה לא אצלי״.\n\nעוד באותו היום נביא לוועדת השרים לחקיקה חבילת חוקים נגד ארגוני הפשיעה. נרדוף אחרי הכסף שלהם, אחרי הנשק שלהם ואחרי הפרוטקשן שלהם.\n\nארבע שנים בן גביר עשה סרטונים, והאזרחים ספרו גופות. יותר מ-900 נרצחים בחברה הערבית במשמרת שלהם. ילדים שנרצחו. משפחות שמפחדות לצאת מהבית. וממשלה שהפקירה כי הדם היה ערבי.\n\nזה לא ייגמר ביום אחד. אבל מהיום ארגוני הפשיעה יודעים: יש ממשלה בישראל. המדינה חזרה ואיתה המשילות תחזור.\n\nהבטחנו. אנחנו מקיימים.",
+   "images": [],
+   "date": "2026-12-31T05:25:44+00:00",
+   "url": "https://x.com/YairGolan1/status/2138506870037917721",
+   "retweet": false
+  },
+  {
+   "id": "2138380902958854360",
+   "handle": "yairlapid",
+   "text": "I spoke this evening with @RRamirezLezcano, Paraguay’s Minister of Foreign Affairs. He conveyed his congratulations on the formation of Israel’s new government, and I emphasized that Israel greatly appreciates Paraguay’s friendship including its decision to move its embassy to Jerusalem. We discussed the ongoing severe weather emergency in his country and I expressed Israel’s readiness to continue assisting our friends in Paraguay at this difficult time. Israel attaches great importance to our ties with Paraguay, and we’ll continue to strengthen those ties in the years to come. 🇮🇱🇵🇾",
+   "images": [],
+   "date": "2026-12-30T21:05:11+00:00",
+   "url": "https://x.com/yairlapid/status/2138380902958854360",
+   "retweet": false
+  },
+  {
+   "id": "2138379990437695543",
+   "handle": "yairlapid",
+   "text": "שוחחתי הערב עם שר החוץ של פרגוואי, רובן רמירז לסקאנו. הוא בירך אותי על הקמת הממשלה החדשה בישראל, ואני הדגשתי שישראל מעריכה מאוד את ידידותה של פרגוואי, לרבות החלטתה להעביר את שגרירותה לירושלים. דיברנו על מצב החירום במדינתו בעקבות מזג האוויר הקיצוני, תוך הבעת נכונותה של ישראל להמשיך לסייע לחברינו בפרגוואי בשעתם הקשה. ישראל רואה חשיבות רבה ביחסים בין המדינות ותמשיך לחזק אותם בשנים הקרובות. 🇮🇱🇵🇾\n\n@RRamirezLezcano",
+   "images": [],
+   "date": "2026-12-30T21:01:33+00:00",
+   "url": "https://x.com/yairlapid/status/2138379990437695543",
+   "retweet": false
+  },
+  {
+   "id": "2138348698169987483",
+   "handle": "yairlapid",
+   "text": "I spoke today with Malta’s Foreign Minister, @ChrisFearne. Our aim is to revitalize and strengthen ties between Israel and Malta. We agreed to move forward with a number of initiatives, among them deepening our nations’ cooperation on cybersecurity. 🇮🇱🇲🇹",
+   "images": [],
+   "date": "2026-12-30T18:57:12+00:00",
+   "url": "https://x.com/yairlapid/status/2138348698169987483",
+   "retweet": false
+  },
+  {
+   "id": "2138348330103025944",
+   "handle": "yairlapid",
+   "text": "שוחחתי היום עם שר החוץ של מלטה, כריס פירן. כוונתנו לפועל לחדש ולחזק את היחסים בין ישראל ומלטה. סיכמנו לקדם מספר יוזמות, ביניהן העמקת שיתוף הפעולה בתחום הסייבר 🇮🇱🇲🇹\n\n@ChrisFearne",
+   "images": [],
+   "date": "2026-12-30T18:55:45+00:00",
+   "url": "https://x.com/yairlapid/status/2138348330103025944",
+   "retweet": false
+  },
+  {
+   "id": "2138346902554841499",
+   "handle": "yairlapid",
+   "text": "I spoke today with Chad’s Foreign Minister, Ahmat Kogri. On behalf of the State of Israel, I again conveyed our condolences following the recent horrific terrorist attack in Chad and emphasized that we stand with Chad in the fight against terrorism. Israel and Chad have strong ties in a variety of fields and we must deepen these ties even further in the years to come. 🇮🇱🇹🇩",
+   "images": [],
+   "date": "2026-12-30T18:50:04+00:00",
+   "url": "https://x.com/yairlapid/status/2138346902554841499",
+   "retweet": false
+  },
+  {
+   "id": "2138346179913994674",
+   "handle": "yairlapid",
+   "text": "שוחחתי היום עם שר החוץ של צ׳אד, אחמט קוגרי. בשם מדינת ישראל הבעתי תנחומים על הפיגוע הקשה שאירע בארצו והדגשתי שאנחנו עומדים לצד צ׳אד במאבק נגד הטרור. לישראל וצ׳אד יש יחסים חזקים במגוון תחומים ועלינו להעמיק אותם עוד יותר בשנים הקרובות. 🇮🇱🇹🇩",
+   "images": [],
+   "date": "2026-12-30T18:47:12+00:00",
+   "url": "https://x.com/yairlapid/status/2138346179913994674",
+   "retweet": false
+  },
+  {
+   "id": "2138319945393963506",
+   "handle": "YairGolan1",
+   "text": "היום אירחתי את ראש הממשלה, גדי איזנקוט, לביקורו הראשון במשרד ממשלתי מאז כניסתו לתפקיד. הבחירה לפתוח את סבב הביקורים דווקא במשרד לביטחון הפנים היא אמירה כי ביטחונם האישי של אזרחי ישראל חוזר לראש סדר העדיפויות הלאומי.\n\nקיימנו דיון מקצועי עם סגן השר, נמרוד שפר, מנכ״ל המשרד, תומר לוטן, ראשי הארגונים והנהלת המשרד הבכירה. הצגנו לראש הממשלה את יכולות המשטרה, שב״ס וכבאות והצלה ואת המיקוד שלנו:\n\n• מאבק בפשיעה המאורגנת,\n\n• ⁠מיגור הפשיעה הלאומנית והטרור היהודי\n\n• ⁠מאבק בהברחות בגבולות\n\n• ⁠חיזוק המשטרה הכחולה וביצור מעמדה של המשטרה כגוף מקצועי וממלכתי בחברה דמוקרטית\n\n• היערכות לאתגרי העתיד ומאבק בפשיעה הטכנולוגית\n\nאנחנו נחזיר את הביטחון לרחובות ואת אמון הציבור בגופים האמונים על ביטחון הפנים. אזרחי ישראל צריכים לדעת שהמדינה נמצאת שם בשבילם. שהם יכולים לשלוח את ילדיהם לבית הספר, לפתוח עסק, ללכת ברחוב ולחזור הביתה בשלום. יהודים וערבים, בכל יישוב ובכל שכונה.",
+   "images": [
+    "https://pbs.twimg.com/media/HazWplFWwAAXIZp.jpg?name=orig",
+    "https://pbs.twimg.com/media/HazWplBWQAAc8G0.jpg?name=orig",
+    "https://pbs.twimg.com/media/HazWplEWMAAKWNC.jpg?name=orig"
+   ],
+   "date": "2026-12-30T17:02:57+00:00",
+   "url": "https://x.com/YairGolan1/status/2138319945393963506",
+   "retweet": false
+  },
+  {
+   "id": "2137991958014447677",
+   "handle": "yairlapid",
+   "text": "I spoke today with Kazakhstan’s Minister of Foreign Affairs, @MBTileuberdi. He congratulated me on taking office. I commended Kazakhstan’s decision to join the Abraham Accords. In 2027, we’ll mark 35 years of relations between Israel and Kazakhstan and our aim is to deepen our countries’ cooperation even further. 🇮🇱🇰🇿",
+   "images": [],
+   "date": "2026-12-29T19:19:39+00:00",
+   "url": "https://x.com/yairlapid/status/2137991958014447677",
+   "retweet": false
+  },
+  {
+   "id": "2137991850120425660",
+   "handle": "yairlapid",
+   "text": "שוחחתי היום עם שר החוץ של קזחסטן, מוכתר טילוברדי. הוא בירך אותי על כניסתי לתפקיד. בירכתי אותו החלטתה של קזחסטאן להצטרף להסכמי אברהם.\n\nב-2027 נציין 35 שנה לכינון היחסים בין המדינות שלנו וכוונתנו לפעול להעמיק עוד יותר את שיתוף הפעולה ביננו.\n\n@MBTileuberdi\n\n🇮🇱🇰🇿",
+   "images": [],
+   "date": "2026-12-29T19:19:13+00:00",
+   "url": "https://x.com/yairlapid/status/2137991850120425660",
+   "retweet": false
+  },
+  {
+   "id": "2137877314524348855",
+   "handle": "YairGolan1",
+   "text": "״אני אמורה ללדת בכל יום, ואני מפחדת לדמיין מה יקרה אם זה יהיה ביום שבת. אני לא יודעת איך אצא מהבית״ - את הדברים האלה אמרה לי היום כלנית, תושבת שכונת מונטיפיורי בתל אביב. היא לא גרה באזור מלחמה. היא גרה בלב מדינת ישראל.\n\nיחד עם ראש העיר, רון חולדאי, פגשתי היום תושבים שנאלצים להסתגר בממ״דים בפחד מפני המון אלים. זורקים אבנים לבתיהם, רכושם מושחת ודגלי גאווה נשרפים.\n\nהמציאות הזו חייבת להשתנות.\n\nהמשימה שלנו ברורה: לעשות כל שניתן כדי להעניק להם ביטחון. לשם כך נדרשת היערכות מודיעינית מקדימה, יכולת סיכול, אכיפה אפקטיבית ומיצוי הדין עם הפורעים.\n\nזו המדיניות שהצבתי הבוקר בהערכת המצב הדחופה שקיימתי עם המשטרה, סגן השר נמרוד שפר ונציגי שלוש הרשויות המקומיות - תל אביב, רמת גן וגבעתיים. נחזק את שיתוף הפעולה המבצעי בין המשטרה לרשויות המקומיות, נרחיב את מערך המצלמות ונפעל להרחבת הכלים המשפטיים והאכיפתיים העומדים לרשות המשטרה.\n\nזכות המחאה היא זכות יסוד במדינה דמוקרטית. כך גם זכותו של כל אזרח לחיות בביטחון, ללא הבדל דת, לאום או נטייה מינית.\n\nנגן על שתי הזכויות האלה בנחישות. נעמיד לרשות השוטרים והשוטרות את כל הכלים הדרושים לביצוע משימתם.\n\nקרדיט: רענן כהן",
+   "images": [
+    "https://pbs.twimg.com/media/HatEFZrXgAAUp3L.jpg?name=orig",
+    "https://pbs.twimg.com/media/HatEFZ1XUAIGPKR.jpg?name=orig",
+    "https://pbs.twimg.com/media/HatEFZuXEAALGTZ.jpg?name=orig"
+   ],
+   "date": "2026-12-29T11:44:06+00:00",
+   "url": "https://x.com/YairGolan1/status/2137877314524348855",
+   "retweet": false
+  },
+  {
+   "id": "2137845845600923680",
+   "handle": "YairGolan1",
+   "text": "ניצחנו את שרה נתניהו בבית המשפט העליון.\n\nהבוקר דחה השופט דוד מינץ את הבקשה שלה בתביעת הדיבה שהגשתי נגדה. הוא אפילו לא נזקק לתגובה שלנו.\n\nבשבעה באוקטובר עליתי על מדים ונסעתי לעוטף להציל אנשים. רעיית יו״ר האופוזיציה, שרה נתניהו הלכה לערוץ 14 וסיפרה שהייתי ״מלובש ומוכן״, כשבעלה, ראש הממשלה, עוד לא ידע על המתקפה. ככה מהדהדים את תיאוריית הקונספירציה השפלה ביותר שנולדה מהטבח.\n\nוכשהגיע הזמן לתת על זה את הדין, היא ניסתה לברוח. ניסתה לסלק את התביעה. ניסתה להעביר אותה לירושלים. ניסתה להתחבא מאחורי ערוץ 14.\n\nזה לא עבד. בית המשפט אמר את המובן מאליו: מי שבוחר להתראיין יודע שהדברים שלו יגיעו לציבור.\n\nהתביעה ממשיכה בבית המשפט המחוזי מרכז-לוד, וההוצאות שנפסקו לחובתה נשארות.\n\nאפשר לברוח מאחריות. אי אפשר לברוח מהאמת.\n\nתודה לעורכי הדין המצוינים שלנו - גיורא ארדינסט, אלמוג גיל אור וירדן שוחט ממשרד EBN",
+   "images": [
+    "https://pbs.twimg.com/media/HasnduXXMAETCxI.jpg?name=orig"
+   ],
+   "date": "2026-12-29T09:39:03+00:00",
+   "url": "https://x.com/YairGolan1/status/2137845845600923680",
+   "retweet": false
+  },
   {
    "id": "2137627962660778085",
    "handle": "YairGolan1",
@@ -62,12 +229,99 @@
    "retweet": false
   },
   {
+   "id": "2137619809902948831",
+   "handle": "yairlapid",
+   "text": "I just spoke with Colombia’s Minister of Foreign Affairs, Omar Bula Escobar. I thanked him for the friendship he has shown Israel and we discussed the importance of the relationship between Israel and Colombia. As we mark 70 years of diplomatic ties between our countries in 2027, we’ll work to strengthen our partnership even further. 🇮🇱🇨🇴",
+   "images": [],
+   "date": "2026-12-28T18:40:52+00:00",
+   "url": "https://x.com/yairlapid/status/2137619809902948831",
+   "retweet": false
+  },
+  {
+   "id": "2137615853839434233",
+   "handle": "yairlapid",
+   "text": "חברת הכנסת מירב כהן כינסה היום את הוועדה לביטחון לאומי בראשותה לדיון בהתמודדות עם האלימות בהפגנות.\n\nהיא דיברה שם על קדושתה של הזכות להפגין והבטיחה לאחיה ולאחיותיה מהצד השני של המתרס הפוליטי שתילחם עליה גם בשבילם.\n\nהיא דיברה גם על האלימות המסוכנת שאנחנו רואים בהפגנות האחרונות, על השוטרים שנפצעו והשריפות, ועל הדרכים למגר את התופעה.\n\nזה התפקיד שלה. היא ביצעה אותו.\n\nבתגובה, חבר הכנסת אלמוג כהן רדף אחריה עם מצלמה, קרא לה תומכת טרור ופשיסטית וצעק ״אנחנו יודעים איפה את גרה בירושלים״.\n\nלאותו בית בירושלים חוזרים בכל יום מבית הספר שלושת הילדים שלה - רוני, ליאור ועומרי.\n\nחברי כנסת לא אמורים לאיים זה על זה. הכנסת היא משכן שבו מותר וצריך להתווכח ולריב, אבל בדיון על אלימות אלמוג כהן איים באלימות.\n\nמירב חזקה. היא לא מפחדת מהם ותמשיך להילחם על המדינה הזאת. רק שגם הכנסת הפכה בשבועות לזירה אלימה. זה ייגמר רע.",
+   "images": [
+    "https://pbs.twimg.com/media/HapWSL6WwAALukk.jpg?name=orig"
+   ],
+   "date": "2026-12-28T18:25:09+00:00",
+   "url": "https://x.com/yairlapid/status/2137615853839434233",
+   "retweet": false
+  },
+  {
+   "id": "2137600969147863378",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם שר החוץ של קולומביה, עומאר בולה אסקובר. דיברנו על חשיבות היחסים בין המדינות, הודיתי לו על הידידות שהוא מפגין כלפי ישראל. בשנה הבאה נציין 70 שנים ליחסים בין המדינות שלנו ואנחנו נפעל לחיזוק השותפות בנינו. 🇮🇱🇨🇴",
+   "images": [],
+   "date": "2026-12-28T17:26:00+00:00",
+   "url": "https://x.com/yairlapid/status/2137600969147863378",
+   "retweet": false
+  },
+  {
+   "id": "2137599581831536991",
+   "handle": "yairlapid",
+   "text": "I just spoke with @PauloRangel_PT, Portugal’s foreign minister. He conveyed his congratulations on the formation of our new government in Israel. We must work together to strengthen ties between our countries and advance important projects in innovation, healthcare, education and culture. 🇮🇱🇵🇹",
+   "images": [],
+   "date": "2026-12-28T17:20:29+00:00",
+   "url": "https://x.com/yairlapid/status/2137599581831536991",
+   "retweet": false
+  },
+  {
+   "id": "2137595631615053865",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם שר החוץ של פורטוגל, פאולו רנגל. הוא בירך אותי על הקמת הממשלה החדשה בישראל. עלינו לפעול לחיזוק היחסים בין המדינות שלנו ולקדם יחד פרוייקטים חשובים בתחומי החדשנות, הבריאות, החינוך והתרבות. 🇮🇱🇵🇹\n\n@PauloRangel_pt",
+   "images": [],
+   "date": "2026-12-28T17:04:47+00:00",
+   "url": "https://x.com/yairlapid/status/2137595631615053865",
+   "retweet": false
+  },
+  {
+   "id": "2137594585190924389",
+   "handle": "yairlapid",
+   "text": "I spoke a short while ago with my Swiss counterpart, @IgnazioCassis. He conveyed his congratulations on the formation of Israel’s new government. I thanked him for his friendship and support for Israel and we agreed to meet soon. We must act to strengthen ties and expand cooperation between our countries. 🇮🇱🇨🇭",
+   "images": [],
+   "date": "2026-12-28T17:00:38+00:00",
+   "url": "https://x.com/yairlapid/status/2137594585190924389",
+   "retweet": false
+  },
+  {
+   "id": "2137589835091366090",
+   "handle": "yairlapid",
+   "text": "שוחחתי לפני זמן קצר עם שר החוץ השוויצרי, איגנציו קאסיס. הוא בירך אותי על הקמת הממשלה החדשה בישראל. הודיתי לו על החברות והתמיכה שהוא מפגין כלפי מדינת ישראל. עלינו לפעול לחיזוק היחסים בין המדינות שלנו ולהרחיב את שיתופי הפעולה. סיכמנו להיפגש בקרוב. 🇮🇱🇨🇭\n\n@ignaziocassis",
+   "images": [],
+   "date": "2026-12-28T16:41:45+00:00",
+   "url": "https://x.com/yairlapid/status/2137589835091366090",
+   "retweet": false
+  },
+  {
    "id": "2137588926990733437",
    "handle": "gadi_eisenkot",
    "text": "האויב מזהה את השסע בחברה הישראלית כנקודת התורפה המרכזית שלנו. אסור שזה יפריע לחופש הפגנה וחופש מחאה, אבל גם אסור לנו לתת לו תחמושת.\n\nמתוך דבריי היום בישיבת סיעת ישר!\n\nMedia",
    "images": [],
    "date": "2026-12-28T16:38:09+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2137588926990733437",
+   "retweet": false
+  },
+  {
+   "id": "2137587582594597291",
+   "handle": "yairlapid",
+   "text": "In our first working meeting since I took office as Minister of Foreign Affairs, my friend @USAmbIsrael and I discussed developments in the region, my planned visit to the United States next month and how we can further strengthen the vital US-Israel strategic alliance.\n\nThank you Ambassador for your commitment to strengthening the special partnership between our two countries!\n\n🇮🇱🇺🇸",
+   "images": [
+    "https://pbs.twimg.com/media/Hao8j17W4AAcGX3.jpg?name=orig"
+   ],
+   "date": "2026-12-28T16:32:48+00:00",
+   "url": "https://x.com/yairlapid/status/2137587582594597291",
+   "retweet": false
+  },
+  {
+   "id": "2137575725930549730",
+   "handle": "yairlapid",
+   "text": "נפגשתי היום עם שגריר ארה״ב בישראל, מייק האקבי @USAmbIsrael לפגישת העבודה הראשונה שלנו מאז כניסתי לתפקיד שר החוץ.\n\nשוחחנו על חיזוק הברית האסטרטגית בין ישראל לארה״ב, על ההתפתחויות באזור ועל האתגרים וההזדמנויות העומדים בפני שתי המדינות. הודיתי לשגריר האקבי על מחויבותו לחיזוק השותפות המיוחדת בין ישראל לארה״ב.\n\nבפגישה דנו גם על ביקורי הצפוי בארה״ב בחודש הבא.",
+   "images": [
+    "https://pbs.twimg.com/media/HaoxykUWwAEgfce.jpg?name=orig"
+   ],
+   "date": "2026-12-28T15:45:41+00:00",
+   "url": "https://x.com/yairlapid/status/2137575725930549730",
    "retweet": false
   },
   {
@@ -82,6 +336,17 @@
    "retweet": false
   },
   {
+   "id": "2137529430113399272",
+   "handle": "yairlapid",
+   "text": "משתף אתכם במברק ששלחתי הבוקר לכלל נציגויות ישראל בעולם.",
+   "images": [
+    "https://pbs.twimg.com/media/HaoHr4bXwAAgR4u.jpg?name=orig"
+   ],
+   "date": "2026-12-28T12:41:44+00:00",
+   "url": "https://x.com/yairlapid/status/2137529430113399272",
+   "retweet": false
+  },
+  {
    "id": "2137503742140248126",
    "handle": "YairGolan1",
    "text": "ההסתה הפרועה נגד עיתונאים חוצה את כל הקווים האדומים. עיתונאי לא צריך לחשוש לחייו כשהוא יוצא לעשות את עבודתו.\n\nקיימתי היום יחד עם שרת התקשורת, אפרת רייטן, פגישת חירום עם מועצת העיתונאים וארגון העיתונאים, בעקבות ההסלמה בתקיפות עיתונאים וצוותי תקשורת במהלך סיקור הפגנות.\n\nמתקפה על התקשורת היא מתקפה על הדמוקרטיה, ולאלימות הזאת יש כתובת: בנימין נתניהו. ההסתה הפרועה שלו לא נשארת על דוכן הנואמים. כשהוא מסמן עיתונאים כאויבים, יש מי שיוצאים לרחובות ותוקפים אותם.\n\nיחד עם השרה רייטן, החלטנו לבחון צעדי חקיקה להגנה על צוותי התקשורת. חופש העיתונות הוא מאבני היסוד של הדמוקרטיה הישראלית, ובמקביל אנחה את משטרת ישראל להציג כיצד היא מתכוונת להבטיח את ביטחונם של העיתונאים, לבחון את הנהלים הקיימים ולהתאים אותם למציאות בשטח.\n\nאנחנו, הדמוקרטים מחוייבים לשמור על חופש העיתונות. נגן על העיתונאים. נגן על הדמוקרטיה הישראלית.",
@@ -90,6 +355,26 @@
    ],
    "date": "2026-12-28T10:59:39+00:00",
    "url": "https://x.com/YairGolan1/status/2137503742140248126",
+   "retweet": false
+  },
+  {
+   "id": "2137241589906825522",
+   "handle": "yairlapid",
+   "text": "אני מברך את תא״ל (במיל׳) דניאל הגרי על מינויו לדובר הלאומי ולראש מערך ההסברה.\n\nההסברה הישראלית היא חלק בלתי נפרד מהמאבק על ביטחון ישראל ומעמדה בעולם. כמי שהתמודד כדובר צה״ל עם אתגרי ההסברה של ישראל במהלך המלחמה, הגרי מכיר מקרוב את מורכבות העבודה ואת גודל המשימה. הוא האיש הנכון לתפקיד.\n\nמאחל לך הצלחה רבה, דניאל. הצלחתך היא הצלחתה של מדינת ישראל.",
+   "images": [],
+   "date": "2026-12-27T17:37:57+00:00",
+   "url": "https://x.com/yairlapid/status/2137241589906825522",
+   "retweet": false
+  },
+  {
+   "id": "2137236018222842271",
+   "handle": "yairlapid",
+   "text": "נפגשתי היום עם שר העלייה הקליטה והתפוצות, אלכס קושניר, לתיאום עבודת המשרדים ולמיפוי תחומי האחריות המשותפים, בהם המאבק באנטישמיות וחיזוק הקשר עם יהדות התפוצות.\n\nחיזוק הקשר עם יהדות העולם על כלל זרמיה הוא חלק בלתי נפרד משיקום יחסי החוץ של ישראל וביטחונה הלאומי.",
+   "images": [
+    "https://pbs.twimg.com/media/Haj803NXYAAN11J.jpg?name=orig"
+   ],
+   "date": "2026-12-27T17:15:49+00:00",
+   "url": "https://x.com/yairlapid/status/2137236018222842271",
    "retweet": false
   },
   {
@@ -518,7 +803,7 @@
    "handle": "yairlapid",
    "text": "אפשר אחרת\n\nhttps://www.ynet.co.il/news/article/r11ejjtbqx?utm_source=ynet.app.ios&utm_term=r11ejjtbqx&utm_campaign=general_share&utm_medium=social&utm_content=Header",
    "images": [
-    "https://pbs.twimg.com/card_img/2135635888579268608/xA8AC6RW?format=jpg&name=800x419"
+    "https://pbs.twimg.com/card_img/2138376109205118976/hyQTB_8P?format=jpg&name=800x419"
    ],
    "date": "2026-12-23T07:17:49+00:00",
    "url": "https://x.com/yairlapid/status/2135635974738559419",
@@ -1309,15 +1594,6 @@
    "retweet": false
   },
   {
-   "id": "2132509591162466403",
-   "handle": "yairlapid",
-   "text": "Thank you @BudrysKestutis!\n\nIsrael and Lithuania enjoy a warm friendship and a close partnership. I look forward to deepening our relations and to seeing you soon in Israel. 🇮🇱🇱🇹\nCongratulations to @yairlapid on your appointment as Israel’s Minister of Foreign Affairs. I look forward to strengthening our bilateral ties and deepening #EU–#Israel dialogue and cooperation.",
-   "images": [],
-   "date": "2026-12-14T16:14:41+00:00",
-   "url": "https://x.com/yairlapid/status/2132509591162466403",
-   "retweet": false
-  },
-  {
    "id": "2132489722798682230",
    "handle": "YairGolan1",
    "text": "פגשתי היום את עלי ועבודי, שנקלעו לאלימות קשה במוצאי שבת האחרון באיילון. החובה שלי כשר לביטחון פנים, והחובה שלנו הדמוקרטים, היא לוודא שישראל תהיה מקום בטוח לכל אזרחיה- ללא הבדלי דת, גזע ומין\n\nMedia",
@@ -1361,17 +1637,6 @@
    "retweet": false
   },
   {
-   "id": "2132406672136007778",
-   "handle": "yairlapid",
-   "text": "זה קורה מאוחר מדי. אבל זה קורה עכשיו.\n\nלמען התצפיתניות האמיצות והלוחמים הגיבורים. למען חקלאי הקיבוץ שוחרי השלום והמשפחות האוהבות שנקרעו מבתיהן. למען הרוקדים החופשיים, הצעירים והמוארים. למען כל אלו שנשארו מאחור, שבורי לב וחסרי תשובות.\n\nזה קורה מאוחר מדי. אבל זה קורה עכשיו.\n\nועדת חקירה ממלכתית לטבח השבעה באוקטובר.",
-   "images": [
-    "https://pbs.twimg.com/media/HZfUkDqXsAARYxL.jpg?name=orig"
-   ],
-   "date": "2026-12-14T09:25:43+00:00",
-   "url": "https://x.com/yairlapid/status/2132406672136007778",
-   "retweet": false
-  },
-  {
    "id": "2132394841749209183",
    "handle": "YairGolan1",
    "text": "אנחנו מחזירים את הממלכתיות ואת שם המשרד לביטחון הפנים.\n\nהבוקר, בישיבתה הראשונה של ממשלת השינוי והתיקון הגשתי הצעת החלטה להחזיר למשרד לביטחון לאומי את שמו הקודם, ״המשרד לביטחון פנים״.\n\nאנחנו מחזירים למרכז המשרד את מחויבותו העמוקה לציבור כולו ולביטחונו, ומוחקים את חרפת בן גביר.\n\nננפעל ביד ברזל נגד ארגוני הפשיעה בחברה הערבית. נחזיר את החוק והסדר ליהודה ושומרון ונפעל בנחישות נגד הטרור היהודי, בשיתוף צה״ל ושב״כ.\n\nהמשטרה תשרת את כל אזרחי ישראל.\n\nביטחונכם זו המשימה העליונה שלנו.",
@@ -1380,87 +1645,6 @@
    ],
    "date": "2026-12-14T08:38:42+00:00",
    "url": "https://x.com/YairGolan1/status/2132394841749209183",
-   "retweet": false
-  },
-  {
-   "id": "2132376891902530031",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם שר החוץ האיטלקי, אנטוניו טאיאני. הוא בירך אותי על הקמת הממשלה החדשה בישראל והודיתי לו על כך. דיברנו על חשיבות הידוק היחסים בין המדינות שלנו. סיכמנו שניפגש בקרוב.  🇮🇱🇮🇹\n\n@Antonio_Tajani",
-   "images": [],
-   "date": "2026-12-14T07:27:23+00:00",
-   "url": "https://x.com/yairlapid/status/2132376891902530031",
-   "retweet": false
-  },
-  {
-   "id": "2132342879389471081",
-   "handle": "yairlapid",
-   "text": "The pain of Bondi was felt far beyond Australia’s shores.\n\nOn the first anniversary of the horrific terror attack, Israel stands with the Australian Jewish community, united in grief and in our resolve against antisemitism and terror.\n\nWe must uphold a policy of zero tolerance towards antisemitism in all its forms.\n\nWe remember the 16 victims, mourn with their families and stand with the survivors. Israel reaffirms its solidarity with Australian Jewry.",
-   "images": [],
-   "date": "2026-12-14T05:12:14+00:00",
-   "url": "https://x.com/yairlapid/status/2132342879389471081",
-   "retweet": false
-  },
-  {
-   "id": "2132228579081769323",
-   "handle": "yairlapid",
-   "text": "Thank you, Foreign Minister @GirtsJaunzemsLV,  for your congratulations. Latvia is a friend and close partner of Israel. I look forward to working closely together to deepen our bilateral ties. 🇮🇱🇱🇻\nCongratulations to my Israeli counterpart, Yair Lapid, on his appointment! Looking forward to strengthening 🇱🇻🇮🇱 relations, with a particular focus on trade, investment, technology and innovation, and turning our shared interests into concrete opportunities for both countrie…",
-   "images": [],
-   "date": "2026-12-13T21:38:02+00:00",
-   "url": "https://x.com/yairlapid/status/2132228579081769323",
-   "retweet": false
-  },
-  {
-   "id": "2132222919111745681",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם שר החוץ הנורווגי, אספן בארת איידה. הוא בירך אותי על החלפת השלטון בישראל. דנו באפשרויות וההזדמנויות לחזק את היחסים בין המדינות ובחשיבות השמירה על ביטחון אזרחי ישראל והמזרח התיכון. 🇮🇱🇳🇴\n\n@EspenBarthEide",
-   "images": [],
-   "date": "2026-12-13T21:15:33+00:00",
-   "url": "https://x.com/yairlapid/status/2132222919111745681",
-   "retweet": false
-  },
-  {
-   "id": "2132213188087386192",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם חברי שר החוץ האוקראיני, אנדריי סיביה. הוא בירך אותי על כניסתי לתפקיד שר החוץ.\n\nהייתה לי הזכות לעמוד לצד אוקראינה בכהונתי הקודמת כשר חוץ עם פרוץ המלחמה. חזרתי על תמיכתי בזכותה לריבונות ושלמות טריטוריאלית. היחסים בין המדינות שלנו עמוקים וחשובים ואנחנו מצפים לעבוד יחד. הצוותים שלנו פועלים לתיאום פגישה בקרוב. 🇮🇱🇺🇦\n\n@andrii_sybiha",
-   "images": [],
-   "date": "2026-12-13T20:36:53+00:00",
-   "url": "https://x.com/yairlapid/status/2132213188087386192",
-   "retweet": false
-  },
-  {
-   "id": "2132208545282297998",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם שר החוץ הסלובני, טונה קייזר. הוא בירך אותי על הכניסה לתפקיד שר החוץ. הודיתי על העמידה של סלובניה לצד ישראל לאורך השנים. בין המדינות שלנו יש שותפות חשובה וסיכמנו שנפעל להיפגש. 🇮🇱🇸🇮\n\n@TKajzer",
-   "images": [],
-   "date": "2026-12-13T20:18:26+00:00",
-   "url": "https://x.com/yairlapid/status/2132208545282297998",
-   "retweet": false
-  },
-  {
-   "id": "2132201129182188016",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם שר החוץ של אסטוניה, מרגוס צחקנה. הוא בירך אותי על הקמת הממשלה החדשה שלנו. שוחחנו על הדרכים לשפר את היחסים בין המדינות שלנו וההזדמנויות המשותפות. סיכמנו שניפגש בקרוב. 🇮🇱🇪🇪\n\n@Tsahkna",
-   "images": [],
-   "date": "2026-12-13T19:48:58+00:00",
-   "url": "https://x.com/yairlapid/status/2132201129182188016",
-   "retweet": false
-  },
-  {
-   "id": "2132181085534781846",
-   "handle": "yairlapid",
-   "text": "מהיום יש שלושה כללים חדשים במשרד החוץ.\n\nנאום הכניסה המלא למשרד החוץ:\n\nMedia",
-   "images": [],
-   "date": "2026-12-13T18:29:19+00:00",
-   "url": "https://x.com/yairlapid/status/2132181085534781846",
-   "retweet": false
-  },
-  {
-   "id": "2132172294508429563",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם שר החוץ ההולנדי, טום ברנדסן. הוא בירך אותי על החלפת השלטון בישראל. הודיתי לו על ברכותיו. עלינו להיות בדיאלוג מתמיד עם שותפות אסטרטגיות שלנו גם אם יש בנינו חילוקי דעות. סיכמנו שניפגש בקרוב. 🇮🇱🇳🇱\n\n@ministerBZ",
-   "images": [],
-   "date": "2026-12-13T17:54:23+00:00",
-   "url": "https://x.com/yairlapid/status/2132172294508429563",
    "retweet": false
   },
   {
@@ -1478,48 +1662,12 @@
    "retweet": false
   },
   {
-   "id": "2132163633228415131",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם חברי שר החוץ הקפריסאי קונסטנטינוס קומבוס. קפריסין היא ידידה קרובה וחשובה של ישראל. שר החוץ בירך אותי על חילופי השלטון בישראל וקבענו כי ניפגש בקרוב. 🇮🇱🇨🇾\n\n@ckombos",
-   "images": [],
-   "date": "2026-12-13T17:19:58+00:00",
-   "url": "https://x.com/yairlapid/status/2132163633228415131",
-   "retweet": false
-  },
-  {
-   "id": "2132152731385078175",
-   "handle": "yairlapid",
-   "text": "Thank you, dear @min_abdirahman, for your warm words. I deeply value your friendship and look forward to working closely with you to strengthen the bonds between us and take our cooperation to new heights.\nCongratulations to Prime Minister Gadi Eisenkot @gadi_eisenkot and Foreign Minister Yair Lapid @yairlapid on assuming their new responsibilities. I wish you every success and look forward to deepening our cooperation. Thanks also to former FM @gidonsaar for his great contributio…",
-   "images": [],
-   "date": "2026-12-13T16:36:39+00:00",
-   "url": "https://x.com/yairlapid/status/2132152731385078175",
-   "retweet": false
-  },
-  {
-   "id": "2132148276099158282",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם שר החוץ הירדני איימן א-ספדי. דיברנו על הצורך לייצב את האיזור, לנסות להגיע להסדרים בסוריה ובלבנון ולחזק את שיתוף הפעולה במקומות הקדושים. 🇮🇱🇯🇴",
-   "images": [],
-   "date": "2026-12-13T16:18:57+00:00",
-   "url": "https://x.com/yairlapid/status/2132148276099158282",
-   "retweet": false
-  },
-  {
    "id": "2132127449475404167",
    "handle": "YairGolan1",
    "text": "עידן היציבות, האחדות והבנייה מחדש - מתחיל.\n\nהאתגרים העומדים בפנינו, גדולים ועצומים: הפשיעה בחברה הערבית, הפשיעה הלאומנית ביו״ש, הברחות סמים ונשק, התמודדות עם איומי טרור, מאבק בקטל בדרכים, חיזוק אמון האזרחים בשלטון החוק ובמוסדות המדינה.\n\nאני יודע שנעמוד בכל המשימות. אני מאמין בכם, סומך עליכם, ובטוח במסירותכם, יושרתכם ונחישותכם לספק לאזרחי ישראל את השירות הציבורי הטוב ביותר.\n\nאני מקבל עלי את תפקיד השר לביטחון פנים בחרדת קודש ומתוך מחויבות עצומה לכם, ולכל אזרחי ישראל. אני מתחייב לעשות את הכל על מנת לבנות ישראל טובה יותר לכל אזרחיה ללא הבדלי דת, גזע או מין, ואני מתחייב לפעול לאור עקרונות מגילת העצמאות.\n\nMedia",
    "images": [],
    "date": "2026-12-13T14:56:11+00:00",
    "url": "https://x.com/YairGolan1/status/2132127449475404167",
-   "retweet": false
-  },
-  {
-   "id": "2132114187036004560",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם שר החוץ ההודי, ד״ר סוברהמניאם ג׳אישנקר. הוא בירך אותי על חילופי השלטון בישראל. סיכמנו כי נפעל לחדש את פרוייקט שיתוף הפעולה האסטרטגי-כלכלי I2U2 אותו ייסדנו בזמן ממשלת השינוי. שר החוץ הזמין אותי לביקור בהודו וסיכמנו שנפעל להיפגש בקרוב 🇮🇱🇮🇳\n\n@DrSJaishankar",
-   "images": [],
-   "date": "2026-12-13T14:03:29+00:00",
-   "url": "https://x.com/yairlapid/status/2132114187036004560",
    "retweet": false
   },
   {
@@ -1531,100 +1679,6 @@
    ],
    "date": "2026-12-13T12:32:39+00:00",
    "url": "https://x.com/YairGolan1/status/2132091329458897061",
-   "retweet": false
-  },
-  {
-   "id": "2132068454739882171",
-   "handle": "yairlapid",
-   "text": "כלל שלישי: (יסלח לי איווט על הגניבה הספרותית:) מילה זו מילה.\n\n \n\nהממשלה היוצאת התחייבה לתוכנית עשרים הנקודות של הנשיא טראמפ, ואז עשתה הכל כדי לטרפד אותה. העולם ראה והבין שאי אפשר לסמוך על ישראל. זה משבר אמינות. אנחנו מתחילים היום לתקן אותו.\n\n \n\nמשרד החוץ יהיה זה שיזכיר לכולם פה בבית: אם ישראל חותמת על משהו, היא צריכה לקיים. הסכמים בינלאומיים צריך לכבד. לא משקרים לתקשורת. יש לנו כבוד לחופש הביטוי. היחסים עם מדינות האיזור יהיו מבוססים על שקיפות ואמינות.\n\n \n\nלא במקרה שר החוץ הוא תמיד גם חבר קבינט. אנחנו לא נביא רק את עמדתה של ישראל אל העולם, משרד החוץ גם יביא את עמדות העולם לכל שולחן של קבלת החלטות. ההשלכות הבינלאומיות של כל פעולה יהיו חלק מקבלת ההחלטות. אתם תעזרו לי בזה. זה חלק מהמשימה המשותפת שלנו.\n\n \n\n~~ אלפיים שנה לא היה לעם היהודי משרד חוץ. היהודים עמדו בפרוזדור עם הכובע ביד, וחיכו שמישהו יואיל לקבל אותם. אתם נכנסים בדלת הראשית. עם דגל, עם צבא, עם מדינה מאחוריכם. תהיו גאים בזה, אל תשכחו את זה אף פעם.\n\n \n\nאתם לא מסבירים את ישראל. אתם ישראל. בכל חדר שאתם נכנסים אליו. מהיום יש לכם ממשלה שלא תבייש אתכם, ואני מצפה מכם להיות חוד החנית של שינוי דרמטי שיקרה מהר.\n\n \n\nהתפקיד שלכם הוא לספר לעולם שישראל חזרה. התפקיד שלי הוא לדאוג שזה יהיה נכון.",
-   "images": [],
-   "date": "2026-12-13T11:01:46+00:00",
-   "url": "https://x.com/yairlapid/status/2132068454739882171",
-   "retweet": false
-  },
-  {
-   "id": "2132068450944094499",
-   "handle": "yairlapid",
-   "text": "כלל שני: לא מוותרים.\n\n \n\nאנחנו ננהל את המאבק על מעמדה הבינלאומי של ישראל בכל מקום ובכל זירה. עוד היום נודיע לספרד ששגריר ישראל חוזר למדריד. עוד היום נודיע לאירלנד שאנחנו רוצים לפתוח מחדש את שגרירות ישראל בדבלין.\n\n \n\nאני יודע מה הממשלות שם אמרו עלינו. חלק מזה מקומם. חלק מזה שקרים בוטים. בדיוק בגלל זה אנחנו חוזרים. בעיות לא מחרימים, בעיות פותרים. כל מדיניות החרמות מסתיימת היום. מהקרב לא בורחים - מנהלים אותו.\n\n \n\nאם מישהו חושב שיש פה אפרטהייד, צריך להוכיח לו שאין. אם מישהו חושב שהיה ג'נוסייד בעזה, צריך להסביר לו למה זו עלילת דם ואיך החמאס משתמש בילדיו כ\"מגן אנושי\". אנשים לא ישכנעו את עצמם. אם לא נדבר איתם, הם לא ישנו את דעתם.\n\n \n\nאין טעם להתעסק עם רדיקלים שטופי מוח, אבל הם המיעוט. נשיא צרפת וראש ממשלת הולנד הם לא רדיקלים, הם ידידי ישראל שיש להם חילוקי דיעות אתנו. אני חושב שהם טועים בהרבה מאוד דברים, אבל אם הם רוצים להתווכח אתנו, אנחנו נתווכח איתם. זו העבודה.\n\n \n\nזה מה שאתם יודעים לעשות. אני מכיר את המשרד הזה, זו לא הקדנציה הראשונה שלי פה. כשנותנים לכם לעבוד, אתם הכי טובים בעולם. אז אני אתן לכם לעבוד, ואתם תהיו הכי טובים בעולם. יש לי אמון אדיר בכם.\n\n \n\nואנחנו לא מהמרים יותר על צד אחד. לא על מפלגה אחת באמריקה, לא על מנהיג אחד באירופה. ידידות ויחסים עם ישראל הם לא עניין מפלגתי בשום מדינה.\n\n \n\nאנחנו נדבר עם כל מי שאפשר להשפיע עליו. עם שמאלנים ועם ימנים, עם כאלה שיצעקו עלינו ועם כאלה שלא ירצו להקשיב בהתחלה. יש לנו סיפור נכון וחזק ויהיו פעמים שנצטרך לחזור עליו עשר פעמים ומאה פעמים ואם צריך אלף פעם, עד שהם יקשיבו. כי ככה מנהלים מערכה בינלאומית.\n\n \n\nואנחנו נעשה מאמץ אדיר, מתואם, ללכת לכל הקהילות היהודיות, קהילות רפורמיות, קהילות קונסרבטיביות, קהילות אורתודוכסיות, נפתח עם כולן דף חדש. מסע התיקון צריך להתחיל מהן.",
-   "images": [],
-   "date": "2026-12-13T11:01:45+00:00",
-   "url": "https://x.com/yairlapid/status/2132068450944094499",
-   "retweet": false
-  },
-  {
-   "id": "2132068446661750838",
-   "handle": "yairlapid",
-   "text": "מהיום יש שלושה כללים בבניין הזה.\n\n \n\nכלל ראשון: אומרים את האמת.\n\n \n\nהאמת הראשונה והחשובה ביותר היא שילדים לא צריכים למות במלחמות של מבוגרים. לא ילדים יהודים, לא ילדים ערבים. כשילד מת, אנחנו מצטערים. בקול, באותו יום, בלי לחכות לאישור מירושלים.\n\n \n\nהנה האישור. הוא ניתן עכשיו, לכולכם, מראש. זה לא גורע דבר מצדקת המלחמה שלנו. זה רק אומר שאנחנו אנשים הגונים, עם ערכים, שזוכרים שבספר בראשית כתוב, \"בצלם אלוהים עשה את האדם\".\n\n \n\nבממשלה החדשה, אם שר יגיד שמותר להרעיב אזרחים, הוא יפוטר. אם שר יגיד שצריך להטיל פצצת אטום על עזה, הוא יפוטר. אף אחד מכם לא יצטרך להגן על הטרור היהודי ביהודה ושומרון, וגם לא להעמיד פנים שמדובר בכמה ילדים מבולבלים שנפלטו ממערכת החינוך.\n\n \n\nמי שתוקף פלסטינים ביהודה ושומרון, שורף בתים ומחלל מסגדים וכנסיות, הוא פושע וטרוריסט והוא מבייש כל אחד מאתנו, ואנחנו נשים לזה סוף. ביום שישי כבר החזרנו את המעצרים המנהליים, יהיו עוד צעדים, חריפים יותר.\n\n \n\nהעולם צריך גם לראות, והוא יראה, שאנחנו מתייחסים אחרת לחברה הערבית בתוך ישראל. ערביי ישראל הם אזרחים שווי זכויות והם ראויים להגנה ולכבוד. לא רק בגלל ההשלכות הבינלאומיות, אלא גם מפני שאלה הערכים שלנו.\n\n \n\nואני רוצה להזכיר לחדר הזה. בחברה הישראלית יש לא רק רופאים ערבים ורוקחים ערבים, אלא גם שגרירים ערבים וגם קונסולים ערבים ואנחנו גאים שהם פה ומלאי הערכה לשירות שלהם ולמחוייבות שלהם.\n\n \n\nאמת נוספת, ורבים מחברינו בעולם לא יאהבו לשמוע אותה, היא שמדינה פלסטינית לא תקום בשנים הקרובות.אין לזה התכנות בטחונית, ואחרי 7 באוקטובר גם אין לזה רוב בישראל. להגיד את האמת אומר שאנחנו לא נמכור לעולם אשליות.\n\n \n\nמצד שני, היחסים עם הפלשתינים הם לא משחק סכום אפס. האפשרויות שלנו הן לא מדינה טרור פלשתינית מסוכנת, או כלום. יש הרבה אפשרויות באמצע.\n\n \n\nמה שנציע הוא התקדמות זהירה, צעד אחר צעד. אנחנו נעשה מאמץ אמיתי לשפר את המצב מול הפלשתינים ביהודה ושומרון, וליישם את תוכנית 20 הנקודות של הנשיא טראמפ בעזה.\n\n \n\nהעובדה שחמאס עדיין מחזיק בנשקו היא בלתי נתפסת. העובדה שהוא עדיין שולט בעזה, היא בלתי נתפסת. אנחנו נצטרך לטפל בזה. מצד שני, הסבל של תושבי עזה, 1.4 מיליון אנשים שגרים באוהלים, בלי חשמל, חימום או ביוב, הוא טרגדיה אנושית וזה לא תורם דבר לבטחון ישראל.\n\n \n\nסבל אנושי הוא לא נשק. הקיצונים לא ינהלו את חיינו, לא ילמדו אותנו איך נלחמים באוייבינו והם לא בטח יקבעו את עתיד הילדים שלנו כי אנחנו לא ניתן להם.\n\n \n\nאנחנו נלחם בחמאס, בחיזבאללה, בוודאי באיראן, אבל המטרה שלנו היא שיום יבוא ומדינת ישראל תחיה בשלום עם שכניה. עם לבנון, עם סוריה, עם הפלשתינים. כמו שאומר כל יהודי, כל בוקר בבית הכנסת. \"הוא יעשה שלום עלינו ועל כל ישראל.\"",
-   "images": [],
-   "date": "2026-12-13T11:01:44+00:00",
-   "url": "https://x.com/yairlapid/status/2132068446661750838",
-   "retweet": false
-  },
-  {
-   "id": "2132068442106724584",
-   "handle": "yairlapid",
-   "text": "אני רוצה להגיד משהו למי שמקשיב בחוץ: ישראל שאתם זוכרים וישראל שאתם אוהבים לא הלכה לשום מקום. היא פה, היא קיימת, ועכשיו היא גם חזרה לשלטון.\n\nישראל הלכה לאיבוד לתקופה מסויימת, אבל היא מצאה מחדש את דרכה. אני לא מבקש שתאמינו לנו באופן אוטומטי, או שתתנו לנו 'קארט בלאנש'. אני מבקש שתסתכלו. תשפטו אותנו לפי מה שנעשה ב-12 החודשים הראשונים.\n\n \n\nשלא תהיה טעות: אני לא מתכוון להתנצל בפני אף אחד על כך שהגנו על עצמנו. מדינת ישראל תגן על עצמה וגם תתקוף את אוייביה ללא היסוס. מה שמבטיח את קיומנו זה לא נאומים באו\"ם, אלא כוחו ועוצמתו של צה\"ל.\n\n \n\nהעם היהודי למד בדרך הקשה ביותר שאנחנו צריכים תמיד ובכל מצב להיות מסוגלים להגן על עצמנו, בכוחות עצמנו.\n\n \n\nבשבעה באוקטובר. חמאס רצח, אנס, חטף את הילדים שלנו והוא יעשה את זה שוב מחר אם הוא יוכל. אותו דבר חיזבאללה, אותו דבר איראן. אז הם צריכים לדעת שאנחנו נלחם בהם בלי להתנצל ובלי להסס.\n\n \n\nועדיין – אפשר להלחם ואפשר לנצח, בלי לאבד בדרך את אהדת העולם, את תמיכת העולם, את היכולת שלנו להשפיע גם על ממשלות, וגם על דעת הקהל. עשינו את זה בעבר, אנחנו יכולים לעשות את זה שוב.\n\n \n\nמעמדה הבינלאומי של מדינת ישראל אינו עניין אבוד. רחוק מזה. יש איזה נסיון לטעון כאילו בגלל האנטישמיות, ובגלל העוינות הגוברת של השמאל הרדיקלי ובגלל הכסף הקטארי, הבידוד שלנו בעולם הוא גזירת גורל, והוא רק יילך ויגדל.\n\n \n\nאלה שטויות. יותר גרוע, אלה שטויות תבוסתניות. כן, יש אנטישמים ויש רדיקלים. הם עושים הרבה רעש, אבל רוב מכריע של האמריקאים עדיין מחוייבים בכל ליבם לבטחון ישראל. יש לנו חברים באירופה, יש לנו חברים במזרח, יש לנו חברים במפרציות.\n\n \n\nבעבודה נכונה אנחנו יכולים לחזור למצב שהיה פה רק לפני ארבע שנים, שבו ישראלים יכולים להגיע לכל מקום בעולם, להגיד, \"שלום אני מישראל\", ויגידו להם, \"ברוך הבא, אנחנו שמחים שהגעת.\"\n\n \n\nאנחנו נרחיב את הסכמי אברהם למדינות נוספות. נחזיר את \"פורום הנגב\", עם ארצות הברית, מרוקו, מצרים, בחריין והאמירויות, שר החוץ המרוקאי הזכיר לי אתמול שקבענו שבפעם הבאה נכנס את זה אצלם – אז נתחיל לעבוד על זה. נחזיר את פרוייקט I2U2 עם הודו, האמירויות וארצות הברית. נקדם בכל הכוח את מסדרון IMEC.\n\n \n\nכל דבר כזה, כל פרוייקט כזה, מייצר גם כלכלה, גם בטחון, וגם אהדה. מדינה שעובדים איתה, היא לא מדינה מצורעת. מדינה שמוכנה לענות על כל שאלה, היא מדינה חזקה ובטוחה בעצמה.\n\n \n\nמדיניות חוץ – היא בעצם מדיניות בטחון. בלי יחסים תקינים עם העולם, אין מטוסי אפ-35, אין צוללות מגרמניה, אין יתרון איכותי לצה\"ל.\n\n \n\nמדיניות חוץ היא הבסיס לכלכלה הישראלית. בלי יחסים תקינים עם העולם, אין הייטק ישראלי, אין ייצוא, אין קידמה טכנולוגית.\n\n \n\nעצם הקיום הישראלי, מתחיל בבניין הזה. אנחנו בעיצומו של המשבר המדיני הגדול ביותר בתולדות ישראל, אז משרד החוץ עומד היום בפני האתגר הגדול ביותר שלו אי פעם. אנחנו נעמוד באתגר הזה.\n\n \n\nלחברים שלנו בעולם היו שאלות קשות על ההתנהלות של הממשלה היוצאת. אנחנו לא ננסה לברוח מזה. מותר לחברים לשאול שאלות קשות, וכדאי שיהיו לנו תשובות טובות יותר.\n\n \n\nלהעביר בקורת זה לגיטימי, לא להסכים זה לגיטימי. יש לנו הרבה מאוד ידידים, ויש להם שאלות. אז אנחנו נענה להם. אנחנו לא \"סופר ספרטה\" ואנחנו לא \"עם לבדד ישכון\".\n\n \n\nיש עלינו בקורת גם בקהילות היהודיות בעולם, זו זכותן. הן המשפחה שלנו. הקהילות האלה הן בסיס העוצמה המדינית של ישראל. הן אוהבות את ישראל ומתפללות לשלומה ומחכות לשינוי. אז עכשיו השינוי הגיע.",
-   "images": [
-    "https://pbs.twimg.com/media/HZag8dXXMAAW-E4.jpg?name=orig"
-   ],
-   "date": "2026-12-13T11:01:43+00:00",
-   "url": "https://x.com/yairlapid/status/2132068442106724584",
-   "retweet": false
-  },
-  {
-   "id": "2132055035559260653",
-   "handle": "yairlapid",
-   "text": "לפני זמן קצר שוחחתי עם שרת החוץ האוסטרלית פני וונג. השרה בירכה אותי על הקמת הממשלה החדשה. הודיתי לה על הטיפול חסר הפשרות מצד הממשלה האוסטרלית בתופעת האנטישמיות. סיכמנו להמשיך לפעול יחד למען האינטרסים המשותפים של המדינות שלנו. 🇦🇺🇮🇱\n\n@SenatorWong",
-   "images": [
-    "https://pbs.twimg.com/media/HZaUv1jXQAAWs8i.jpg?name=orig"
-   ],
-   "date": "2026-12-13T10:08:26+00:00",
-   "url": "https://x.com/yairlapid/status/2132055035559260653",
-   "retweet": false
-  },
-  {
-   "id": "2131872108468666831",
-   "handle": "yairlapid",
-   "text": "Thank you @HoxhaFer!\n\nOur countries and peoples share deep historical ties. We will never forget the courage and humanity demonstrated by the Albanian people in saving Jews during the Holocaust, and we deeply appreciate your commitment to combating antisemitism.\n\nI’m looking forward to strengthening the friendship and partnership between our countries and to meeting you in person.\n\n🇮🇱🇦🇱\nCongratulations to @yairlapid on your return as Foreign Minister of Israel! #Albania deeply values its historic friendship and strong partnership with #Israel. Building on our recently signed General Cooperation Agreement, I look forward to working closely together to deepen",
-   "images": [],
-   "date": "2026-12-12T22:01:33+00:00",
-   "url": "https://x.com/yairlapid/status/2131872108468666831",
-   "retweet": false
-  },
-  {
-   "id": "2131862162133955064",
-   "handle": "yairlapid",
-   "text": "Thank you very much @BuschEbba!\n\nI know you are a great friend of Israel. As we both begin our tenures, I look forward to the chance to work together to deepen ties between our two countries. 🇮🇱🇸🇪\nWarm congratulations to @yairlapid, Israel’s new Foreign Minister. I wish you every success as you take on this important responsibility. At a time of significant challenges for the region, I look forward to working together in support of peace and stability.",
-   "images": [],
-   "date": "2026-12-12T21:22:02+00:00",
-   "url": "https://x.com/yairlapid/status/2131862162133955064",
-   "retweet": false
-  },
-  {
-   "id": "2131854494673633349",
-   "handle": "yairlapid",
-   "text": "I spoke a short while ago with Foreign Secretary @Ed_Miliband. He extended his congratulations on the formation of the new government in Israel.\n\nThe partnership between Israel and the United Kingdom is a strategic one. We must repair and strengthen ties between our countries and promote our shared interests in order to help shape a better future for the region. 🇮🇱🇬🇧",
-   "images": [],
-   "date": "2026-12-12T20:51:34+00:00",
-   "url": "https://x.com/yairlapid/status/2131854494673633349",
-   "retweet": false
-  },
-  {
-   "id": "2131849291362697268",
-   "handle": "yairlapid",
-   "text": "שוחחתי לפני זמן קצר עם שר החוץ הבריטי, אד מיליבנד. השר בירך אותי על הקמת ממשלה חדשה בישראל.  השותפות בין ישראל לבריטניה היא שותפות אסטרטגית, עלינו לתקן ולחזק את היחסים בין המדינות ולקדם את האינטרסים המשותפים שלנו למען עתיד טוב יותר לאזור. 🇮🇱🇬🇧\n\n@Ed_Miliband",
-   "images": [],
-   "date": "2026-12-12T20:30:53+00:00",
-   "url": "https://x.com/yairlapid/status/2131849291362697268",
-   "retweet": false
-  },
-  {
-   "id": "2131846537156444360",
-   "handle": "yairlapid",
-   "text": "Thank you @CKombos for your warm wishes!\n\nI look forward to seeing you soon in Israel and to working closely together to further strengthen and deepen the strategic partnership between Israel and Cyprus.\n\n🇮🇱🇨🇾\nWarm congratulations @yairlapid on your appointment as Foreign Minister of Israel. I look forward to working together to further deepen our strategic partnership, as well as to an open and constructive dialogue. @CyprusinIsrael",
-   "images": [],
-   "date": "2026-12-12T20:19:56+00:00",
-   "url": "https://x.com/yairlapid/status/2131846537156444360",
    "retweet": false
   },
   {
@@ -2598,24 +2652,6 @@
    "retweet": false
   },
   {
-   "id": "2122032737729351943",
-   "handle": "YairGolan1",
-   "text": "חשיפת חדשות 12 הערב מוכיחה כי לשכת נתניהו חצתה עוד קו אדום: חשד לשתילת מידע מודיעיני נגד אזרחים במערכות המשטרה ערב הבחירות, כדי לרתום את רשויות הביטחון ואכיפת החוק לקמפיין פוליטי ולגניבת הבחירות.\n\nזה לא עוד תרגיל בחירות מלוכלך. זה חשד לניצול כוח המדינה כדי לפגוע בהליך הדמוקרטי. סכנה אמיתית.\n\nהשב״כ והמשטרה אינם הזרוע המבצעית של נתניהו. הפרשה הזו מחייבת חקירה עצמאית ומיידית, עד האחרון שבמעורבים.",
-   "images": [],
-   "date": "2026-11-15T18:23:24+00:00",
-   "url": "https://x.com/YairGolan1/status/2122032737729351943",
-   "retweet": false
-  },
-  {
-   "id": "2122029988316684483",
-   "handle": "YairGolan1",
-   "text": "אין שום סיבה לשבת עם נתניהו.\n\nMedia",
-   "images": [],
-   "date": "2026-11-15T18:12:29+00:00",
-   "url": "https://x.com/YairGolan1/status/2122029988316684483",
-   "retweet": false
-  },
-  {
    "id": "2121979313234829390",
    "handle": "gadi_eisenkot",
    "text": "היום, במכון למורשת בן גוריון ובסמוך לקברו בשדה בוקר, התכנסתי עם שותפיי לדרך לשיח על מורשתו ועל שלושה נושאים מרכזיים שנמצאים בליבת העיסוק שלנו כהנהגה של מדינת ישראל: ביטחון לאומי, ממלכתיות ואחדות.\n\nבן גוריון הבין שביטחון ישראל מחייב תפיסת ביטחון לאומית ברורה וארוכת טווח. הוא לא חשש לשאול שאלות קשות, לבחון את המציאות ולקבוע אסטרטגיה ברורה. עלינו ללמוד ממנו, ובכוונתי, לאחר הקמת הממשלה, לממש את חוק אסטרטגיית הביטחון הלאומי שהעברתי יחד עם יולי אדלשטיין בכנסת הקודמת. לצד זאת, הוא הבין שמרכיב חסר תחליף בביטחון ישראל הוא היותו של צה״ל צבא העם - כולם תורמים וכולם לוקחים חלק בהגנה על המפעל הציוני.\n\nאבל ביטחון לאומי לבדו אינו מספיק. מדינה חזקה נשענת גם על תפיסת ממלכתיות ברורה, שבבסיסה מחויבות האזרחים למדינה והמדינה לאזרחיה. זה צריך להיות נר לרגלינו ולנגד עיניו של כל מי שרוצה להנהיג את עם ישראל.\n\nומתוך הממלכתיות הזו נגזרת גם האחדות שלנו. אחדות אינה מסתכמת בסידור פוליטי כזה או אחר, אלא בהסכמה על ערכים משותפים ועל הדרך שבה אנחנו רוצים לעצב את עתידה של המדינה.\n\nיש לנו זכות גדולה שאדם גדול ודגול כמו דוד בן גוריון הוא האב המייסד של המדינה. בימים הרי גורל אלה, מוטב וראוי שנלמד ממורשתו ומדרכו למען ביטחונה ועתידה של ישראל.\n\nנעשה ונצליח. 🇮🇱",
@@ -2627,26 +2663,6 @@
    ],
    "date": "2026-11-15T14:51:07+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2121979313234829390",
-   "retweet": false
-  },
-  {
-   "id": "2121967047319957648",
-   "handle": "YairGolan1",
-   "text": "גוש השינוי צריך להוביל שינוי בכללי המשחק. להיפגש עם ראשי המפלגות הערביות, לבחון שותפויות על בסיס ענייני ולהפסיק לתת לנתניהו ולמכונת הרעל לקבוע מי לגיטימי ומי לא.\n\nהדרך לשינוי לא עוברת בשיחות על אחדות עם נתניהו והליכוד - מי שאחראים לטבח 7 באוקטובר, להפיכה המשטרית ולריסוק שלטון החוק. היא עוברת בבניית שותפות שתאפשר להחליף אותם ולתקן את מה שהחריבו.\n\nיש הכרעה דמוקרטית ברורה - הגיע הזמן להקשיב לרצון הבוחר, ולא לרקוד לפי חליל הגזענות של נתניהו.",
-   "images": [],
-   "date": "2026-11-15T14:02:22+00:00",
-   "url": "https://x.com/YairGolan1/status/2121967047319957648",
-   "retweet": false
-  },
-  {
-   "id": "2121877515115376647",
-   "handle": "YairGolan1",
-   "text": "אנחנו מתחילים את התיקון.\n\nהשבוע נקים ועדה בכנסת לביטול חוקי ההפיכה המשטרית. זו תהיה ועדה מיוחדת לענייני משפט וחוקה בראשות נציג שלנו - הדמוקרטים.\n\n4 שנים נלחמנו ברחובות בשביל הרגע הזה שנבצר את הדמוקרטיה הישראלית. שנשמור על ישראל בטוחה, חופשית וליברלית. והשבוע אנחנו מתחילים במלאכה.\n\nאנחנו נשקם את עצמאות מערכת המשפט, נגן על התקשורת החופשית ונבטיח ששום ממשלה לא תוכל לרסק את מוסדות המדינה כדי לשרת את עצמה.\n\nAvshalom Sassoni/Flash90",
-   "images": [
-    "https://pbs.twimg.com/media/HXJsWgsWkAAWUQI.jpg?name=orig"
-   ],
-   "date": "2026-11-15T08:06:36+00:00",
-   "url": "https://x.com/YairGolan1/status/2121877515115376647",
    "retweet": false
   },
   {
@@ -2667,15 +2683,6 @@
    ],
    "date": "2026-11-14T15:58:59+00:00",
    "url": "https://x.com/gadi_eisenkot/status/2121634006252875889",
-   "retweet": false
-  },
-  {
-   "id": "2121612829014765669",
-   "handle": "YairGolan1",
-   "text": "רימון מתפוצץ לאור יום בכפר מנדא. הרוגה ופצועים רבים. כך נראית מדיניות ההפקרה של ממשלת נתניהו.\n\nנתניהו הפקיר את חייהם של אזרחי ישראל הערבים כשמינה את בן גביר לשר הבט״פ. הוא הפקיר אותם לארגוני הפשיעה. הארגונים האלה הלכו והתעצמו ופרחו תחת ממשלת נתניהו ובן גביר - והאיום כיום נשקף לישראל כולה.\n\nתם זמנם של נתניהו ובן גביר. עכשיו צריך לשים סוף להפקרה.\n\nאנחנו כאן כדי לתקן. נקים ממשלת שינוי שתיקח אחריות, תיאבק בארגוני הפשיעה ותחזיר את הביטחון האישי לכל אזרחי ישראל, יהודים וערבים.",
-   "images": [],
-   "date": "2026-11-14T14:34:50+00:00",
-   "url": "https://x.com/YairGolan1/status/2121612829014765669",
    "retweet": false
   },
   {
