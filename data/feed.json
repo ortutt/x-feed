@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:34:27.785829+00:00",
+ "updated": "2027-01-02T06:59:21.298730+00:00",
  "accounts": [
   {
    "handle": "gadi_eisenkot",
@@ -20,7 +20,7 @@
  "status": {
   "gadi_eisenkot": {
    "ok": false,
-   "checked": "2027-01-02T00:34:27.785829+00:00",
+   "checked": "2027-01-02T06:59:21.298730+00:00",
    "last_ok": "2027-01-01T18:48:34.858170+00:00",
    "errors": [
     "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
@@ -30,7 +30,7 @@
   },
   "YairGolan1": {
    "ok": false,
-   "checked": "2027-01-02T00:34:27.785829+00:00",
+   "checked": "2027-01-02T06:59:21.298730+00:00",
    "last_ok": "2027-01-01T18:48:34.858170+00:00",
    "errors": [
     "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
@@ -40,7 +40,7 @@
   },
   "yairlapid": {
    "ok": false,
-   "checked": "2027-01-02T00:34:27.785829+00:00",
+   "checked": "2027-01-02T06:59:21.298730+00:00",
    "last_ok": "2027-01-01T18:48:34.858170+00:00",
    "errors": [
     "fxtwitter.com: HTTPError: HTTP Error 500: Internal Server Error",
